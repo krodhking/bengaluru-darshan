@@ -73,7 +73,11 @@ CREATE TABLE blogs (
   slug TEXT UNIQUE NOT NULL,
   content TEXT,
   excerpt TEXT,
+  cover_image TEXT,
   image_url TEXT,
+  category TEXT DEFAULT 'travel' CHECK (category IN ('travel', 'temples', 'food', 'nature', 'heritage', 'tips')),
+  tags TEXT[] DEFAULT '{}',
+  read_time INTEGER DEFAULT 5,
   author TEXT NOT NULL,
   published BOOLEAN DEFAULT false,
   created_at TIMESTAMPTZ DEFAULT now()
@@ -171,19 +175,194 @@ INSERT INTO packages (id, name, description, image_url, duration, price, include
     '[{"day": 1, "title": "Heritage Day", "activities": ["Bangalore Palace", "Vidhana Soudha", "Lunch at Koshy''s", "Cubbon Park", "MG Road evening"]}, {"day": 2, "title": "Nature & Spirituality", "activities": ["Lalbagh morning walk", "Lunch at Mavalli Tiffin Rooms", "ISKCON Temple", "Nandi Hills sunset"]}, {"day": 3, "title": "Local Flavors", "activities": ["VV Puram food street breakfast", "Commercial Street shopping", "Lunch at Nagarjuna", "Departure"]}]'::JSONB);
 
 -- Blogs
-INSERT INTO blogs (id, title, slug, content, excerpt, image_url, author, published) VALUES
-  ('e5f6a7b8-0005-4000-8000-000000000001', '10 Must-Visit Places in Bangalore', 'must-visit-places-bangalore',
-    'Bangalore, the Silicon Valley of India, is not just about IT parks and startups. The city has a rich cultural heritage, beautiful gardens, and a vibrant food scene. Here are 10 places you absolutely must visit when in Bangalore...',
+INSERT INTO blogs (id, title, slug, content, excerpt, cover_image, image_url, category, tags, read_time, author, published) VALUES
+  ('e5f6a7b8-0005-4000-8000-000000000001', 'Lepakshi Temple: The Architectural Marvel of Andhra Pradesh', 'lepakshi-temple-guide',
+    '## A Temple Frozen in Time
+
+Tucked away in the small town of Lepakshi in Andhra Pradesh, about 120 km from Bangalore, lies one of India''s most extraordinary temple complexes. The **Veerabhadra Temple** at Lepakshi is not just a place of worship — it''s a living museum of Vijayanagara art, architecture, and mystery.
+
+Built in the 16th century by two brothers, **Virupanna and Viranna**, who were governors under the Vijayanagara Empire, this temple is a testament to the artistic brilliance of a bygone era. Every inch of the temple tells a story — through its massive sculptures, intricate carvings, and ceiling paintings that have survived nearly 500 years.
+
+![Veerabhadra Temple at Lepakshi](/images/blogs/lepakshi/temple.jpg)
+
+## The Legendary Nandi Bull
+
+The first thing that greets you at Lepakshi is the **massive monolithic Nandi bull** — one of the largest in India. Carved from a single granite rock, this magnificent sculpture stands about **4.5 meters tall and 8 meters long**.
+
+What makes this Nandi special isn''t just its size — it''s the incredible detail. Look closely and you''ll see ornamental chains, bells, and decorative motifs carved with astonishing precision. The Nandi faces the temple from about 200 meters away, sitting majestically on an open platform.
+
+![The giant Nandi bull at Lepakshi](/images/blogs/lepakshi/nandi.jpg)
+
+> Local legend says that this Nandi was growing larger every day, and a blacksmith struck it with a hammer to stop its growth. You can still see a mark on the Nandi that locals attribute to this legend.
+
+## The Mysterious Hanging Pillar
+
+Perhaps the most famous attraction at Lepakshi is the **hanging pillar** — a stone column that doesn''t fully rest on the ground. You can pass a thin cloth or sheet of paper beneath it, and it will slide through from one side to the other.
+
+![The famous hanging pillar](/images/blogs/lepakshi/pillar.jpg)
+
+How did 16th-century architects create a pillar that defies gravity? Engineers and architects have studied it for decades. Some believe it was designed to demonstrate the builders'' mastery over stone construction. Others think it may have been displaced during a British-era attempt to understand its engineering.
+
+### What You''ll Notice
+
+- The pillar is slightly tilted but firmly holds the ceiling above
+- A thin gap is visible at the base on one side
+- Visitors often slide paper underneath to verify the gap
+- The pillar has survived earthquakes and centuries of weathering
+
+## Ceiling Paintings That Rival the Sistine Chapel
+
+The temple''s ceiling is covered with **stunning frescoes** — some of the finest examples of Vijayanagara mural art. These paintings depict scenes from the Ramayana, Mahabharata, and various Puranic legends.
+
+![Ancient ceiling murals at Lepakshi](/images/blogs/lepakshi/murals.jpg)
+
+The colors — made from natural vegetable and mineral dyes — have remarkably survived nearly 500 years. You''ll see:
+
+- **Lord Shiva and Parvati** in various forms
+- Scenes from the **Ramayana** including Rama''s coronation
+- Dancing figures, musicians, and celestial beings
+- Intricate floral and geometric patterns
+
+### The Unfinished Painting
+
+One fascinating detail — there''s an **unfinished painting** on the ceiling. Legend has it that the artist Virupanna was accused of misusing temple funds. When the king ordered his eyes to be gouged out, Virupanna did it himself in protest, flinging his eyes at the walls. The spots where they supposedly landed are still pointed out by guides. The painting was never completed.
+
+## Sita''s Footprint
+
+Near the Nandi bull, you''ll find a large **footprint carved into the rock**. Local legend attributes this to **Goddess Sita** from the Ramayana. The story goes that when Ravana was carrying Sita away, the bird Jatayu tried to rescue her and fell here wounded. Rama arrived and told the dying bird, *"Le Pakshi"* (Rise, bird) — which is how the town got its name.
+
+Whether you believe the legend or not, the footprint is impressively large and perfectly carved, adding to the mystical atmosphere of the place.
+
+## Practical Information for Visitors
+
+### How to Get There
+
+- **From Bangalore:** 120 km, about 2.5 hours by car via NH44
+- **From Hyderabad:** 475 km, about 7 hours by car
+- **Nearest railway station:** Hindupur (15 km)
+- **Best way:** Hire a cab from Bangalore for a day trip
+
+### Timings & Entry
+
+- **Open:** 6:00 AM to 6:00 PM daily
+- **Entry fee:** Free (no tickets required)
+- **Best time to visit:** October to March (pleasant weather)
+- **Time needed:** 2-3 hours to explore thoroughly
+
+### Tips for Your Visit
+
+- Wear comfortable shoes — the temple complex is spread out
+- Carry water, especially in summer — it gets very hot
+- Hire a local guide (₹200-300) — the stories make the visit 10x better
+- Visit early morning for the best light for photography
+- Combine with a visit to **Penukonda Fort** (30 km away)
+
+---
+
+## Why Lepakshi Deserves More Attention
+
+Despite being one of India''s most architecturally significant temples, Lepakshi remains relatively unknown compared to Hampi or Khajuraho. It doesn''t have the tourist infrastructure or the crowds — which is both its charm and its challenge.
+
+The temple is a **protected monument under the Archaeological Survey of India**, but conservation efforts need more support. When you visit, you''re not just seeing a temple — you''re witnessing a masterpiece that deserves to be on every traveler''s bucket list.
+
+If you''re in Bangalore and looking for a meaningful day trip that goes beyond the usual Nandi Hills or Mysore route, **Lepakshi should be your next destination**.',
+    'Discover the mysteries of Lepakshi Temple — from the gravity-defying hanging pillar to 500-year-old ceiling paintings that rival the Sistine Chapel. A must-visit day trip from Bangalore.',
+    '/images/blogs/lepakshi/cover.jpg', '/images/blogs/lepakshi/cover.jpg', 'temples',
+    ARRAY['Lepakshi', 'Temples', 'Day Trip', 'Andhra Pradesh', 'Architecture', 'History'], 12,
+    'Bengaluru Darshan', true),
+
+  ('e5f6a7b8-0005-4000-8000-000000000002', '10 Must-Visit Places in Bangalore', 'must-visit-places-bangalore',
+    '## The Garden City Awaits
+
+Bangalore, the Silicon Valley of India, is not just about IT parks and startups. The city has a rich cultural heritage, beautiful gardens, and a vibrant food scene. Here are 10 places you absolutely must visit when in Bangalore.
+
+## 1. Lalbagh Botanical Garden
+
+A sprawling 240-acre botanical garden with a stunning glass house, rare plants from around the world, and a beautiful lake. The biannual flower shows are legendary.
+
+## 2. Cubbon Park
+
+A lush green park spread over 300 acres in the heart of the city. Perfect for morning walks, jogging, and picnics under ancient trees.
+
+## 3. Bangalore Palace
+
+A Tudor-style palace built in 1887, inspired by England''s Windsor Castle. The woodcarvings, paintings, and architecture transport you to a different era.
+
+## 4. ISKCON Temple
+
+One of the largest ISKCON temples in the world. The hilltop location, stunning architecture, and spiritual atmosphere make it a must-visit.
+
+## 5. Vidhana Soudha
+
+The seat of Karnataka''s state legislature. This magnificent Neo-Dravidian granite building is especially beautiful when illuminated at night.
+
+## 6. Nandi Hills
+
+A perfect sunrise spot just 60 km from the city. The misty mornings and panoramic views make the early drive worth it.
+
+## 7. Bannerghatta National Park
+
+A biological park with a zoo, safari, butterfly park, and rescue center. Great for families and nature lovers.
+
+## 8. Commercial Street
+
+The ultimate shopping destination. From silk sarees to street food, this bustling market has everything.
+
+## 9. VV Puram Food Street
+
+A paradise for food lovers. Try the iconic dosa varieties, chaat, and local sweets at this famous food street.
+
+## 10. MG Road & Brigade Road
+
+The heart of Bangalore''s social scene. Great for evening walks, shopping, and dining at iconic restaurants.',
     'Discover the top 10 attractions that make Bangalore a must-visit destination for every traveler.',
-    '/images/blogs/must-visit.jpg', 'Priya Sharma', true),
-  ('e5f6a7b8-0005-4000-8000-000000000002', 'A Food Lover''s Guide to Bangalore', 'food-guide-bangalore',
-    'From the iconic masala dosa at Vidyarthi Bhavan to the biryanis of Shivajinagar, Bangalore is a paradise for food lovers. This guide takes you through the best eateries across the city, from street food stalls to fine dining restaurants...',
+    NULL, '/images/blogs/must-visit.jpg', 'travel',
+    ARRAY['Bangalore', 'Places', 'Top 10', 'Sightseeing'], 8,
+    'Priya Sharma', true),
+
+  ('e5f6a7b8-0005-4000-8000-000000000003', 'A Food Lover''s Guide to Bangalore', 'food-guide-bangalore',
+    '## Bangalore on a Plate
+
+From the iconic masala dosa at Vidyarthi Bhavan to the biryanis of Shivajinagar, Bangalore is a paradise for food lovers. This guide takes you through the best eateries across the city.
+
+## Breakfast Legends
+
+### Vidyarthi Bhavan (Basavanagudi)
+The **crispy masala dosa** here has been a Bangalore institution since 1943. Arrive early — the queue gets long.
+
+### MTR (Mavalli Tiffin Rooms)
+Another legendary spot. Their **rava idli** was invented here, and the filter coffee is perfection.
+
+### Brahmin''s Coffee Bar (Shankarapuram)
+No-frills, standing-only joint famous for **idli-vada-coffee**. A true Bangalore experience.
+
+## Lunch Favorites
+
+### Nagarjuna (Multiple locations)
+The **Andhra-style meals** with fiery gunpowder and ghee-laden rice will make you sweat and smile simultaneously.
+
+### Meghana Foods (Multiple locations)
+Known for their **biryani** — generous portions, bold flavors, and always packed.
+
+## Street Food Trail
+
+### VV Puram Food Street
+- **Dosa varieties** you never knew existed
+- **Churmuri** (puffed rice snack)
+- **Holige** (sweet flatbread)
+- Fresh sugarcane juice
+
+## Craft Beer Scene
+
+Bangalore is India''s craft beer capital. Don''t miss:
+
+- **Toit** (Indiranagar) — the OG craft brewery
+- **Arbor Brewing Company** (Brigade Road)
+- **Windmills Craftworks** (Whitefield)',
     'Explore Bangalore''s incredible food scene — from legendary dosa joints to modern craft breweries.',
-    '/images/blogs/food-guide.jpg', 'Rahul Menon', true),
-  ('e5f6a7b8-0005-4000-8000-000000000003', 'Weekend Getaways from Bangalore', 'weekend-getaways-bangalore',
-    'Living in Bangalore gives you access to some of the best weekend getaway destinations in South India. Whether you want misty hills, serene beaches, or ancient temples, there''s something within a few hours'' drive. Nandi Hills, Coorg, Mysore, and Chikmagalur top the list...',
-    'Plan your perfect weekend escape from Bangalore with these top nearby destinations.',
-    '/images/blogs/weekend-getaways.jpg', 'Ananya Rao', true);
+    NULL, '/images/blogs/food-guide.jpg', 'food',
+    ARRAY['Bangalore', 'Food', 'Restaurants', 'Street Food', 'Craft Beer'], 7,
+    'Rahul Menon', true);
 
 -- Bookings (sample)
 INSERT INTO bookings (customer_name, email, phone, booking_type, reference_id, booking_date, num_guests, total_amount, status, notes) VALUES

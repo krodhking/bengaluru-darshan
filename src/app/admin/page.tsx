@@ -35,7 +35,7 @@ const initPackages: Pkg[] = [
   { id: uid(), name: 'Heritage Walk', description: '1-day heritage tour', image_url: null, duration: '1 day', price: 1500, includes_hotel: false, includes_cab: true, places: ['Bangalore Palace', 'Vidhana Soudha'], itinerary: [{ day: 1, title: 'Heritage Day', activities: ['Palace visit', 'Soudha photo stop'] }], created_at: now() },
 ];
 const initBlogs: Blog[] = [
-  { id: uid(), title: 'Must-Visit Places in Bangalore', slug: 'must-visit-places', content: 'Explore the best of Bangalore...', excerpt: 'Top places to visit', image_url: null, author: 'Admin', published: true, created_at: now() },
+  { id: uid(), title: 'Must-Visit Places in Bangalore', slug: 'must-visit-places', content: 'Explore the best of Bangalore...', excerpt: 'Top places to visit', cover_image: null, image_url: null, category: 'travel', tags: ['Bangalore'], read_time: 5, author: 'Admin', published: true, created_at: now() },
 ];
 const initBookings: Booking[] = [
   { id: uid(), customer_name: 'Rahul Sharma', email: 'rahul@example.com', phone: '9876543210', booking_type: 'package', reference_id: 'BLR-ABC123', booking_date: '2026-05-01', num_guests: 2, total_amount: 3000, status: 'confirmed', notes: null, created_at: now() },

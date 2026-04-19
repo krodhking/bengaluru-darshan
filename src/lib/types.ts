@@ -76,7 +76,11 @@ export interface Blog {
   slug: string;
   content: string | null;
   excerpt: string | null;
+  cover_image: string | null;
   image_url: string | null;
+  category: 'travel' | 'temples' | 'food' | 'nature' | 'heritage' | 'tips';
+  tags: string[];
+  read_time: number;
   author: string;
   published: boolean;
   created_at: string;
