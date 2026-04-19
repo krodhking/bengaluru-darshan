@@ -22,9 +22,12 @@ CREATE TABLE hotels (
   name TEXT NOT NULL,
   description TEXT,
   image_url TEXT,
+  city TEXT NOT NULL DEFAULT 'Bangalore',
+  property_type TEXT NOT NULL DEFAULT 'hotel' CHECK (property_type IN ('hotel', 'resort', 'homestay', 'villa', 'lodge')),
   star_rating INTEGER NOT NULL CHECK (star_rating >= 1 AND star_rating <= 5),
   price_per_night NUMERIC(10, 2) NOT NULL,
   amenities TEXT[] DEFAULT '{}',
+  room_types JSONB DEFAULT '[]',
   location TEXT,
   contact TEXT,
   created_at TIMESTAMPTZ DEFAULT now()
@@ -105,11 +108,45 @@ INSERT INTO places (id, name, description, image_url, category, location, entry_
   ('a1b2c3d4-0001-4000-8000-000000000005', 'ISKCON Temple', 'One of the largest ISKCON temples in the world, a stunning hilltop temple dedicated to Lord Krishna.', '/images/places/iskcon-temple.jpg', 'temple', 'Hare Krishna Hill, Rajajinagar, Bangalore 560010', 0.00, '7:15 AM - 1:00 PM, 4:15 PM - 8:20 PM', 4.6);
 
 -- Hotels
-INSERT INTO hotels (id, name, description, image_url, star_rating, price_per_night, amenities, location, contact) VALUES
-  ('b2c3d4e5-0002-4000-8000-000000000001', 'Taj West End', 'A heritage luxury hotel set amidst 20 acres of tropical gardens in the heart of Bangalore.', '/images/hotels/taj-west-end.jpg', 5, 12000.00, ARRAY['WiFi', 'Pool', 'Spa', 'Restaurant', 'Gym', 'Valet Parking'], 'Race Course Road, Bangalore 560001', '+91-80-66605660'),
-  ('b2c3d4e5-0002-4000-8000-000000000002', 'ITC Gardenia', 'A LEED Platinum-certified luxury hotel offering world-class dining and impeccable service.', '/images/hotels/itc-gardenia.jpg', 5, 10000.00, ARRAY['WiFi', 'Pool', 'Spa', 'Restaurant', 'Gym', 'Business Center'], 'Residency Road, Bangalore 560025', '+91-80-22119898'),
-  ('b2c3d4e5-0002-4000-8000-000000000003', 'Lemon Tree Premier', 'A contemporary upscale hotel with vibrant interiors and excellent connectivity to the city center.', '/images/hotels/lemon-tree.jpg', 4, 4500.00, ARRAY['WiFi', 'Pool', 'Restaurant', 'Gym', 'Parking'], 'Whitefield, Bangalore 560066', '+91-80-41371234'),
-  ('b2c3d4e5-0002-4000-8000-000000000004', 'OYO Townhouse', 'A budget-friendly hotel with modern amenities, ideal for solo travelers and short business trips.', '/images/hotels/oyo-townhouse.jpg', 3, 1800.00, ARRAY['WiFi', 'AC', 'TV', 'Parking'], 'Koramangala, Bangalore 560034', '+91-9313931393');
+INSERT INTO hotels (id, name, description, image_url, city, property_type, star_rating, price_per_night, amenities, room_types, location, contact) VALUES
+  -- Bangalore
+  ('b2c3d4e5-0002-4000-8000-000000000001', 'Taj West End', 'A heritage luxury hotel set amidst 20 acres of tropical gardens in the heart of Bangalore.', '/images/hotels/taj-west-end.jpg', 'Bangalore', 'hotel', 5, 12000.00, ARRAY['WiFi', 'Pool', 'Spa', 'Restaurant', 'Gym', 'Valet Parking'], '[{"name": "Deluxe Room", "price": 12000, "capacity": 2}, {"name": "Premium Suite", "price": 22000, "capacity": 2}, {"name": "Heritage Suite", "price": 35000, "capacity": 3}]'::JSONB, 'Race Course Road, Bangalore 560001', '+91-80-66605660'),
+  ('b2c3d4e5-0002-4000-8000-000000000002', 'ITC Gardenia', 'A LEED Platinum-certified luxury hotel offering world-class dining and impeccable service.', '/images/hotels/itc-gardenia.jpg', 'Bangalore', 'hotel', 5, 10000.00, ARRAY['WiFi', 'Pool', 'Spa', 'Restaurant', 'Gym', 'Business Center'], '[{"name": "Executive Room", "price": 10000, "capacity": 2}, {"name": "Tower Suite", "price": 18000, "capacity": 2}, {"name": "Presidential Suite", "price": 45000, "capacity": 4}]'::JSONB, 'Residency Road, Bangalore 560025', '+91-80-22119898'),
+  ('b2c3d4e5-0002-4000-8000-000000000003', 'Lemon Tree Premier', 'A contemporary upscale hotel with vibrant interiors and excellent connectivity.', '/images/hotels/lemon-tree.jpg', 'Bangalore', 'hotel', 4, 4500.00, ARRAY['WiFi', 'Pool', 'Restaurant', 'Gym', 'Parking'], '[{"name": "Superior Room", "price": 4500, "capacity": 2}, {"name": "Deluxe Room", "price": 6000, "capacity": 2}]'::JSONB, 'Whitefield, Bangalore 560066', '+91-80-41371234'),
+  ('b2c3d4e5-0002-4000-8000-000000000004', 'Treebo Trend Royale', 'A budget-friendly hotel with modern amenities, ideal for solo travelers and short trips.', '/images/hotels/treebo.jpg', 'Bangalore', 'hotel', 3, 1800.00, ARRAY['WiFi', 'AC', 'TV', 'Parking'], '[{"name": "Standard Room", "price": 1800, "capacity": 2}, {"name": "Deluxe Room", "price": 2500, "capacity": 2}]'::JSONB, 'Koramangala, Bangalore 560034', '+91-9313931393'),
+
+  -- Mysore
+  ('b2c3d4e5-0002-4000-8000-000000000010', 'Radisson Blu Plaza Mysore', 'Luxury hotel near Mysore Palace with rooftop pool and panoramic city views.', NULL, 'Mysore', 'hotel', 5, 7500.00, ARRAY['WiFi', 'Pool', 'Spa', 'Restaurant', 'Gym'], '[{"name": "Superior Room", "price": 7500, "capacity": 2}, {"name": "Business Suite", "price": 12000, "capacity": 2}]'::JSONB, 'Nazarbad, Mysore 570010', '+91-821-4255566'),
+  ('b2c3d4e5-0002-4000-8000-000000000011', 'Royal Orchid Metropole', 'A heritage hotel built in 1920, blending colonial charm with modern luxury.', NULL, 'Mysore', 'hotel', 4, 5000.00, ARRAY['WiFi', 'Pool', 'Restaurant', 'Parking'], '[{"name": "Heritage Room", "price": 5000, "capacity": 2}, {"name": "Royal Suite", "price": 9000, "capacity": 3}]'::JSONB, 'Jhansi Lakshmi Bai Road, Mysore 570005', '+91-821-4255566'),
+  ('b2c3d4e5-0002-4000-8000-000000000012', 'Hotel Pai Vista', 'Well-located mid-range hotel walking distance from Mysore Palace.', NULL, 'Mysore', 'hotel', 3, 2200.00, ARRAY['WiFi', 'Restaurant', 'Parking', 'AC'], '[{"name": "Standard Room", "price": 2200, "capacity": 2}, {"name": "Deluxe Room", "price": 3200, "capacity": 2}]'::JSONB, 'Nazarbad Main Road, Mysore 570010', '+91-821-4005500'),
+
+  -- Coorg
+  ('b2c3d4e5-0002-4000-8000-000000000020', 'Tamara Coorg', 'An award-winning luxury resort nestled in a 180-acre coffee and spice plantation.', NULL, 'Coorg', 'resort', 5, 18000.00, ARRAY['WiFi', 'Pool', 'Spa', 'Restaurant', 'Nature Trails'], '[{"name": "Luxury Cottage", "price": 18000, "capacity": 2}, {"name": "Pool Villa", "price": 32000, "capacity": 4}]'::JSONB, 'Yavakapadi Village, Madikeri, Coorg', '+91-8272-265555'),
+  ('b2c3d4e5-0002-4000-8000-000000000021', 'Ibnii Coorg', 'Eco-luxury resort with stunning valley views and private plunge pools.', NULL, 'Coorg', 'resort', 5, 15000.00, ARRAY['WiFi', 'Pool', 'Spa', 'Restaurant', 'Bonfire'], '[{"name": "Lily Pond Room", "price": 15000, "capacity": 2}, {"name": "Pool Hut", "price": 25000, "capacity": 2}]'::JSONB, 'Madikeri, Coorg 571201', '+91-8272-229900'),
+  ('b2c3d4e5-0002-4000-8000-000000000022', 'Coorg Wilderness Resort', 'A nature retreat with treehouse stays and plantation walks.', NULL, 'Coorg', 'resort', 4, 6500.00, ARRAY['WiFi', 'Restaurant', 'Nature Trails', 'Bonfire'], '[{"name": "Cottage", "price": 6500, "capacity": 2}, {"name": "Treehouse", "price": 9000, "capacity": 2}]'::JSONB, 'Virajpet, Coorg 571218', '+91-9845012345'),
+
+  -- Ooty
+  ('b2c3d4e5-0002-4000-8000-000000000030', 'Savoy Hotel Ooty', 'A grand heritage hotel from 1829 surrounded by 5.5 acres of botanical gardens.', NULL, 'Ooty', 'hotel', 5, 9000.00, ARRAY['WiFi', 'Restaurant', 'Spa', 'Garden', 'Fireplace'], '[{"name": "Classic Room", "price": 9000, "capacity": 2}, {"name": "Heritage Suite", "price": 16000, "capacity": 3}]'::JSONB, 'Sylks Road, Ooty 643001', '+91-423-2225500'),
+  ('b2c3d4e5-0002-4000-8000-000000000031', 'Sterling Ooty Elk Hill', 'Hillside resort with panoramic views of the Nilgiri mountains.', NULL, 'Ooty', 'resort', 4, 5500.00, ARRAY['WiFi', 'Restaurant', 'Indoor Games', 'Parking'], '[{"name": "Studio Room", "price": 5500, "capacity": 2}, {"name": "Valley View Suite", "price": 8000, "capacity": 3}]'::JSONB, 'Elk Hill, Ooty 643001', '+91-423-2225000'),
+
+  -- Mangalore
+  ('b2c3d4e5-0002-4000-8000-000000000040', 'The Gateway Hotel Mangalore', 'Beachside luxury hotel with ocean views and multi-cuisine dining.', NULL, 'Mangalore', 'hotel', 4, 5500.00, ARRAY['WiFi', 'Pool', 'Restaurant', 'Gym', 'Beach Access'], '[{"name": "Superior Room", "price": 5500, "capacity": 2}, {"name": "Sea View Suite", "price": 9000, "capacity": 2}]'::JSONB, 'Old Port Road, Mangalore 575001', '+91-824-6660420'),
+  ('b2c3d4e5-0002-4000-8000-000000000041', 'Hotel Moti Mahal', 'Well-known budget hotel in the heart of Mangalore city.', NULL, 'Mangalore', 'hotel', 3, 2000.00, ARRAY['WiFi', 'Restaurant', 'AC', 'Parking'], '[{"name": "Standard Room", "price": 2000, "capacity": 2}, {"name": "Deluxe Room", "price": 3000, "capacity": 2}]'::JSONB, 'Falnir Road, Mangalore 575002', '+91-824-2441411'),
+
+  -- Hampi
+  ('b2c3d4e5-0002-4000-8000-000000000050', 'Evolve Back Hampi', 'Ultra-luxury resort inspired by Vijayanagara architecture with private pools.', NULL, 'Hampi', 'resort', 5, 25000.00, ARRAY['WiFi', 'Pool', 'Spa', 'Restaurant', 'Heritage Tours'], '[{"name": "Royal Suite", "price": 25000, "capacity": 2}, {"name": "Grand Royal Suite", "price": 40000, "capacity": 4}]'::JSONB, 'Kamalapura, Hampi 583221', '+91-8394-241777'),
+  ('b2c3d4e5-0002-4000-8000-000000000051', 'Clarks Inn Hampi', 'Comfortable mid-range hotel close to the Hampi ruins.', NULL, 'Hampi', 'hotel', 3, 2500.00, ARRAY['WiFi', 'Restaurant', 'AC', 'Parking'], '[{"name": "Standard Room", "price": 2500, "capacity": 2}, {"name": "Deluxe Room", "price": 3500, "capacity": 2}]'::JSONB, 'Hospet, Hampi 583201', '+91-8394-228838'),
+
+  -- Tirupati
+  ('b2c3d4e5-0002-4000-8000-000000000060', 'Marasa Sarovar Premiere Tirupati', 'Premium hotel near Tirumala with temple shuttle service.', NULL, 'Tirupati', 'hotel', 4, 4500.00, ARRAY['WiFi', 'Pool', 'Restaurant', 'Temple Shuttle', 'Parking'], '[{"name": "Deluxe Room", "price": 4500, "capacity": 2}, {"name": "Suite", "price": 7500, "capacity": 3}]'::JSONB, 'Renigunta Road, Tirupati 517501', '+91-877-6622222'),
+  ('b2c3d4e5-0002-4000-8000-000000000061', 'Hotel Bliss Tirupati', 'Budget-friendly hotel with easy access to Tirumala bus stand.', NULL, 'Tirupati', 'hotel', 3, 1500.00, ARRAY['WiFi', 'AC', 'TV', 'Parking'], '[{"name": "Standard Room", "price": 1500, "capacity": 2}, {"name": "Deluxe Room", "price": 2200, "capacity": 2}]'::JSONB, 'TP Area, Tirupati 517501', '+91-877-2252222'),
+
+  -- Udupi
+  ('b2c3d4e5-0002-4000-8000-000000000070', 'Paradise Isle Beach Resort', 'Beachfront resort on the pristine Malpe Beach with water sports.', NULL, 'Udupi', 'resort', 4, 6000.00, ARRAY['WiFi', 'Pool', 'Beach Access', 'Restaurant', 'Water Sports'], '[{"name": "Sea View Room", "price": 6000, "capacity": 2}, {"name": "Beach Cottage", "price": 9000, "capacity": 3}]'::JSONB, 'Malpe Beach, Udupi 576108', '+91-820-2537601'),
+
+  -- Rameshwaram
+  ('b2c3d4e5-0002-4000-8000-000000000080', 'Hyatt Place Rameswaram', 'Modern hotel with sea views, close to Ramanathaswamy Temple.', NULL, 'Rameshwaram', 'hotel', 4, 5000.00, ARRAY['WiFi', 'Pool', 'Restaurant', 'Temple Shuttle'], '[{"name": "Standard Room", "price": 5000, "capacity": 2}, {"name": "Sea View Room", "price": 7000, "capacity": 2}]'::JSONB, 'Rameswaram 623526', '+91-4573-221111'),
+  ('b2c3d4e5-0002-4000-8000-000000000081', 'Daiwik Hotels Rameswaram', 'Pilgrim-friendly hotel with vegetarian restaurant and temple proximity.', NULL, 'Rameshwaram', 'hotel', 3, 2500.00, ARRAY['WiFi', 'Restaurant', 'AC', 'Parking'], '[{"name": "Standard Room", "price": 2500, "capacity": 2}, {"name": "Deluxe Room", "price": 3500, "capacity": 3}]'::JSONB, 'Near Ramanathaswamy Temple, Rameswaram', '+91-4573-223456');
 
 -- Cabs
 INSERT INTO cabs (id, vehicle_type, name, capacity, price_per_km, price_per_day, min_km_per_day, driver_batta, local_8hr_80km, local_extra_km, local_extra_hr, image_url, available) VALUES

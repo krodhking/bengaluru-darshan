@@ -11,14 +11,23 @@ export interface Place {
   created_at: string;
 }
 
+export interface RoomType {
+  name: string;
+  price: number;
+  capacity: number;
+}
+
 export interface Hotel {
   id: string;
   name: string;
   description: string | null;
   image_url: string | null;
+  city: string;
+  property_type: 'hotel' | 'resort' | 'homestay' | 'villa' | 'lodge';
   star_rating: 1 | 2 | 3 | 4 | 5;
   price_per_night: number;
   amenities: string[];
+  room_types: RoomType[];
   location: string | null;
   contact: string | null;
   created_at: string;

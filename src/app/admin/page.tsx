@@ -24,8 +24,8 @@ const initPlaces: Place[] = [
   { id: uid(), name: 'Bangalore Palace', description: 'Tudor-style palace', image_url: null, category: 'palace', location: 'Vasanth Nagar', entry_fee: 230, timings: '10AM-5:30PM', rating: 4.2, created_at: now() },
 ];
 const initHotels: Hotel[] = [
-  { id: uid(), name: 'Taj West End', description: 'Luxury heritage hotel', image_url: null, star_rating: 5, price_per_night: 8000, amenities: ['pool', 'spa', 'wifi'], location: 'Race Course Rd', contact: null, created_at: now() },
-  { id: uid(), name: 'Lemon Tree Premier', description: 'Business hotel', image_url: null, star_rating: 4, price_per_night: 4000, amenities: ['wifi', 'gym'], location: 'Whitefield', contact: null, created_at: now() },
+  { id: uid(), name: 'Taj West End', description: 'Luxury heritage hotel', image_url: null, city: 'Bangalore', property_type: 'hotel', star_rating: 5, price_per_night: 8000, amenities: ['pool', 'spa', 'wifi'], room_types: [{ name: 'Deluxe', price: 8000, capacity: 2 }], location: 'Race Course Rd', contact: null, created_at: now() },
+  { id: uid(), name: 'Lemon Tree Premier', description: 'Business hotel', image_url: null, city: 'Bangalore', property_type: 'hotel', star_rating: 4, price_per_night: 4000, amenities: ['wifi', 'gym'], room_types: [{ name: 'Superior', price: 4000, capacity: 2 }], location: 'Whitefield', contact: null, created_at: now() },
 ];
 const initCabs: Cab[] = [
   { id: uid(), vehicle_type: 'sedan', name: 'Swift Dzire', capacity: 4, price_per_km: 12, price_per_day: 2400, min_km_per_day: 250, driver_batta: 400, local_8hr_80km: 1800, local_extra_km: 12, local_extra_hr: 150, image_url: null, available: true, created_at: now() },

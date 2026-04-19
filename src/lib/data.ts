@@ -15,7 +15,8 @@ export async function getPlace(id: string): Promise<Place | null> {
 
 export async function getHotels(): Promise<Hotel[]> {
   if (!supabase) return [];
-  const { data } = await supabase.from('hotels').select('*').order('star_rating', { ascending: false });
+  const { data, error } = await supabase.from('hotels').select('id, name, description, image_url, city, property_type, star_rating, price_per_night, amenities, room_types, location, contact, created_at').order('star_rating', { ascending: false });
+  if (error) console.error('Hotels fetch error:', error);
   return data ?? [];
 }
 
