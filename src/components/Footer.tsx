@@ -1,30 +1,33 @@
 import Link from 'next/link';
-import { MapPin, Mail, Phone } from 'lucide-react';
+import { MapPin } from 'lucide-react';
 
 const explore = [
   { href: '/places', label: 'Places' },
-  { href: '/hotels', label: 'Hotels' },
-  { href: '/cabs', label: 'Cabs' },
-  { href: '/packages', label: 'Packages' },
+  { href: '/blog', label: 'Travel Blog' },
+  // Hidden for Phase 1. Uncomment when ready:
+  // { href: '/hotels', label: 'Hotels' },
+  // { href: '/cabs', label: 'Cabs' },
+  // { href: '/packages', label: 'Packages' },
 ];
 
-const company = [
-  { href: '/about', label: 'About' },
-  { href: '/blog', label: 'Blog' },
-  { href: '/contact', label: 'Contact' },
+const popular = [
+  { href: '/blog/lepakshi-temple-guide', label: 'Lepakshi Temple' },
+  { href: '/blog/nandi-hills-sunrise-guide', label: 'Nandi Hills' },
+  { href: '/blog/coorg-2-day-trip-plan', label: 'Coorg Trip Plan' },
+  { href: '/blog/hampi-3-day-itinerary', label: 'Hampi Itinerary' },
 ];
 
 export default function Footer() {
   return (
     <footer className="bg-[#1a1a2e] text-gray-300">
-      <div className="mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:grid-cols-2 lg:grid-cols-3">
         {/* Brand */}
         <div>
           <div className="mb-3 flex items-center gap-2 text-lg font-bold text-white">
             <MapPin className="h-5 w-5 text-primary" />
             Bengaluru Darshan
           </div>
-          <p className="text-sm">Explore the Garden City</p>
+          <p className="text-sm">Your guide to Bangalore and South India — temples, treks, food, and hidden gems.</p>
         </div>
 
         {/* Explore */}
@@ -41,30 +44,17 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* Company */}
+        {/* Popular Guides */}
         <div>
-          <h4 className="mb-3 font-semibold text-white">Company</h4>
+          <h4 className="mb-3 font-semibold text-white">Popular Guides</h4>
           <ul className="space-y-2 text-sm">
-            {company.map((l) => (
+            {popular.map((l) => (
               <li key={l.href}>
                 <Link href={l.href} className="hover:text-primary transition-colors">
                   {l.label}
                 </Link>
               </li>
             ))}
-          </ul>
-        </div>
-
-        {/* Contact */}
-        <div>
-          <h4 className="mb-3 font-semibold text-white">Contact</h4>
-          <ul className="space-y-2 text-sm">
-            <li className="flex items-center gap-2">
-              <Mail className="h-4 w-4" /> info@nammabengaluru.com
-            </li>
-            <li className="flex items-center gap-2">
-              <Phone className="h-4 w-4" /> +91 80 1234 5678
-            </li>
           </ul>
         </div>
       </div>

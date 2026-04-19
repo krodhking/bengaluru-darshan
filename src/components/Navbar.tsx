@@ -7,9 +7,10 @@ import { useState, useEffect } from 'react';
 const links = [
   { href: '/', label: 'Home' },
   { href: '/places', label: 'Places' },
-  { href: '/hotels', label: 'Hotels' },
-  { href: '/cabs', label: 'Cabs' },
-  { href: '/packages', label: 'Packages' },
+  // Hidden for Phase 1 (content-first). Uncomment when ready:
+  // { href: '/hotels', label: 'Hotels' },
+  // { href: '/cabs', label: 'Cabs' },
+  // { href: '/packages', label: 'Packages' },
   { href: '/blog', label: 'Blog' },
 ];
 

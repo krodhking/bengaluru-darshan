@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Star, Package, Car, Hotel, ArrowRight } from 'lucide-react';
+import { Star, BookOpen, MapPin, Compass, ArrowRight } from 'lucide-react';
 
 const places = [
   { name: 'Lalbagh Botanical Garden', desc: 'A sprawling 240-acre garden with rare plants and a stunning glass house.', rating: 4.7, color: 'bg-green-600' },
@@ -8,16 +8,10 @@ const places = [
   { name: 'ISKCON Temple', desc: 'One of the largest ISKCON temples in the world, a spiritual marvel.', rating: 4.8, color: 'bg-rose-700' },
 ];
 
-const packages = [
-  { name: 'Heritage Walk', duration: '1 Day', price: 1499 },
-  { name: 'Weekend Getaway', duration: '2 Days / 1 Night', price: 4999 },
-  { name: 'Complete Explorer', duration: '3 Days / 2 Nights', price: 8999 },
-];
-
 const features = [
-  { icon: Package, title: 'Curated Packages', desc: 'Hand-picked itineraries covering the best of Bangalore.' },
-  { icon: Car, title: 'Reliable Cabs', desc: 'Comfortable rides with experienced local drivers.' },
-  { icon: Hotel, title: 'Best Hotels', desc: 'Verified stays from budget-friendly to luxury.' },
+  { icon: MapPin, title: 'Detailed Guides', desc: 'In-depth travel guides with practical tips, timings, and insider info.' },
+  { icon: Compass, title: 'Hidden Gems', desc: 'Discover off-beat destinations that most tourists miss.' },
+  { icon: BookOpen, title: 'Trip Itineraries', desc: 'Ready-made day trip and weekend plans from Bangalore.' },
 ];
 
 function Stars({ rating }: { rating: number }) {
@@ -43,20 +37,20 @@ export default function Home() {
             Discover the Magic of Bangalore
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-white/90 md:text-xl">
-            From lush gardens and historic palaces to vibrant street food and thriving tech hubs — explore everything the Garden City has to offer.
+            Your ultimate guide to Bangalore and South India — temples, treks, food trails, hidden gems, and weekend getaways.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Link
-              href="/packages"
+              href="/blog"
               className="rounded-full bg-white px-6 py-3 font-semibold text-[#e85d04] shadow-lg transition hover:scale-105 hover:shadow-xl"
             >
-              Explore Packages
+              Read Travel Guides
             </Link>
             <Link
               href="/places"
               className="rounded-full border-2 border-white px-6 py-3 font-semibold transition hover:bg-white hover:text-[#e85d04]"
             >
-              View Places
+              Explore Places
             </Link>
           </div>
         </div>
@@ -98,7 +92,7 @@ export default function Home() {
       {/* Why Choose Us */}
       <section className="bg-gray-50 px-4 py-16">
         <div className="mx-auto max-w-5xl text-center">
-          <h2 className="text-3xl font-bold">Why Choose Us</h2>
+          <h2 className="text-3xl font-bold">Your Travel Companion</h2>
           <div className="mt-10 grid gap-8 sm:grid-cols-3">
             {features.map((f) => (
               <div
@@ -116,43 +110,17 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Popular Packages */}
-      <section className="mx-auto max-w-7xl px-4 py-16">
-        <h2 className="text-center text-3xl font-bold">Popular Packages</h2>
-        <div className="mt-10 grid gap-6 sm:grid-cols-3">
-          {packages.map((pkg) => (
-            <div
-              key={pkg.name}
-              className="rounded-2xl border bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
-            >
-              <h3 className="text-lg font-bold">{pkg.name}</h3>
-              <p className="mt-1 text-sm text-gray-500">{pkg.duration}</p>
-              <p className="mt-4 text-2xl font-extrabold text-primary">
-                ₹{pkg.price.toLocaleString('en-IN')}
-                <span className="text-sm font-normal text-gray-400"> / person</span>
-              </p>
-              <Link
-                href="/packages"
-                className="mt-6 block rounded-lg bg-primary py-2.5 text-center font-semibold text-white transition hover:bg-primary-dark"
-              >
-                Book Now
-              </Link>
-            </div>
-          ))}
-        </div>
-      </section>
-
       {/* CTA Banner */}
       <section className="bg-gradient-to-r from-[#e85d04] to-[#dc2f02] px-4 py-16 text-center text-white">
-        <h2 className="text-3xl font-bold">Ready to explore Bangalore?</h2>
+        <h2 className="text-3xl font-bold">Ready to explore?</h2>
         <p className="mx-auto mt-2 max-w-lg text-white/90">
-          Plan your perfect trip with curated packages, reliable cabs, and the best hotels in the city.
+          Read our detailed travel guides, discover hidden gems, and plan your next adventure from Bangalore.
         </p>
         <Link
-          href="/packages"
+          href="/blog"
           className="mt-6 inline-block rounded-full bg-white px-8 py-3 font-semibold text-[#e85d04] shadow-lg transition hover:scale-105 hover:shadow-xl"
         >
-          Get Started
+          Browse All Guides
         </Link>
       </section>
     </>
