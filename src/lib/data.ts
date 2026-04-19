@@ -34,7 +34,8 @@ export async function getPackages(): Promise<Package[]> {
 
 export async function getBlogs(): Promise<Blog[]> {
   if (!supabase) return [];
-  const { data } = await supabase.from('blogs').select('id, title, slug, excerpt, cover_image, image_url, category, tags, read_time, author, published, created_at').eq('published', true).order('created_at', { ascending: false });
+  const { data, error } = await supabase.from('blogs').select('id, title, slug, excerpt, cover_image, image_url, category, tags, read_time, author, published, created_at').eq('published', true).order('created_at', { ascending: false });
+  if (error) console.error('Blogs fetch error:', error);
   return (data ?? []).map(b => ({ ...b, content: null }));
 }
 
