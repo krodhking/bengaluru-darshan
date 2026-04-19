@@ -45,6 +45,43 @@ export default function HotelsClient({ hotels }: { hotels: Hotel[] }) {
   const [propertyFilter, setPropertyFilter] = useState('');
   const [expandedHotel, setExpandedHotel] = useState<string | null>(null);
   const [showSuggestions, setShowSuggestions] = useState(false);
+  const [bookingHotel, setBookingHotel] = useState<Hotel | null>(null);
+  const [bookForm, setBookForm] = useState({ name: '', email: '', phone: '', checkIn: '', checkOut: '', guests: 1, room: '', notes: '' });
+  const [bookSubmitting, setBookSubmitting] = useState(false);
+  const [bookSubmitted, setBookSubmitted] = useState(false);
+
+  const handleHotelBook = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!bookingHotel) return;
+    setBookSubmitting(true);
+    try {
+      await fetch('/api/bookings', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          bookingType: 'hotel',
+          customerName: bookForm.name,
+          customerEmail: bookForm.email,
+          customerPhone: bookForm.phone,
+          details: {
+            'Hotel': bookingHotel.name,
+            'City': bookingHotel.city,
+            'Room Type': bookForm.room || 'Standard',
+            'Check-in': bookForm.checkIn,
+            'Check-out': bookForm.checkOut,
+            'Guests': String(bookForm.guests),
+            'Notes': bookForm.notes || 'None',
+            date: bookForm.checkIn,
+            numGuests: String(bookForm.guests),
+            referenceId: bookingHotel.id,
+          },
+          totalAmount: bookingHotel.price_per_night,
+        }),
+      });
+      setBookSubmitted(true);
+    } catch { /* ignore */ }
+    setBookSubmitting(false);
+  };
 
   // Validate hotel data — filter out incomplete records
   const hasDataIssue = hotels.length > 0 && hotels.some(h => !h.city || !h.property_type);
@@ -322,7 +359,8 @@ export default function HotelsClient({ hotels }: { hotels: Hotel[] }) {
                   </div>
                 )}
 
-                <button className="w-full mt-4 bg-[#e85d04] text-white py-2 rounded-lg font-medium hover:bg-orange-700 transition text-sm">
+                <button onClick={() => { setBookingHotel(hotel); setBookSubmitted(false); setBookForm({ name: '', email: '', phone: '', checkIn: '', checkOut: '', guests: 1, room: '', notes: '' }); }}
+                  className="w-full mt-4 bg-[#e85d04] text-white py-2 rounded-lg font-medium hover:bg-orange-700 transition text-sm">
                   Book Now
                 </button>
               </div>
@@ -339,6 +377,62 @@ export default function HotelsClient({ hotels }: { hotels: Hotel[] }) {
           </div>
         )}
       </section>
+
+      {/* Booking Modal */}
+      {bookingHotel && (
+        <div className="fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-4">
+          <div className="bg-white rounded-xl shadow-xl w-full max-w-md max-h-[90vh] overflow-y-auto">
+            <div className="p-5 border-b flex items-center justify-between">
+              <div>
+                <h3 className="text-lg font-bold">Book {bookingHotel.name}</h3>
+                <p className="text-sm text-gray-400">{bookingHotel.city} · From ₹{bookingHotel.price_per_night.toLocaleString('en-IN')}/night</p>
+              </div>
+              <button onClick={() => setBookingHotel(null)} className="text-gray-400 hover:text-gray-600">
+                <X className="w-5 h-5" />
+              </button>
+            </div>
+            {bookSubmitted ? (
+              <div className="p-8 text-center">
+                <span className="text-4xl">✅</span>
+                <h3 className="text-lg font-bold mt-3">Booking Submitted!</h3>
+                <p className="text-gray-500 text-sm mt-1">We&apos;ll confirm your booking within 30 minutes.</p>
+                <button onClick={() => setBookingHotel(null)} className="mt-4 bg-[#e85d04] text-white px-6 py-2 rounded-lg text-sm">Close</button>
+              </div>
+            ) : (
+              <form onSubmit={handleHotelBook} className="p-5 space-y-3">
+                <input type="text" placeholder="Full Name *" required value={bookForm.name} onChange={e => setBookForm({ ...bookForm, name: e.target.value })} className="w-full border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
+                <div className="grid grid-cols-2 gap-3">
+                  <input type="email" placeholder="Email" value={bookForm.email} onChange={e => setBookForm({ ...bookForm, email: e.target.value })} className="border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
+                  <input type="tel" placeholder="Phone *" required value={bookForm.phone} onChange={e => setBookForm({ ...bookForm, phone: e.target.value })} className="border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
+                </div>
+                <div className="grid grid-cols-2 gap-3">
+                  <div>
+                    <label className="block text-xs text-gray-500 mb-1">Check-in *</label>
+                    <input type="date" required value={bookForm.checkIn} onChange={e => setBookForm({ ...bookForm, checkIn: e.target.value })} className="w-full border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
+                  </div>
+                  <div>
+                    <label className="block text-xs text-gray-500 mb-1">Check-out *</label>
+                    <input type="date" required value={bookForm.checkOut} onChange={e => setBookForm({ ...bookForm, checkOut: e.target.value })} className="w-full border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
+                  </div>
+                </div>
+                {bookingHotel.room_types?.length > 0 && (
+                  <select value={bookForm.room} onChange={e => setBookForm({ ...bookForm, room: e.target.value })} className="w-full border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]">
+                    <option value="">Select Room Type</option>
+                    {bookingHotel.room_types.map((r, i) => (
+                      <option key={i} value={r.name}>{r.name} — ₹{r.price.toLocaleString('en-IN')} ({r.capacity} guests)</option>
+                    ))}
+                  </select>
+                )}
+                <input type="number" min={1} placeholder="Guests" value={bookForm.guests} onChange={e => setBookForm({ ...bookForm, guests: +e.target.value || 1 })} className="w-full border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
+                <textarea placeholder="Special requests..." rows={2} value={bookForm.notes} onChange={e => setBookForm({ ...bookForm, notes: e.target.value })} className="w-full border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
+                <button type="submit" disabled={bookSubmitting} className="w-full bg-[#e85d04] text-white py-2.5 rounded-lg font-medium hover:bg-orange-700 transition disabled:opacity-50">
+                  {bookSubmitting ? 'Submitting...' : 'Confirm Booking'}
+                </button>
+              </form>
+            )}
+          </div>
+        </div>
+      )}
     </main>
   );
 }

@@ -1,6 +1,7 @@
 export const dynamic = 'force-dynamic';
 import { Clock, Hotel, Car, UtensilsCrossed, MapPin } from 'lucide-react';
 import { getPackages } from '@/lib/data';
+import PackageBookButton from '@/components/PackageBookButton';
 
 const bgColors = ['bg-orange-200', 'bg-blue-200', 'bg-green-200', 'bg-pink-200'];
 
@@ -47,9 +48,7 @@ export default async function PackagesPage() {
                   ))}
                 </div>
 
-                <button className="bg-[#e85d04] text-white px-6 py-2.5 rounded-lg font-medium hover:bg-orange-700 transition">
-                  Book This Package
-                </button>
+                <PackageBookButton pkg={pkg} />
               </div>
             </div>
           </div>

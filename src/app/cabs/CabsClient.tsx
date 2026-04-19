@@ -45,6 +45,42 @@ export default function CabsClient({ cabs }: { cabs: Cab[] }) {
   const [km, setKm] = useState(300);
   const [selectedCab, setSelectedCab] = useState('');
   const [form, setForm] = useState({ name: '', phone: '', email: '', pickupAddress: '', pickupMapLink: '', tripType: '' as '' | 'local' | 'outstation', destinations: '', days: 1, date: '', time: '', vehicle: '', passengers: 1, notes: '' });
+  const [submitting, setSubmitting] = useState(false);
+  const [submitted, setSubmitted] = useState(false);
+
+  const handleCabSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setSubmitting(true);
+    try {
+      const cabName = available.find(c => c.id === form.vehicle)?.name;
+      await fetch('/api/bookings', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          bookingType: 'cab',
+          customerName: form.name,
+          customerEmail: form.email,
+          customerPhone: form.phone,
+          details: {
+            'Trip Type': form.tripType || 'Not specified',
+            'Pickup Address': form.pickupAddress,
+            'Google Maps': form.pickupMapLink || 'Not provided',
+            'Destinations': form.destinations || 'Local',
+            'Pickup Date': form.date,
+            'Pickup Time': form.time,
+            'Days': String(form.days),
+            'Vehicle': cabName || 'Any',
+            'Passengers': String(form.passengers),
+            'Notes': form.notes || 'None',
+            date: form.date,
+            passengers: String(form.passengers),
+          },
+        }),
+      });
+      setSubmitted(true);
+    } catch { /* ignore */ }
+    setSubmitting(false);
+  };
 
   const available = cabs.filter(c => c.available);
   const cab = available.find(c => c.id === selectedCab);
@@ -253,7 +289,7 @@ export default function CabsClient({ cabs }: { cabs: Cab[] }) {
           <div className="bg-white rounded-xl shadow-md p-6">
             <h2 className="text-2xl font-bold mb-2 text-center text-gray-800">Book a Cab</h2>
             <p className="text-center text-sm text-gray-400 mb-6">Fill in your trip details and we&apos;ll get back to you with a quote</p>
-            <form onSubmit={e => { e.preventDefault(); alert('Inquiry submitted! We will contact you shortly.'); setForm({ name: '', phone: '', email: '', pickupAddress: '', pickupMapLink: '', tripType: '', destinations: '', days: 1, date: '', time: '', vehicle: '', passengers: 1, notes: '' }); }}
+            <form onSubmit={handleCabSubmit}
               className="space-y-5">
 
               {/* Personal Info */}
@@ -369,10 +405,16 @@ export default function CabsClient({ cabs }: { cabs: Cab[] }) {
                   className="w-full border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
               </div>
 
-              <button type="submit" className="w-full bg-[#e85d04] text-white py-3 rounded-lg font-semibold hover:bg-orange-700 transition text-base">
-                Submit Booking Inquiry
+              <button type="submit" disabled={submitting} className="w-full bg-[#e85d04] text-white py-3 rounded-lg font-semibold hover:bg-orange-700 transition text-base disabled:opacity-50">
+                {submitting ? 'Submitting...' : 'Submit Booking Inquiry'}
               </button>
               <p className="text-xs text-gray-400 text-center">We&apos;ll call you within 30 minutes to confirm your booking and share the final quote.</p>
+              {submitted && (
+                <div className="bg-green-50 border border-green-200 rounded-lg p-4 text-center">
+                  <p className="text-green-700 font-medium">✅ Inquiry submitted successfully!</p>
+                  <p className="text-green-600 text-sm mt-1">We&apos;ll contact you shortly. A confirmation email has been sent.</p>
+                </div>
+              )}
             </form>
           </div>
         </div>

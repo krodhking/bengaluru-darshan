@@ -83,13 +83,17 @@ Schema is in `supabase/schema.sql` with sample data included.
 - Footer
 
 ### Not Working / Not Implemented
-- **Booking form uses hardcoded sample data** — does NOT call `createBooking()` or save to Supabase
-- **No email notifications** — no confirmation to customer, no alert to owner on new booking
 - **Admin is client-side only** — uses local state, not connected to Supabase
 - **No authentication** — admin page is publicly accessible
 - **No image uploads** — all image_url fields are placeholder paths
 - **No payment integration**
 - **Not deployed** — runs locally only
+
+## Booking System
+
+All bookings (cabs, hotels, packages) go through `/api/bookings` → saves to Supabase + sends Gmail notifications. See [STEERING-BOOKINGS.md](./STEERING-BOOKINGS.md) for full details.
+
+**⚠️ PENDING:** Gmail credentials not yet configured. Bookings save to DB but emails won't send until setup is done. Steps are in the bookings steering file.
 
 ## Design Decisions
 
@@ -103,7 +107,9 @@ Schema is in `supabase/schema.sql` with sample data included.
 
 Stored in `.env.local`:
 - `NEXT_PUBLIC_SUPABASE_URL`
-- `NEXT_PUBLIC_SUPABASE_ANON_KEY`
+- `NEXT_PUBLIC_SUPABASE_ANON_KEY` (or `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`)
+- `GMAIL_USER` — Gmail address for booking notifications
+- `GMAIL_APP_PASSWORD` — Gmail app password (Settings → Security → App Passwords)
 
 ## Upcoming / Planned
 
@@ -127,3 +133,4 @@ npm run lint     # ESLint
 - [STEERING-CABS.md](./STEERING-CABS.md) — Cab feature: pricing model, vehicles, inquiry form
 - [STEERING-HOTELS.md](./STEERING-HOTELS.md) — Hotel feature: multi-city search, filters, room types
 - [STEERING-BLOGS.md](./STEERING-BLOGS.md) — Blog feature: rich content renderer, categories, Lepakshi temple
+- [STEERING-BOOKINGS.md](./STEERING-BOOKINGS.md) — Booking system: API, email notifications, Gmail setup
