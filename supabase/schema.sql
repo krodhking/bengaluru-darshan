@@ -38,6 +38,11 @@ CREATE TABLE cabs (
   capacity INTEGER NOT NULL,
   price_per_km NUMERIC(10, 2) NOT NULL,
   price_per_day NUMERIC(10, 2) NOT NULL,
+  min_km_per_day INTEGER NOT NULL DEFAULT 250,
+  driver_batta NUMERIC(10, 2) NOT NULL DEFAULT 400,
+  local_8hr_80km NUMERIC(10, 2),
+  local_extra_km NUMERIC(10, 2),
+  local_extra_hr NUMERIC(10, 2),
   image_url TEXT,
   available BOOLEAN DEFAULT true,
   created_at TIMESTAMPTZ DEFAULT now()
@@ -107,12 +112,14 @@ INSERT INTO hotels (id, name, description, image_url, star_rating, price_per_nig
   ('b2c3d4e5-0002-4000-8000-000000000004', 'OYO Townhouse', 'A budget-friendly hotel with modern amenities, ideal for solo travelers and short business trips.', '/images/hotels/oyo-townhouse.jpg', 3, 1800.00, ARRAY['WiFi', 'AC', 'TV', 'Parking'], 'Koramangala, Bangalore 560034', '+91-9313931393');
 
 -- Cabs
-INSERT INTO cabs (id, vehicle_type, name, capacity, price_per_km, price_per_day, image_url, available) VALUES
-  ('c3d4e5f6-0003-4000-8000-000000000001', 'hatchback', 'Swift Dzire', 4, 12.00, 1800.00, '/images/cabs/hatchback.jpg', true),
-  ('c3d4e5f6-0003-4000-8000-000000000002', 'sedan', 'Honda City', 4, 15.00, 2500.00, '/images/cabs/sedan.jpg', true),
-  ('c3d4e5f6-0003-4000-8000-000000000003', 'suv', 'Toyota Innova Crysta', 7, 18.00, 3500.00, '/images/cabs/suv.jpg', true),
-  ('c3d4e5f6-0003-4000-8000-000000000004', 'tempo_traveller', 'Force Traveller', 12, 22.00, 5000.00, '/images/cabs/tempo.jpg', true),
-  ('c3d4e5f6-0003-4000-8000-000000000005', 'bus', 'Ashok Leyland Mini Bus', 30, 30.00, 10000.00, '/images/cabs/bus.jpg', false);
+INSERT INTO cabs (id, vehicle_type, name, capacity, price_per_km, price_per_day, min_km_per_day, driver_batta, local_8hr_80km, local_extra_km, local_extra_hr, image_url, available) VALUES
+  ('c3d4e5f6-0003-4000-8000-000000000001', 'hatchback', 'Swift Dzire', 4, 12.00, 2400.00, 250, 400.00, 1800.00, 12.00, 150.00, '/images/cabs/hatchback.jpg', true),
+  ('c3d4e5f6-0003-4000-8000-000000000002', 'sedan', 'Toyota Etios', 4, 14.00, 2800.00, 250, 400.00, 2200.00, 14.00, 175.00, '/images/cabs/sedan.jpg', true),
+  ('c3d4e5f6-0003-4000-8000-000000000003', 'suv', 'Toyota Innova Crysta', 7, 18.00, 3800.00, 250, 500.00, 3200.00, 18.00, 200.00, '/images/cabs/suv.jpg', true),
+  ('c3d4e5f6-0003-4000-8000-000000000004', 'suv', 'Toyota Innova', 7, 16.00, 3500.00, 250, 500.00, 2800.00, 16.00, 200.00, '/images/cabs/suv.jpg', true),
+  ('c3d4e5f6-0003-4000-8000-000000000005', 'tempo_traveller', 'Force Traveller (12-seater)', 12, 22.00, 5500.00, 250, 600.00, 4500.00, 22.00, 250.00, '/images/cabs/tempo.jpg', true),
+  ('c3d4e5f6-0003-4000-8000-000000000006', 'tempo_traveller', 'Force Traveller (17-seater)', 17, 26.00, 6500.00, 300, 600.00, 5500.00, 26.00, 300.00, '/images/cabs/tempo.jpg', true),
+  ('c3d4e5f6-0003-4000-8000-000000000007', 'bus', 'Mini Bus (25-seater)', 25, 32.00, 9000.00, 300, 800.00, NULL, NULL, NULL, '/images/cabs/bus.jpg', true);
 
 -- Packages
 INSERT INTO packages (id, name, description, image_url, duration, price, includes_hotel, includes_cab, places, itinerary) VALUES

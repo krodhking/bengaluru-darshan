@@ -28,8 +28,8 @@ const initHotels: Hotel[] = [
   { id: uid(), name: 'Lemon Tree Premier', description: 'Business hotel', image_url: null, star_rating: 4, price_per_night: 4000, amenities: ['wifi', 'gym'], location: 'Whitefield', contact: null, created_at: now() },
 ];
 const initCabs: Cab[] = [
-  { id: uid(), vehicle_type: 'sedan', name: 'Swift Dzire', capacity: 4, price_per_km: 12, price_per_day: 2500, image_url: null, available: true, created_at: now() },
-  { id: uid(), vehicle_type: 'suv', name: 'Toyota Innova', capacity: 7, price_per_km: 18, price_per_day: 3500, image_url: null, available: true, created_at: now() },
+  { id: uid(), vehicle_type: 'sedan', name: 'Swift Dzire', capacity: 4, price_per_km: 12, price_per_day: 2400, min_km_per_day: 250, driver_batta: 400, local_8hr_80km: 1800, local_extra_km: 12, local_extra_hr: 150, image_url: null, available: true, created_at: now() },
+  { id: uid(), vehicle_type: 'suv', name: 'Toyota Innova', capacity: 7, price_per_km: 16, price_per_day: 3500, min_km_per_day: 250, driver_batta: 500, local_8hr_80km: 2800, local_extra_km: 16, local_extra_hr: 200, image_url: null, available: true, created_at: now() },
 ];
 const initPackages: Pkg[] = [
   { id: uid(), name: 'Heritage Walk', description: '1-day heritage tour', image_url: null, duration: '1 day', price: 1500, includes_hotel: false, includes_cab: true, places: ['Bangalore Palace', 'Vidhana Soudha'], itinerary: [{ day: 1, title: 'Heritage Day', activities: ['Palace visit', 'Soudha photo stop'] }], created_at: now() },

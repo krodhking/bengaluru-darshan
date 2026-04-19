@@ -22,7 +22,7 @@ export default function Footer() {
         <div>
           <div className="mb-3 flex items-center gap-2 text-lg font-bold text-white">
             <MapPin className="h-5 w-5 text-primary" />
-            Namma Bengaluru Tours
+            Bengaluru Darshan
           </div>
           <p className="text-sm">Explore the Garden City</p>
         </div>
@@ -70,7 +70,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-gray-700 py-4 text-center text-xs text-gray-500">
-        © {new Date().getFullYear()} Namma Bengaluru Tours. All rights reserved.
+        © {new Date().getFullYear()} Bengaluru Darshan. All rights reserved.
       </div>
     </footer>
   );

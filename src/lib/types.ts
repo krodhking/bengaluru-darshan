@@ -31,6 +31,11 @@ export interface Cab {
   capacity: number;
   price_per_km: number;
   price_per_day: number;
+  min_km_per_day: number;
+  driver_batta: number;
+  local_8hr_80km: number | null;
+  local_extra_km: number | null;
+  local_extra_hr: number | null;
   image_url: string | null;
   available: boolean;
   created_at: string;

@@ -1,17 +1,13 @@
+export const dynamic = 'force-dynamic';
 import Link from 'next/link';
 import { User, Calendar } from 'lucide-react';
-import type { Blog } from '@/lib/types';
-
-const blogs: Blog[] = [
-  { id: '1', title: '10 Must-Visit Places in Bangalore', slug: 'must-visit-places', content: '', excerpt: 'From the lush Lalbagh gardens to the majestic Bangalore Palace, discover the top attractions that make Bangalore a traveler\'s delight.', image_url: null, author: 'Priya Sharma', published: true, created_at: '2025-03-15' },
-  { id: '2', title: 'The Ultimate Bangalore Food Guide', slug: 'food-guide', content: '', excerpt: 'Explore Bangalore\'s legendary food scene — from crispy dosas at Vidyarthi Bhavan to craft beer at Toit. A foodie\'s complete handbook.', image_url: null, author: 'Rahul Menon', published: true, created_at: '2025-03-20' },
-  { id: '3', title: 'Best Weekend Getaways from Bangalore', slug: 'weekend-getaways', content: '', excerpt: 'Escape the city buzz with these stunning weekend destinations within driving distance — Coorg, Chikmagalur, Nandi Hills, and more.', image_url: null, author: 'Ananya Rao', published: true, created_at: '2025-04-01' },
-  { id: '4', title: 'A Walk Through Bangalore\'s History', slug: 'bangalore-history', content: '', excerpt: 'Trace the city\'s journey from Kempe Gowda\'s mud fort to India\'s Silicon Valley. A fascinating look at Bangalore through the centuries.', image_url: null, author: 'Vikram Das', published: true, created_at: '2025-04-10' },
-];
+import { getBlogs } from '@/lib/data';
 
 const bgColors = ['bg-rose-200', 'bg-amber-200', 'bg-teal-200', 'bg-indigo-200'];
 
-export default function BlogPage() {
+export default async function BlogPage() {
+  const blogs = await getBlogs();
+
   return (
     <main className="min-h-screen">
       <section className="bg-[#e85d04] text-white py-16 text-center">

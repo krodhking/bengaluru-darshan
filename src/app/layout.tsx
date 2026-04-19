@@ -7,7 +7,7 @@ import Footer from '@/components/Footer';
 const inter = Inter({ variable: '--font-inter', subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'Namma Bengaluru Tours - Explore Bangalore',
+  title: 'Bengaluru Darshan - Explore Bangalore',
   description:
     'Discover the best places, hotels, cabs, and tour packages in Bangalore — the Garden City of India.',
 };

@@ -1,43 +1,12 @@
+export const dynamic = 'force-dynamic';
 import { Clock, Hotel, Car, UtensilsCrossed, MapPin } from 'lucide-react';
-import type { Package } from '@/lib/types';
-
-const packages: Package[] = [
-  {
-    id: '1', name: 'Heritage Walk', description: 'Explore the rich history and culture of Bangalore with guided walks through heritage sites, ancient temples, and colonial-era buildings.', image_url: null, duration: '1 Day', price: 2500,
-    includes_hotel: false, includes_cab: true, places: ['Bangalore Palace', 'Tipu Sultan Palace', 'Bull Temple'],
-    itinerary: [{ day: 1, title: 'Heritage Exploration', activities: ['Visit Bangalore Palace', 'Explore Tipu Sultan\'s Summer Palace', 'Lunch at traditional restaurant', 'Bull Temple & Dodda Ganesha Temple', 'Evening at Lalbagh'] }],
-    created_at: '',
-  },
-  {
-    id: '2', name: 'Weekend Getaway', description: 'A perfect two-day escape covering Bangalore\'s top attractions, gardens, and culinary hotspots with comfortable hotel stay.', image_url: null, duration: '2 Days / 1 Night', price: 6500,
-    includes_hotel: true, includes_cab: true, places: ['Lalbagh', 'Cubbon Park', 'MG Road', 'Bangalore Palace'],
-    itinerary: [
-      { day: 1, title: 'City Highlights', activities: ['Pickup from airport/station', 'Lalbagh Botanical Garden', 'Lunch at MTR', 'Cubbon Park & Museum', 'MG Road shopping', 'Check-in hotel'] },
-      { day: 2, title: 'Culture & Cuisine', activities: ['Breakfast at hotel', 'Bangalore Palace tour', 'ISKCON Temple visit', 'Lunch at Vidyarthi Bhavan', 'KR Market walk', 'Drop to airport/station'] },
-    ],
-    created_at: '',
-  },
-  {
-    id: '3', name: 'Complete Explorer', description: 'The ultimate Bangalore experience — three days covering every major attraction, local cuisine, shopping districts, and hidden gems.', image_url: null, duration: '3 Days / 2 Nights', price: 12000,
-    includes_hotel: true, includes_cab: true, places: ['Lalbagh', 'Cubbon Park', 'Bangalore Palace', 'Nandi Hills', 'Wonderla'],
-    itinerary: [
-      { day: 1, title: 'Welcome to Bangalore', activities: ['Airport pickup', 'Lalbagh Botanical Garden', 'Lunch at Mavalli Tiffin Rooms', 'Cubbon Park', 'MG Road & Brigade Road', 'Dinner at Koshy\'s'] },
-      { day: 2, title: 'Heritage & Spirituality', activities: ['Nandi Hills sunrise trip', 'Breakfast at hilltop', 'ISKCON Temple', 'Bangalore Palace', 'Bull Temple', 'Evening at UB City Mall'] },
-      { day: 3, title: 'Fun & Farewell', activities: ['Wonderla Amusement Park (half day)', 'Lunch at park', 'KR Market flower market', 'Tipu Sultan Palace', 'Farewell dinner', 'Airport drop'] },
-    ],
-    created_at: '',
-  },
-  {
-    id: '4', name: 'Food Trail', description: 'A culinary journey through Bangalore\'s legendary eateries, street food stalls, and craft breweries. Perfect for food enthusiasts.', image_url: null, duration: '1 Day', price: 3000,
-    includes_hotel: false, includes_cab: true, places: ['VV Puram Food Street', 'KR Market', 'Indiranagar'],
-    itinerary: [{ day: 1, title: 'Taste of Bangalore', activities: ['Breakfast at Vidyarthi Bhavan (iconic dosa)', 'KR Market spice tour', 'Lunch at Nagarjuna (Andhra meals)', 'VV Puram Food Street walk', 'Craft brewery tour in Indiranagar', 'Dinner at Toit Brewpub'] }],
-    created_at: '',
-  },
-];
+import { getPackages } from '@/lib/data';
 
 const bgColors = ['bg-orange-200', 'bg-blue-200', 'bg-green-200', 'bg-pink-200'];
 
-export default function PackagesPage() {
+export default async function PackagesPage() {
+  const packages = await getPackages();
+
   return (
     <main className="min-h-screen">
       <section className="bg-[#e85d04] text-white py-16 text-center">
@@ -70,7 +39,7 @@ export default function PackagesPage() {
 
                 <div className="bg-gray-50 rounded-lg p-4 mb-4">
                   <h3 className="font-semibold text-sm mb-2">Itinerary</h3>
-                  {pkg.itinerary.map(day => (
+                  {pkg.itinerary.map((day: { day: number; title: string; activities: string[] }) => (
                     <div key={day.day} className="mb-2 last:mb-0">
                       <p className="text-sm font-medium text-[#e85d04]">Day {day.day}: {day.title}</p>
                       <p className="text-xs text-gray-500">{day.activities.join(' → ')}</p>

@@ -30,7 +30,7 @@ export default function Navbar() {
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3">
         <Link href="/" className="flex items-center gap-2 text-xl font-bold">
           <MapPin className="h-6 w-6 text-primary" />
-          <span className="text-primary">Namma Bengaluru Tours</span>
+          <span className="text-primary">Bengaluru Darshan</span>
         </Link>
 
         {/* Desktop */}
