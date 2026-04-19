@@ -122,6 +122,8 @@ After Dubare, you can begin your drive back to Bangalore via Kushalnagar and Mys
 
 ## Accommodation Tips
 
+{{affiliate:Coorg}}
+
 Coorg is famous for its **homestays**, and staying at one is half the experience.
 
 - **Budget (₹1,000–₹2,500/night):** Look for homestays in and around Madikeri town. Many offer home-cooked Kodava meals.

@@ -150,6 +150,8 @@ Malnad cuisine is hearty, flavourful, and built around rice, coconut, and local 
 
 ## Budget Tips
 
+{{affiliate:Chikmagalur}}
+
 - **Travel in a group** and split cab costs — a round trip from Bangalore can cost as little as ₹1,500 per person.
 - **Book homestays directly** by calling the owners instead of using aggregator apps — you'll often get better rates and meal inclusions.
 - **Carry snacks and water** for treks; there are no shops on most trails.

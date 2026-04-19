@@ -76,6 +76,8 @@ The sacrifice of Jatayu is celebrated not just at Lepakshi but across South Indi
 
 ## Practical Information for Visitors
 
+{{affiliate:Lepakshi}}
+
 ### How to Get There
 
 - **From Bangalore:** 120 km, about 2.5 hours by car via NH44

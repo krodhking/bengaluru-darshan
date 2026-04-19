@@ -20,6 +20,8 @@ Hampi is approximately **350 km from Bangalore**, and you have several options t
 
 ## Where to Stay: Hospet vs Hampi
 
+{{affiliate:Hampi}}
+
 ### Hospet
 
 - Located **13 km from Hampi**, Hospet is a proper town with ATMs, hospitals, restaurants, and a wider range of hotels.

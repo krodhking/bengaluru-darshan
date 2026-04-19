@@ -111,6 +111,37 @@ Stored in `.env.local`:
 - `GMAIL_USER` — Gmail address for booking notifications
 - `GMAIL_APP_PASSWORD` — Gmail app password (Settings → Security → App Passwords)
 
+## Business Plan & Roadmap
+
+### Phase 1: Content First (Current)
+- Focus on writing 30-50 quality blog posts (SEO traffic)
+- Navbar shows only: Home, Places, Blog
+- Cabs, Hotels, Packages, Booking pages are built but hidden from nav
+- Deploy site on Vercel
+- Set up Google Search Console for indexing
+- Create Google My Business listing
+- Start Instagram page with travel content
+
+### Phase 2: Monetize with Affiliates
+- Sign up for Booking.com affiliate (easy approval)
+- Sign up for CueLinks (MakeMyTrip/Goibibo access)
+- Add affiliate IDs to env vars — links are already embedded in blogs
+- Track which blogs drive the most hotel clicks
+- Add affiliate boxes to all destination blogs
+
+### Phase 3: Full Booking Platform
+- Uncomment Cabs, Hotels, Packages in navbar
+- Partner with 2-3 local cab operators
+- Set up Gmail notifications for bookings
+- Add payment integration (Razorpay)
+- Connect admin dashboard to Supabase for managing bookings
+
+## Current Phase: Phase 1 — Content First
+
+**Priority:** Write blogs → Deploy → SEO → Get organic traffic
+
+Cabs/Hotels/Packages code is complete and ready — just hidden from navigation. All features can be re-enabled by uncommenting lines in `Navbar.tsx` and `Footer.tsx`.
+
 ## Upcoming / Planned
 
 1. Wire booking form to actually save to Supabase via API route
@@ -132,5 +163,6 @@ npm run lint     # ESLint
 
 - [STEERING-CABS.md](./STEERING-CABS.md) — Cab feature: pricing model, vehicles, inquiry form
 - [STEERING-HOTELS.md](./STEERING-HOTELS.md) — Hotel feature: multi-city search, filters, room types
-- [STEERING-BLOGS.md](./STEERING-BLOGS.md) — Blog feature: rich content renderer, categories, Lepakshi temple
+- [STEERING-BLOGS.md](./STEERING-BLOGS.md) — Blog feature: rich content renderer, categories, Supabase Storage
 - [STEERING-BOOKINGS.md](./STEERING-BOOKINGS.md) — Booking system: API, email notifications, Gmail setup
+- [STEERING-AFFILIATE.md](./STEERING-AFFILIATE.md) — Affiliate marketing: Booking.com, MakeMyTrip, blog integration

@@ -105,6 +105,8 @@ End your Coonoor exploration with a visit to a **tea factory**. The **Highfield 
 
 ## Where to Stay
 
+{{affiliate:Ooty}}
+
 ### In Ooty
 - **Budget:** Hotel Lakeview, YWCA Anandagiri — clean rooms starting around ₹1,000–₹1,500/night
 - **Mid-range:** Gem Park, Hotel Darshan — comfortable stays with good views, ₹2,500–₹4,000/night

@@ -1,5 +1,7 @@
 'use client';
 
+import AffiliateBox from './AffiliateBox';
+
 /**
  * Simple markdown-style renderer for blog content.
  * 
@@ -77,6 +79,13 @@ export default function BlogContent({ content }: { content: string }) {
     const imgMatch = line.trim().match(/^!\[(.*)?\]\((.+)\)$/);
     if (imgMatch) {
       elements.push(<BlogImage key={i} alt={imgMatch[1] || ''} src={imgMatch[2]} />);
+      i++; continue;
+    }
+
+    // Affiliate box: {{affiliate:Destination}}
+    const affMatch = line.trim().match(/^\{\{affiliate:(.+)\}\}$/);
+    if (affMatch) {
+      elements.push(<AffiliateBox key={i} destination={affMatch[1].trim()} />);
       i++; continue;
     }
 
