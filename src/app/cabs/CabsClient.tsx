@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { Users, IndianRupee, Car, Calculator, Phone, MapPin, Calendar } from 'lucide-react';
+import { Users, IndianRupee, Car, Calculator, Phone, MapPin, Calendar, Clock, Link2, Route } from 'lucide-react';
 import type { Cab } from '@/lib/types';
 
 const typeLabels: Record<string, string> = {
@@ -44,7 +44,7 @@ export default function CabsClient({ cabs }: { cabs: Cab[] }) {
   const [days, setDays] = useState(1);
   const [km, setKm] = useState(300);
   const [selectedCab, setSelectedCab] = useState('');
-  const [form, setForm] = useState({ name: '', phone: '', pickup: '', drop: '', date: '', vehicle: '', notes: '' });
+  const [form, setForm] = useState({ name: '', phone: '', email: '', pickupAddress: '', pickupMapLink: '', tripType: '' as '' | 'local' | 'outstation', destinations: '', days: 1, date: '', time: '', vehicle: '', passengers: 1, notes: '' });
 
   const available = cabs.filter(c => c.available);
   const cab = available.find(c => c.id === selectedCab);
@@ -251,52 +251,128 @@ export default function CabsClient({ cabs }: { cabs: Cab[] }) {
       <section id="inquiry" className="bg-gray-50 py-12">
         <div className="max-w-2xl mx-auto px-4">
           <div className="bg-white rounded-xl shadow-md p-6">
-            <h2 className="text-2xl font-bold mb-6 text-center text-gray-800">Booking Inquiry</h2>
-            <form onSubmit={e => { e.preventDefault(); alert('Inquiry submitted! We will contact you shortly.'); setForm({ name: '', phone: '', pickup: '', drop: '', date: '', vehicle: '', notes: '' }); }}
-              className="space-y-4">
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div className="relative">
-                  <Users className="absolute left-3 top-2.5 w-4 h-4 text-gray-400" />
-                  <input type="text" placeholder="Your Name" required value={form.name} onChange={e => setForm({ ...form, name: e.target.value })}
-                    className="w-full border rounded-lg pl-9 pr-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
+            <h2 className="text-2xl font-bold mb-2 text-center text-gray-800">Book a Cab</h2>
+            <p className="text-center text-sm text-gray-400 mb-6">Fill in your trip details and we&apos;ll get back to you with a quote</p>
+            <form onSubmit={e => { e.preventDefault(); alert('Inquiry submitted! We will contact you shortly.'); setForm({ name: '', phone: '', email: '', pickupAddress: '', pickupMapLink: '', tripType: '', destinations: '', days: 1, date: '', time: '', vehicle: '', passengers: 1, notes: '' }); }}
+              className="space-y-5">
+
+              {/* Personal Info */}
+              <fieldset>
+                <legend className="text-sm font-semibold text-gray-700 mb-3">Personal Details</legend>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div className="relative">
+                    <Users className="absolute left-3 top-2.5 w-4 h-4 text-gray-400" />
+                    <input type="text" placeholder="Full Name *" required value={form.name} onChange={e => setForm({ ...form, name: e.target.value })}
+                      className="w-full border rounded-lg pl-9 pr-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
+                  </div>
+                  <div className="relative">
+                    <Phone className="absolute left-3 top-2.5 w-4 h-4 text-gray-400" />
+                    <input type="tel" placeholder="Phone Number *" required value={form.phone} onChange={e => setForm({ ...form, phone: e.target.value })}
+                      className="w-full border rounded-lg pl-9 pr-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
+                  </div>
                 </div>
-                <div className="relative">
-                  <Phone className="absolute left-3 top-2.5 w-4 h-4 text-gray-400" />
-                  <input type="tel" placeholder="Phone Number" required value={form.phone} onChange={e => setForm({ ...form, phone: e.target.value })}
-                    className="w-full border rounded-lg pl-9 pr-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
-                </div>
-              </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div className="relative">
-                  <MapPin className="absolute left-3 top-2.5 w-4 h-4 text-gray-400" />
-                  <input type="text" placeholder="Pickup Location" required value={form.pickup} onChange={e => setForm({ ...form, pickup: e.target.value })}
-                    className="w-full border rounded-lg pl-9 pr-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
-                </div>
-                <div className="relative">
-                  <MapPin className="absolute left-3 top-2.5 w-4 h-4 text-gray-400" />
-                  <input type="text" placeholder="Drop Location" required value={form.drop} onChange={e => setForm({ ...form, drop: e.target.value })}
-                    className="w-full border rounded-lg pl-9 pr-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
-                </div>
-              </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div className="relative">
-                  <Calendar className="absolute left-3 top-2.5 w-4 h-4 text-gray-400" />
-                  <input type="date" required value={form.date} onChange={e => setForm({ ...form, date: e.target.value })}
-                    className="w-full border rounded-lg pl-9 pr-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
-                </div>
-                <select value={form.vehicle} onChange={e => setForm({ ...form, vehicle: e.target.value })}
-                  className="border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]">
-                  <option value="">Select Vehicle</option>
-                  {available.map(c => (
-                    <option key={c.id} value={c.id}>{c.name} ({typeLabels[c.vehicle_type]})</option>
+              </fieldset>
+
+              {/* Trip Type */}
+              <fieldset>
+                <legend className="text-sm font-semibold text-gray-700 mb-3">Trip Details</legend>
+                <div className="flex gap-3 mb-4">
+                  {([['local', 'Local (within Bangalore)'], ['outstation', 'Outstation']] as const).map(([val, label]) => (
+                    <button type="button" key={val} onClick={() => setForm({ ...form, tripType: val })}
+                      className={`flex-1 py-2 rounded-lg text-sm font-medium transition border ${form.tripType === val ? 'bg-[#e85d04] text-white border-[#e85d04]' : 'bg-white text-gray-600 border-gray-200 hover:border-gray-300'}`}>
+                      {label}
+                    </button>
                   ))}
-                </select>
+                </div>
+
+                {/* Pickup */}
+                <div className="space-y-3">
+                  <div>
+                    <label className="block text-xs font-medium text-gray-500 mb-1">Pickup Address *</label>
+                    <div className="relative">
+                      <MapPin className="absolute left-3 top-2.5 w-4 h-4 text-gray-400" />
+                      <input type="text" placeholder="e.g. Hotel Taj West End, Race Course Road" required value={form.pickupAddress} onChange={e => setForm({ ...form, pickupAddress: e.target.value })}
+                        className="w-full border rounded-lg pl-9 pr-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
+                    </div>
+                  </div>
+                  <div>
+                    <label className="block text-xs font-medium text-gray-500 mb-1">Google Maps Link <span className="text-gray-300">(optional — helps us locate you exactly)</span></label>
+                    <div className="relative">
+                      <Link2 className="absolute left-3 top-2.5 w-4 h-4 text-gray-400" />
+                      <input type="url" placeholder="Paste Google Maps link here" value={form.pickupMapLink} onChange={e => setForm({ ...form, pickupMapLink: e.target.value })}
+                        className="w-full border rounded-lg pl-9 pr-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
+                    </div>
+                  </div>
+                </div>
+
+                {/* Outstation destinations */}
+                {form.tripType === 'outstation' && (
+                  <div className="mt-3">
+                    <label className="block text-xs font-medium text-gray-500 mb-1">Destinations / Itinerary *</label>
+                    <div className="relative">
+                      <Route className="absolute left-3 top-2.5 w-4 h-4 text-gray-400" />
+                      <textarea placeholder="e.g. Bangalore → Mysore → Coorg → back to Bangalore" required rows={2} value={form.destinations} onChange={e => setForm({ ...form, destinations: e.target.value })}
+                        className="w-full border rounded-lg pl-9 pr-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
+                    </div>
+                  </div>
+                )}
+
+                {/* Date, Time, Days */}
+                <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mt-3">
+                  <div>
+                    <label className="block text-xs font-medium text-gray-500 mb-1">Pickup Date *</label>
+                    <div className="relative">
+                      <Calendar className="absolute left-3 top-2.5 w-4 h-4 text-gray-400" />
+                      <input type="date" required value={form.date} onChange={e => setForm({ ...form, date: e.target.value })}
+                        className="w-full border rounded-lg pl-9 pr-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
+                    </div>
+                  </div>
+                  <div>
+                    <label className="block text-xs font-medium text-gray-500 mb-1">Pickup Time *</label>
+                    <div className="relative">
+                      <Clock className="absolute left-3 top-2.5 w-4 h-4 text-gray-400" />
+                      <input type="time" required value={form.time} onChange={e => setForm({ ...form, time: e.target.value })}
+                        className="w-full border rounded-lg pl-9 pr-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
+                    </div>
+                  </div>
+                  <div>
+                    <label className="block text-xs font-medium text-gray-500 mb-1">Number of Days</label>
+                    <input type="number" min={1} max={30} value={form.days} onChange={e => setForm({ ...form, days: Math.max(1, +e.target.value) })}
+                      className="w-full border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
+                  </div>
+                </div>
+
+                {/* Vehicle & Passengers */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-3">
+                  <div>
+                    <label className="block text-xs font-medium text-gray-500 mb-1">Preferred Vehicle</label>
+                    <select value={form.vehicle} onChange={e => setForm({ ...form, vehicle: e.target.value })}
+                      className="w-full border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]">
+                      <option value="">Any / Not sure</option>
+                      {available.map(c => (
+                        <option key={c.id} value={c.id}>{c.name} ({c.capacity} seats)</option>
+                      ))}
+                    </select>
+                  </div>
+                  <div>
+                    <label className="block text-xs font-medium text-gray-500 mb-1">Number of Passengers</label>
+                    <input type="number" min={1} max={50} value={form.passengers} onChange={e => setForm({ ...form, passengers: Math.max(1, +e.target.value) })}
+                      className="w-full border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
+                  </div>
+                </div>
+              </fieldset>
+
+              {/* Notes */}
+              <div>
+                <label className="block text-xs font-medium text-gray-500 mb-1">Special Requirements</label>
+                <textarea placeholder="e.g. Need child seat, early morning pickup, luggage details..." rows={2} value={form.notes} onChange={e => setForm({ ...form, notes: e.target.value })}
+                  className="w-full border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
               </div>
-              <textarea placeholder="Any special requirements or notes..." rows={3} value={form.notes} onChange={e => setForm({ ...form, notes: e.target.value })}
-                className="w-full border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]" />
-              <button type="submit" className="w-full bg-[#e85d04] text-white py-2.5 rounded-lg font-medium hover:bg-orange-700 transition">
-                Submit Inquiry
+
+              <button type="submit" className="w-full bg-[#e85d04] text-white py-3 rounded-lg font-semibold hover:bg-orange-700 transition text-base">
+                Submit Booking Inquiry
               </button>
+              <p className="text-xs text-gray-400 text-center">We&apos;ll call you within 30 minutes to confirm your booking and share the final quote.</p>
             </form>
           </div>
         </div>

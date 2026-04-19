@@ -121,3 +121,7 @@ npm run dev      # Start dev server
 npm run build    # Production build
 npm run lint     # ESLint
 ```
+
+## Feature Steering Files
+
+- [STEERING-CABS.md](./STEERING-CABS.md) — Cab feature: pricing model, vehicles, inquiry form
