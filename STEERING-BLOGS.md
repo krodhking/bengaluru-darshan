@@ -28,13 +28,15 @@ The blog (`/blog`) features rich, detailed travel articles with markdown-style c
 | `src/app/blog/page.tsx` | Blog listing (server component) |
 | `src/app/blog/[slug]/page.tsx` | Blog detail (server component) |
 | `src/components/BlogContent.tsx` | Markdown-style content renderer |
-| `src/content/blogs/index.ts` | Blog metadata (title, slug, category, etc.) |
-| `src/content/blogs/<slug>.md` | Blog content as markdown files |
 | `src/lib/types.ts` | `Blog` interface |
-| `src/lib/data.ts` | `getBlogs()` reads index, `getBlogBySlug()` reads .md file |
+| `src/lib/data.ts` | `getBlogs()` fetches metadata, `getBlogBySlug()` fetches metadata + .md from Storage |
+| `src/content/blogs/` | Local backup of .md files (not used at runtime) |
 | `public/images/blogs/` | Blog images organized by slug |
 
-**No Supabase dependency** — blogs are entirely file-based. Metadata in TypeScript, content in markdown, images in public folder.
+**Data architecture:**
+- **Metadata** → Supabase `blogs` table (title, slug, category, tags, etc. — no content column)
+- **Content** → Supabase Storage `blogs` bucket as `<slug>.md` files
+- **Images** → `public/images/blogs/` (deployed with app)
 
 ## Database: `blogs` Table
 
@@ -104,11 +106,11 @@ Convention: Each blog with multiple images gets its own subfolder named after th
 
 ## Adding a New Blog
 
-1. Add metadata entry in `src/content/blogs/index.ts`
-2. Create `src/content/blogs/<slug>.md` with markdown content
-3. Put images in `public/images/blogs/<slug>/`
-4. Reference images in content as `![caption](/images/blogs/<slug>/image.jpg)`
-5. Push to git — no database changes needed
+1. Write content as a `<slug>.md` file using the markdown syntax above
+2. Upload the `.md` file to Supabase Storage → `blogs` bucket
+3. Insert metadata row into `blogs` table (title, slug, excerpt, category, tags, read_time, author, published)
+4. Put images in `public/images/blogs/<slug>/` and push to git
+5. Reference images in content as `![caption](/images/blogs/<slug>/image.jpg)`
 
 ## TODO
 

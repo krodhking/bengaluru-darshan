@@ -125,3 +125,5 @@ npm run lint     # ESLint
 ## Feature Steering Files
 
 - [STEERING-CABS.md](./STEERING-CABS.md) — Cab feature: pricing model, vehicles, inquiry form
+- [STEERING-HOTELS.md](./STEERING-HOTELS.md) — Hotel feature: multi-city search, filters, room types
+- [STEERING-BLOGS.md](./STEERING-BLOGS.md) — Blog feature: rich content renderer, categories, Lepakshi temple

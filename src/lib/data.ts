@@ -40,8 +40,14 @@ export async function getBlogs(): Promise<Blog[]> {
 
 export async function getBlogBySlug(slug: string): Promise<Blog | null> {
   if (!supabase) return null;
-  const { data } = await supabase.from('blogs').select('*').eq('slug', slug).eq('published', true).single();
-  return data;
+  const { data: meta } = await supabase.from('blogs').select('id, title, slug, excerpt, cover_image, image_url, category, tags, read_time, author, published, created_at').eq('slug', slug).eq('published', true).single();
+  if (!meta) return null;
+
+  // Fetch markdown content from Supabase Storage
+  const { data: file } = await supabase.storage.from('blogs').download(`${slug}.md`);
+  const content = file ? await file.text() : null;
+
+  return { ...meta, content };
 }
 
 export async function createBooking(booking: Omit<Booking, 'id' | 'created_at'>): Promise<Booking | null> {
