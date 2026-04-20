@@ -85,6 +85,57 @@ const destinations = [
     blogs: [
       { slug: 'nandi-hills-sunrise-guide', title: 'Nandi Hills Sunrise Guide' },
       { slug: 'skandagiri-night-trek-guide', title: 'Skandagiri Night Trek' },
+      { slug: 'adiyogi-isha-yoga-center-guide', title: 'Adiyogi & Isha Yoga Center' },
+    ],
+  },
+  {
+    name: 'Gokarna',
+    tag: 'Hippie Beach Paradise',
+    emoji: '🏖️',
+    description: 'Five pristine beaches connected by cliff-top treks, ancient temples, and the peace that Goa lost decades ago.',
+    color: 'from-cyan-500 to-blue-600',
+    blogs: [
+      { slug: 'gokarna-beach-guide', title: 'Complete Beach Guide' },
+    ],
+  },
+  {
+    name: 'Udupi',
+    tag: 'Temples, Beaches & Dosas',
+    emoji: '🌊',
+    description: 'Birthplace of the masala dosa, volcanic rock islands, ancient Krishna temple, and Karnataka\'s cleanest beaches.',
+    color: 'from-teal-500 to-cyan-600',
+    blogs: [
+      { slug: 'udupi-temples-beaches-cuisine', title: 'Temples, Beaches & Cuisine' },
+    ],
+  },
+  {
+    name: 'Tirupati',
+    tag: 'The Richest Temple',
+    emoji: '🙏',
+    description: 'The most visited religious site on Earth — 50,000 pilgrims daily, sacred seven hills, and the legendary laddu.',
+    color: 'from-yellow-500 to-amber-600',
+    blogs: [
+      { slug: 'tirupati-balaji-darshan-guide', title: 'Complete Darshan Guide' },
+    ],
+  },
+  {
+    name: 'Rameshwaram',
+    tag: 'The Sacred Island',
+    emoji: '🕉️',
+    description: 'Where Rama built a bridge to Lanka — longest temple corridor, 22 sacred wells, ghost town at India\'s tip.',
+    color: 'from-red-500 to-rose-600',
+    blogs: [
+      { slug: 'rameshwaram-sacred-island-guide', title: 'Sacred Island Guide' },
+    ],
+  },
+  {
+    name: 'Pondicherry',
+    tag: 'French Riviera of India',
+    emoji: '🇫🇷',
+    description: 'Yellow colonial streets, French bakeries, Auroville\'s golden globe, and sunrise over the Bay of Bengal.',
+    color: 'from-amber-400 to-yellow-500',
+    blogs: [
+      { slug: 'pondicherry-weekend-guide', title: 'Weekend Guide' },
     ],
   },
 ];

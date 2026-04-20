@@ -40,4 +40,28 @@ INSERT INTO blogs (title, slug, excerpt, cover_image, image_url, category, tags,
 
   ('Chikmagalur Coffee Estate Tour from Bangalore', 'chikmagalur-coffee-estate-tour',
     'From bean to cup — visit coffee plantations, trek Mullayanagiri, chase waterfalls, and stay in estate homestays. The complete Chikmagalur guide.',
-    NULL, NULL, 'nature', ARRAY['Chikmagalur', 'Coffee', 'Mullayanagiri', 'Homestay', 'Karnataka', 'Trekking'], 12, 'Bengaluru Darshan', true);
+    NULL, NULL, 'nature', ARRAY['Chikmagalur', 'Coffee', 'Mullayanagiri', 'Homestay', 'Karnataka', 'Trekking'], 12, 'Bengaluru Darshan', true),
+
+  ('Udupi: Temples, Beaches & South Indian Cuisine', 'udupi-temples-beaches-cuisine',
+   'Where the masala dosa was born — Sri Krishna Temple, volcanic St. Mary''s Island, Kaup Lighthouse, and the best vegetarian food in Karnataka.',
+   NULL, NULL, 'travel', ARRAY['Udupi', 'Beaches', 'Temples', 'Food', 'Karnataka', 'St Marys Island'], 12, 'Bengaluru Darshan', true),
+
+  ('Adiyogi Shiva Statue & Isha Yoga Center: A Spiritual Day Trip', 'adiyogi-isha-yoga-center-guide',
+   'The world''s largest bust sculpture, the multi-faith Dhyanalinga, and a volunteer-run kitchen feeding thousands — a unique spiritual experience near Coimbatore.',
+   NULL, NULL, 'temples', ARRAY['Adiyogi', 'Isha', 'Shiva', 'Coimbatore', 'Yoga', 'Spiritual'], 12, 'Bengaluru Darshan', true),
+
+  ('Gokarna Beach Guide: The Hippie Paradise of Karnataka', 'gokarna-beach-guide',
+   'Five pristine beaches connected by cliff-top treks — Om Beach, Kudle, Half Moon, Paradise, and the ancient Mahabaleshwar Temple.',
+   NULL, NULL, 'nature', ARRAY['Gokarna', 'Beaches', 'Karnataka', 'Trekking', 'Budget Travel'], 12, 'Bengaluru Darshan', true),
+
+  ('Tirupati Balaji Temple: Complete Darshan Guide from Bangalore', 'tirupati-balaji-darshan-guide',
+   'Everything you need to know — darshan types, online booking, the tonsuring tradition, famous laddu, and tips to avoid 20-hour queues.',
+   NULL, NULL, 'temples', ARRAY['Tirupati', 'Balaji', 'Temple', 'Darshan', 'Andhra Pradesh', 'Pilgrimage'], 12, 'Bengaluru Darshan', true),
+
+  ('Rameshwaram: The Sacred Island of Tamil Nadu', 'rameshwaram-sacred-island-guide',
+   'Where Rama built a bridge to Lanka — the longest temple corridor, 22 sacred wells, Pamban Bridge, and the ghost town of Dhanushkodi.',
+   NULL, NULL, 'temples', ARRAY['Rameshwaram', 'Temple', 'Tamil Nadu', 'Ramayana', 'Pilgrimage', 'Dhanushkodi'], 12, 'Bengaluru Darshan', true),
+
+  ('Pondicherry Weekend Guide from Bangalore', 'pondicherry-weekend-guide',
+   'French colonial streets, Auroville''s golden Matrimandir, sunrise at Promenade Beach, and the best croissants outside Paris.',
+   NULL, NULL, 'travel', ARRAY['Pondicherry', 'French Quarter', 'Auroville', 'Beaches', 'Weekend Trip', 'Tamil Nadu'], 12, 'Bengaluru Darshan', true);
