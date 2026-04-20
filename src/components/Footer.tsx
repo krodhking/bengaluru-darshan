@@ -2,9 +2,11 @@ import Link from 'next/link';
 import { MapPin } from 'lucide-react';
 
 const explore = [
-  { href: '/places', label: 'Places' },
+  { href: '/destinations', label: 'Destinations' },
   { href: '/blog', label: 'Travel Blog' },
+  { href: '/about', label: 'About Us' },
   // Hidden for Phase 1. Uncomment when ready:
+  // { href: '/places', label: 'Places' },
   // { href: '/hotels', label: 'Hotels' },
   // { href: '/cabs', label: 'Cabs' },
   // { href: '/packages', label: 'Packages' },

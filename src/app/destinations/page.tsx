@@ -1,0 +1,131 @@
+import Link from 'next/link';
+import { MapPin, ArrowRight } from 'lucide-react';
+
+const destinations = [
+  {
+    name: 'Bangalore',
+    tag: 'The Garden City',
+    emoji: '🏙️',
+    description: 'Tech capital meets heritage — gardens, palaces, street food, and craft beer.',
+    color: 'from-green-500 to-emerald-600',
+    blogs: [
+      { slug: 'must-visit-places-bangalore', title: '10 Must-Visit Places' },
+      { slug: 'best-street-food-in-bangalore', title: 'Best Street Food Guide' },
+      { slug: 'hidden-gems-bangalore', title: 'Hidden Gems Tourists Miss' },
+      { slug: 'food-guide-bangalore', title: "Food Lover's Guide" },
+    ],
+  },
+  {
+    name: 'Mysore',
+    tag: 'City of Palaces',
+    emoji: '🏰',
+    description: 'Royal heritage, grand palaces, Chamundi Hills, and the famous Mysore Pak.',
+    color: 'from-amber-500 to-orange-600',
+    blogs: [
+      { slug: 'mysore-palace-one-day-itinerary', title: 'One-Day Palace Itinerary' },
+      { slug: 'chamundeshwari-temple-mysore-guide', title: 'Chamundeshwari Temple Guide' },
+    ],
+  },
+  {
+    name: 'Coorg',
+    tag: 'Scotland of India',
+    emoji: '🌿',
+    description: 'Misty hills, coffee plantations, waterfalls, and authentic Kodava cuisine.',
+    color: 'from-emerald-500 to-teal-600',
+    blogs: [
+      { slug: 'coorg-2-day-trip-plan', title: '2-Day Trip Plan' },
+    ],
+  },
+  {
+    name: 'Hampi',
+    tag: 'Ancient Ruins',
+    emoji: '🛕',
+    description: 'UNESCO World Heritage ruins of the Vijayanagara Empire — stone chariots, temples, and boulders.',
+    color: 'from-orange-500 to-red-600',
+    blogs: [
+      { slug: 'hampi-3-day-itinerary', title: '3-Day Itinerary' },
+    ],
+  },
+  {
+    name: 'Ooty & Coonoor',
+    tag: 'Queen of the Nilgiris',
+    emoji: '⛰️',
+    description: 'Toy trains, tea gardens, misty peaks, and colonial charm in the Nilgiri hills.',
+    color: 'from-blue-500 to-indigo-600',
+    blogs: [
+      { slug: 'ooty-coonoor-weekend-guide', title: 'Weekend Guide' },
+    ],
+  },
+  {
+    name: 'Chikmagalur',
+    tag: 'Coffee Country',
+    emoji: '☕',
+    description: "Birthplace of Indian coffee — estate homestays, Mullayanagiri peak, and misty treks.",
+    color: 'from-yellow-600 to-amber-700',
+    blogs: [
+      { slug: 'chikmagalur-coffee-estate-tour', title: 'Coffee Estate Tour' },
+    ],
+  },
+  {
+    name: 'Lepakshi',
+    tag: 'Architectural Marvel',
+    emoji: '🏛️',
+    description: 'The hanging pillar, giant Nandi, 500-year-old murals, and the legend of Jatayu.',
+    color: 'from-rose-500 to-pink-600',
+    blogs: [
+      { slug: 'lepakshi-temple-guide', title: 'Complete Temple Guide' },
+    ],
+  },
+  {
+    name: 'Near Bangalore',
+    tag: 'Day Trips & Treks',
+    emoji: '🥾',
+    description: 'Sunrise points, night treks, and quick escapes within 2 hours of the city.',
+    color: 'from-violet-500 to-purple-600',
+    blogs: [
+      { slug: 'nandi-hills-sunrise-guide', title: 'Nandi Hills Sunrise Guide' },
+      { slug: 'skandagiri-night-trek-guide', title: 'Skandagiri Night Trek' },
+    ],
+  },
+];
+
+export default function DestinationsPage() {
+  return (
+    <main className="min-h-screen">
+      <section className="bg-gradient-to-br from-[#e85d04] via-[#dc2f02] to-[#9d0208] text-white py-16 px-4 text-center">
+        <h1 className="text-4xl font-bold">Destinations</h1>
+        <p className="mt-2 text-orange-100 max-w-xl mx-auto">Explore South India one destination at a time — detailed guides, itineraries, and insider tips</p>
+      </section>
+
+      <section className="max-w-6xl mx-auto px-4 py-10 space-y-8">
+        {destinations.map(dest => (
+          <div key={dest.name} className="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
+            <div className="md:flex">
+              <div className={`md:w-1/3 bg-gradient-to-br ${dest.color} p-8 flex flex-col justify-center text-white min-h-[200px]`}>
+                <span className="text-4xl mb-2">{dest.emoji}</span>
+                <h2 className="text-2xl font-bold">{dest.name}</h2>
+                <p className="text-sm text-white/80 mt-1">{dest.tag}</p>
+              </div>
+              <div className="md:w-2/3 p-6">
+                <p className="text-gray-600 mb-4">{dest.description}</p>
+                <h3 className="text-sm font-semibold text-gray-400 uppercase tracking-wide mb-3">Travel Guides</h3>
+                <div className="space-y-2">
+                  {dest.blogs.map(blog => (
+                    <Link key={blog.slug} href={`/blog/${blog.slug}`}
+                      className="flex items-center justify-between bg-gray-50 rounded-lg px-4 py-3 hover:bg-orange-50 hover:text-[#e85d04] transition group">
+                      <span className="flex items-center gap-2 text-sm font-medium">
+                        <MapPin className="w-4 h-4 text-gray-400 group-hover:text-[#e85d04]" />
+                        {blog.title}
+                      </span>
+                      <ArrowRight className="w-4 h-4 text-gray-300 group-hover:text-[#e85d04] transition" />
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        ))}
+      </section>
+    </main>
+  );
+}

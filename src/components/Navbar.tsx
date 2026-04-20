@@ -6,12 +6,14 @@ import { useState, useEffect } from 'react';
 
 const links = [
   { href: '/', label: 'Home' },
-  { href: '/places', label: 'Places' },
+  { href: '/destinations', label: 'Destinations' },
+  { href: '/blog', label: 'Blog' },
+  { href: '/about', label: 'About' },
   // Hidden for Phase 1 (content-first). Uncomment when ready:
+  // { href: '/places', label: 'Places' },
   // { href: '/hotels', label: 'Hotels' },
   // { href: '/cabs', label: 'Cabs' },
   // { href: '/packages', label: 'Packages' },
-  { href: '/blog', label: 'Blog' },
 ];
 
 export default function Navbar() {

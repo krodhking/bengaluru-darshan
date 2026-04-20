@@ -19,6 +19,7 @@ A **Bangalore tourism website** called **Bengaluru Darshan** — currently in Ph
 |----------|-----|
 | Name: Bengaluru Darshan | Indian name, "darshan" = sightseeing, instantly recognizable |
 | Phase 1: Content only | No supply partners yet; build traffic first via SEO/blogs |
+| Navbar: Home, Destinations, Blog, About | Places/Hotels/Cabs/Packages hidden but functional via direct URL |
 | Blogs in Supabase Storage | Metadata in `blogs` table, `.md` files in Storage bucket `blogs` |
 | BlogContent renderer | Custom markdown-like renderer — no external library. Supports `##`, `**`, `![]()`, `>`, `-`, `---`, `{{affiliate:City}}` |
 | Gmail for notifications | Free, no third-party signup. Nodemailer + Gmail SMTP |
@@ -28,8 +29,10 @@ A **Bangalore tourism website** called **Bengaluru Darshan** — currently in Ph
 
 ## What's Built (Complete)
 
-- ✅ Home page (content-focused, links to blog + places)
-- ✅ Places page with filtering and detail pages
+- ✅ Home page (content-focused, links to blog + destinations)
+- ✅ Destinations page — hub organized by city, links to related blogs
+- ✅ About page — story, values, coverage areas
+- ✅ Places page with filtering and detail pages (hidden from nav)
 - ✅ Hotels page — multi-city search, autocomplete, filter chips, room types, booking modal
 - ✅ Cabs page — tariff table, fare estimator, fleet cards, booking inquiry form
 - ✅ Packages page with booking modal
