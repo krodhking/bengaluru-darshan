@@ -1,4 +1,4 @@
-# Chamundeshwari Temple, Mysore — Complete Guide
+## Chamundeshwari Temple, Mysore — Complete Guide
 
 > *"Perched atop the Chamundi Hills, where divinity meets the clouds, the Chamundeshwari Temple has stood as a beacon of faith for over a thousand years."*
 

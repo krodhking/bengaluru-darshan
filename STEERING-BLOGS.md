@@ -112,6 +112,36 @@ Convention: Each blog with multiple images gets its own subfolder named after th
 4. Put images in `public/images/blogs/<slug>/` and push to git
 5. Reference images in content as `![caption](/images/blogs/<slug>/image.jpg)`
 
+## Blog Feedback
+
+Each blog post has a feedback form at the bottom (star rating + optional comment).
+
+**Files:**
+- `src/components/BlogFeedback.tsx` — Star rating (hover + click), comment, name, submit
+- `src/app/api/feedback/route.ts` — POST handler, saves to Supabase
+
+**Database: `blog_feedback` table:**
+| Column | Type | Description |
+|--------|------|-------------|
+| id | UUID | Primary key |
+| blog_slug | TEXT | Which blog post |
+| rating | INTEGER | 1-5 stars |
+| comment | TEXT | Optional feedback text |
+| name | TEXT | Optional reviewer name |
+| created_at | TIMESTAMPTZ | When submitted |
+
+**Supabase migration:**
+```sql
+CREATE TABLE blog_feedback (
+  id UUID PRIMARY KEY DEFAULT uuid_generate_v4(),
+  blog_slug TEXT NOT NULL,
+  rating INTEGER NOT NULL CHECK (rating >= 1 AND rating <= 5),
+  comment TEXT,
+  name TEXT,
+  created_at TIMESTAMPTZ DEFAULT now()
+);
+```
+
 ## TODO
 
 - [ ] Category filter on listing page

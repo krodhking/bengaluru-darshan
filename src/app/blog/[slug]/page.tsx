@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { ArrowLeft, User, Calendar, Clock, Tag } from 'lucide-react';
 import { getBlogBySlug } from '@/lib/data';
 import BlogContent from '@/components/BlogContent';
+import BlogFeedback from '@/components/BlogFeedback';
 
 const categoryLabels: Record<string, string> = {
   travel: '🌍 Travel', temples: '🛕 Temples', food: '🍛 Food',
@@ -84,6 +85,8 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
         ) : (
           <p className="text-gray-500 italic">No content available.</p>
         )}
+
+        <BlogFeedback slug={slug} />
       </article>
     </main>
   );

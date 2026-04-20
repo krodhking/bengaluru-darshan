@@ -83,6 +83,16 @@ CREATE TABLE blogs (
   created_at TIMESTAMPTZ DEFAULT now()
 );
 
+-- Blog Feedback
+CREATE TABLE blog_feedback (
+  id UUID PRIMARY KEY DEFAULT uuid_generate_v4(),
+  blog_slug TEXT NOT NULL,
+  rating INTEGER NOT NULL CHECK (rating >= 1 AND rating <= 5),
+  comment TEXT,
+  name TEXT,
+  created_at TIMESTAMPTZ DEFAULT now()
+);
+
 -- Bookings
 CREATE TABLE bookings (
   id UUID PRIMARY KEY DEFAULT uuid_generate_v4(),
