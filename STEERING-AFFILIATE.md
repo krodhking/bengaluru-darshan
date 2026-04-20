@@ -82,7 +82,7 @@ NEXT_PUBLIC_BOOKING_AID=          # Booking.com affiliate ID
 NEXT_PUBLIC_MMT_TRACKING_ID=      # MakeMyTrip tracking ID
 ```
 
-⚠️ **PENDING:** Both IDs not yet configured. Links work but don't track commissions until IDs are added.
+⚠️ **PENDING:** Both IDs not yet configured. AffiliateBox component **auto-hides** when `NEXT_PUBLIC_BOOKING_AID` is empty or "PENDING". No code changes needed to enable — just set the env var and redeploy.
 
 ## Setup Steps (When Ready)
 

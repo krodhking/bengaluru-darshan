@@ -96,13 +96,29 @@ public/images/blogs/
 
 Convention: Each blog with multiple images gets its own subfolder named after the slug.
 
-## Current Blogs (3)
+## Current Blogs (19)
 
 | Title | Slug | Category | Read Time |
 |-------|------|----------|-----------|
-| Lepakshi Temple Guide | lepakshi-temple-guide | temples | 12 min |
+| Lepakshi Temple Guide | lepakshi-temple-guide | temples | 15 min |
 | 10 Must-Visit Places in Bangalore | must-visit-places-bangalore | travel | 8 min |
 | Food Lover's Guide to Bangalore | food-guide-bangalore | food | 7 min |
+| Nandi Hills Sunrise Guide | nandi-hills-sunrise-guide | travel | 10 min |
+| Mysore Palace One-Day Itinerary | mysore-palace-one-day-itinerary | heritage | 10 min |
+| Coorg 2-Day Trip Plan | coorg-2-day-trip-plan | nature | 10 min |
+| Best Street Food in Bangalore | best-street-food-in-bangalore | food | 10 min |
+| Hampi 3-Day Itinerary | hampi-3-day-itinerary | heritage | 12 min |
+| Chamundeshwari Temple Mysore | chamundeshwari-temple-mysore-guide | temples | 10 min |
+| Skandagiri Night Trek Guide | skandagiri-night-trek-guide | nature | 10 min |
+| Ooty-Coonoor Weekend Guide | ooty-coonoor-weekend-guide | travel | 10 min |
+| Hidden Gems in Bangalore | hidden-gems-bangalore | travel | 10 min |
+| Chikmagalur Coffee Estate Tour | chikmagalur-coffee-estate-tour | nature | 12 min |
+| Udupi: Temples, Beaches & Cuisine | udupi-temples-beaches-cuisine | travel | 12 min |
+| Adiyogi & Isha Yoga Center | adiyogi-isha-yoga-center-guide | temples | 12 min |
+| Gokarna Beach Guide | gokarna-beach-guide | nature | 12 min |
+| Tirupati Balaji Darshan Guide | tirupati-balaji-darshan-guide | temples | 12 min |
+| Rameshwaram Sacred Island Guide | rameshwaram-sacred-island-guide | temples | 12 min |
+| Pondicherry Weekend Guide | pondicherry-weekend-guide | travel | 12 min |
 
 ## Adding a New Blog
 

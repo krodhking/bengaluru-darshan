@@ -25,35 +25,35 @@ A **Bangalore tourism website** where users can explore places, hotels, cabs, an
 ```
 src/
 ├── app/
-│   ├── page.tsx              # Home — hero, featured places, packages, CTA
-│   ├── layout.tsx            # Root layout with Navbar + Footer
-│   ├── places/
-│   │   ├── page.tsx          # Places listing (server component)
-│   │   ├── PlacesClient.tsx  # Client-side filtering
-│   │   └── [id]/page.tsx     # Place detail page
-│   ├── hotels/
-│   │   ├── page.tsx          # Hotels listing
-│   │   └── HotelsClient.tsx  # Client-side filtering
-│   ├── cabs/
-│   │   ├── page.tsx          # Cabs listing
-│   │   └── CabsClient.tsx    # Client-side filtering
-│   ├── packages/page.tsx     # Tour packages listing
+│   ├── page.tsx              # Home — destination cards + latest guides
+│   ├── layout.tsx            # Root layout with Navbar + Footer + SEO
+│   ├── destinations/         # Destinations hub (14 destinations)
+│   ├── about/                # About page
 │   ├── blog/
 │   │   ├── page.tsx          # Blog listing
-│   │   └── [slug]/page.tsx   # Blog detail
-│   ├── booking/page.tsx      # Multi-step booking form (client component)
-│   └── admin/
-│       ├── layout.tsx        # Admin layout
-│       └── page.tsx          # Admin dashboard with CRUD for all entities
+│   │   └── [slug]/page.tsx   # Blog detail with dynamic SEO meta
+│   ├── places/               # Places listing (hidden from nav)
+│   ├── hotels/               # Hotels with search/filters (hidden)
+│   ├── cabs/                 # Cabs with calculator (hidden)
+│   ├── packages/             # Tour packages (hidden)
+│   ├── booking/              # Multi-step booking (hidden)
+│   ├── admin/                # Admin dashboard (hidden)
+│   └── api/
+│       ├── bookings/         # POST — save booking + send email
+│       └── feedback/         # POST — save blog feedback
 ├── components/
-│   ├── Navbar.tsx            # Sticky nav with mobile menu
-│   └── Footer.tsx            # Site footer
+│   ├── Navbar.tsx            # Home, Destinations, Blog, About
+│   ├── Footer.tsx            # Explore + Popular Guides
+│   ├── BlogContent.tsx       # Markdown renderer + affiliate support
+│   ├── BlogFeedback.tsx      # Star rating + comment form
+│   ├── AffiliateBox.tsx      # Hotel affiliate links (auto-hidden until ID set)
+│   └── PackageBookButton.tsx # Package booking modal
+├── content/blogs/            # Local backup of .md files + SQL inserts
 ├── lib/
-│   ├── supabase.ts           # Supabase client init
-│   ├── types.ts              # TypeScript interfaces for all entities
-│   └── data.ts               # Data fetching functions (Supabase queries)
-supabase/
-└── schema.sql                # Full DB schema + seed data
+│   ├── supabase.ts           # Supabase client
+│   ├── types.ts              # TypeScript interfaces
+│   ├── data.ts               # Data fetching functions
+│   └── email.ts              # Gmail notification sender
 ```
 
 ## Database Tables
@@ -72,22 +72,26 @@ Schema is in `supabase/schema.sql` with sample data included.
 ## Current State & Known Issues
 
 ### Working
-- Home page with hero, featured places, packages, features sections
-- Places, Hotels, Cabs, Packages listing pages with client-side filtering
-- Place detail page
-- Blog listing and detail pages
-- Multi-step booking form UI (3 steps: type → details → confirm)
-- Admin dashboard with CRUD modals for all entities
-- Supabase integration for data fetching (places, hotels, cabs, packages, blogs)
-- Navbar with mobile responsive menu
-- Footer
+- Home page with destination cards + latest guides from Supabase
+- Destinations hub (14 destinations linking to 19 blogs)
+- About page
+- Blog listing and detail with rich markdown rendering (from Supabase Storage)
+- Blog feedback (star rating + comment)
+- 19 blog posts across temples, nature, food, heritage, travel
+- SEO meta tags on all pages (including dynamic meta for blog posts)
+- Custom favicon
+- Affiliate boxes embedded in blogs (auto-hidden until ID configured)
+- Places, Hotels, Cabs, Packages pages (hidden from nav, fully functional)
+- Booking API with Gmail notifications (email not yet configured)
+- Admin dashboard (client-side only)
+- Navbar (Home, Destinations, Blog, About) + Footer with popular guides
 
 ### Not Working / Not Implemented
 - **Admin is client-side only** — uses local state, not connected to Supabase
 - **No authentication** — admin page is publicly accessible
-- **No image uploads** — all image_url fields are placeholder paths
 - **No payment integration**
-- **Not deployed** — runs locally only
+- **Not deployed yet** — runs locally only
+- **Placeholder images** — destination SVGs need replacing with real photos
 
 ## Booking System
 
@@ -138,9 +142,10 @@ Stored in `.env.local`:
 
 ## Current Phase: Phase 1 — Content First
 
-**Priority:** Write blogs → Deploy → SEO → Get organic traffic
+**Navbar:** Home | Destinations | Blog | About
+**Priority:** Deploy → Write more blogs → SEO → Get organic traffic → Enable affiliates
 
-Cabs/Hotels/Packages code is complete and ready — just hidden from navigation. All features can be re-enabled by uncommenting lines in `Navbar.tsx` and `Footer.tsx`.
+19 blog posts across 14 destinations. Cabs/Hotels/Packages code is complete and ready — hidden from navigation. Re-enable by uncommenting lines in `Navbar.tsx` and `Footer.tsx`.
 
 ## Upcoming / Planned
 
