@@ -1,6 +1,6 @@
 export const dynamic = 'force-dynamic';
 import Link from 'next/link';
-import { User, Calendar, Clock, ArrowRight } from 'lucide-react';
+import { Calendar, Clock, ArrowRight } from 'lucide-react';
 import { getBlogs } from '@/lib/data';
 import type { Metadata } from 'next';
 
@@ -58,7 +58,6 @@ export default async function BlogPage() {
                     <p className="text-gray-500 text-sm mb-4 line-clamp-2">{post.excerpt}</p>
                     <div className="flex items-center justify-between text-xs text-gray-400">
                       <div className="flex items-center gap-3">
-                        <span className="flex items-center gap-1"><User className="w-3 h-3" />{post.author}</span>
                         <span className="flex items-center gap-1"><Calendar className="w-3 h-3" />{new Date(post.created_at).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}</span>
                         {post.read_time && <span className="flex items-center gap-1"><Clock className="w-3 h-3" />{post.read_time} min</span>}
                       </div>

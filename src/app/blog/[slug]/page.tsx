@@ -1,6 +1,6 @@
 export const dynamic = 'force-dynamic';
 import Link from 'next/link';
-import { ArrowLeft, User, Calendar, Clock, Tag } from 'lucide-react';
+import { ArrowLeft, Calendar, Clock, Tag } from 'lucide-react';
 import { getBlogBySlug } from '@/lib/data';
 import BlogContent from '@/components/BlogContent';
 import BlogFeedback from '@/components/BlogFeedback';
@@ -81,7 +81,6 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
 
         {/* Meta */}
         <div className="flex flex-wrap items-center gap-4 text-sm text-gray-500 mb-8 pb-6 border-b">
-          <span className="flex items-center gap-1"><User className="w-4 h-4" />{post.author}</span>
           <span className="flex items-center gap-1"><Calendar className="w-4 h-4" />{new Date(post.created_at).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })}</span>
           {post.read_time && <span className="flex items-center gap-1"><Clock className="w-4 h-4" />{post.read_time} min read</span>}
         </div>
