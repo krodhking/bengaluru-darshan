@@ -32,6 +32,9 @@ function buildMMTUrl(destination: string) {
 }
 
 export default function AffiliateBox({ destination, checkin, checkout }: AffiliateBoxProps) {
+  // Hidden until affiliate IDs are configured. Set NEXT_PUBLIC_BOOKING_AID in .env.local to enable.
+  if (!bookingAid || bookingAid === 'PENDING') return null;
+
   return (
     <div className="my-8 rounded-xl border border-orange-200 bg-orange-50 p-5">
       <div className="flex items-center gap-2 mb-3">
