@@ -1,5 +1,11 @@
 import Link from 'next/link';
 import { MapPin, ArrowRight } from 'lucide-react';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Destinations — Explore South India',
+  description: 'Browse travel guides by destination — Bangalore, Mysore, Coorg, Hampi, Ooty, Gokarna, Tirupati, Pondicherry and more.',
+};
 
 const destinations = [
   {

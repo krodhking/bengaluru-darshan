@@ -1,4 +1,10 @@
 import { MapPin, Heart, Compass, BookOpen } from 'lucide-react';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'About Us',
+  description: 'Bengaluru Darshan — your trusted guide to Bangalore and South India. Local knowledge, honest recommendations, and practical travel guides.',
+};
 
 const values = [
   { icon: Compass, title: 'Local Knowledge', desc: 'Every guide is written from personal experience — not copied from other sites.' },

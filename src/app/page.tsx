@@ -34,10 +34,10 @@ export default function Home() {
         <div className="absolute -bottom-16 -left-16 h-56 w-56 rounded-full bg-white/10" />
         <div className="relative mx-auto max-w-4xl text-center">
           <h1 className="text-4xl font-extrabold tracking-tight md:text-6xl">
-            Discover the Magic of Bangalore
+            Discover South India
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-white/90 md:text-xl">
-            Your ultimate guide to Bangalore and South India — temples, treks, food trails, hidden gems, and weekend getaways.
+            Temples, treks, beaches, food trails, and hidden gems — from Bangalore to Rameshwaram. Your ultimate travel guide to South India.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Link

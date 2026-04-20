@@ -4,6 +4,24 @@ import { ArrowLeft, User, Calendar, Clock, Tag } from 'lucide-react';
 import { getBlogBySlug } from '@/lib/data';
 import BlogContent from '@/components/BlogContent';
 import BlogFeedback from '@/components/BlogFeedback';
+import type { Metadata } from 'next';
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const post = await getBlogBySlug(slug);
+  if (!post) return { title: 'Post Not Found' };
+  return {
+    title: post.title,
+    description: post.excerpt || `Read ${post.title} on Bengaluru Darshan`,
+    openGraph: {
+      title: post.title,
+      description: post.excerpt || '',
+      type: 'article',
+      authors: [post.author],
+      ...(post.cover_image && { images: [post.cover_image] }),
+    },
+  };
+}
 
 const categoryLabels: Record<string, string> = {
   travel: '🌍 Travel', temples: '🛕 Temples', food: '🍛 Food',

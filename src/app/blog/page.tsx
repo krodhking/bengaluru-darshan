@@ -2,6 +2,12 @@ export const dynamic = 'force-dynamic';
 import Link from 'next/link';
 import { User, Calendar, Clock, ArrowRight } from 'lucide-react';
 import { getBlogs } from '@/lib/data';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Travel Blog — Guides, Tips & Itineraries',
+  description: 'Detailed travel guides, food trails, temple tours, trek itineraries, and hidden gems across South India.',
+};
 
 const categoryLabels: Record<string, { label: string; emoji: string }> = {
   travel: { label: 'Travel', emoji: '🌍' },

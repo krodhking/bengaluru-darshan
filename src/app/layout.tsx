@@ -7,9 +7,28 @@ import Footer from '@/components/Footer';
 const inter = Inter({ variable: '--font-inter', subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'Bengaluru Darshan - Explore Bangalore',
-  description:
-    'Discover the best places, hotels, cabs, and tour packages in Bangalore — the Garden City of India.',
+  title: {
+    default: 'Bengaluru Darshan — Travel Guides for South India',
+    template: '%s | Bengaluru Darshan',
+  },
+  description: 'Your ultimate guide to South India — detailed travel guides, temple tours, trek itineraries, food trails, and hidden gems from Bangalore and beyond.',
+  keywords: ['Bangalore travel', 'South India tourism', 'Karnataka travel guide', 'Bangalore places to visit', 'weekend trips from Bangalore', 'temple tours South India'],
+  authors: [{ name: 'Bengaluru Darshan' }],
+  openGraph: {
+    type: 'website',
+    locale: 'en_IN',
+    siteName: 'Bengaluru Darshan',
+    title: 'Bengaluru Darshan — Travel Guides for South India',
+    description: 'Detailed travel guides, temple tours, trek itineraries, food trails, and hidden gems from Bangalore and beyond.',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Bengaluru Darshan — Travel Guides for South India',
+    description: 'Your ultimate guide to South India.',
+  },
+  icons: {
+    icon: '/favicon.svg',
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
