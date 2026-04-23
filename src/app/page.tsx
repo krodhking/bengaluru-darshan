@@ -5,12 +5,12 @@ import { getBlogs } from '@/lib/data';
 export const dynamic = 'force-dynamic';
 
 const destinations = [
-  { name: 'Hampi', emoji: '🛕', desc: 'Ancient ruins of the Vijayanagara Empire', color: 'from-orange-500 to-red-600', slug: 'hampi-3-day-itinerary', image: '/images/destinations/hampi.svg' },
-  { name: 'Coorg', emoji: '🌿', desc: 'Misty hills and coffee plantations', color: 'from-emerald-500 to-teal-600', slug: 'coorg-2-day-trip-plan', image: '/images/destinations/coorg.svg' },
-  { name: 'Gokarna', emoji: '🏖️', desc: 'Pristine beaches and cliff-top treks', color: 'from-cyan-500 to-blue-600', slug: 'gokarna-beach-guide', image: '/images/destinations/gokarna.svg' },
-  { name: 'Pondicherry', emoji: '🇫🇷', desc: 'French streets and sunrise promenades', color: 'from-amber-400 to-yellow-500', slug: 'pondicherry-weekend-guide', image: '/images/destinations/pondicherry.svg' },
-  { name: 'Lepakshi', emoji: '🏛️', desc: 'The hanging pillar and 500-year-old murals', color: 'from-rose-500 to-pink-600', slug: 'lepakshi-temple-guide', image: '/images/destinations/lepakshi.svg' },
-  { name: 'Mysore', emoji: '🏰', desc: 'Royal palaces and Chamundi Hills', color: 'from-amber-500 to-orange-600', slug: 'mysore-palace-one-day-itinerary', image: '/images/destinations/mysore.svg' },
+  { name: 'Hampi', emoji: '🛕', desc: 'Ancient ruins of the Vijayanagara Empire', color: 'from-orange-500 to-red-600', slug: 'hampi-3-day-itinerary', image: '/images/destinations/hampi.jpg' },
+  { name: 'Coorg', emoji: '🌿', desc: 'Misty hills and coffee plantations', color: 'from-emerald-500 to-teal-600', slug: 'coorg-2-day-trip-plan', image: '/images/destinations/coorg.jpg' },
+  { name: 'Gokarna', emoji: '🏖️', desc: 'Pristine beaches and cliff-top treks', color: 'from-cyan-500 to-blue-600', slug: 'gokarna-beach-guide', image: '/images/destinations/gokarna.jpg' },
+  { name: 'Pondicherry', emoji: '🇫🇷', desc: 'French streets and sunrise promenades', color: 'from-amber-400 to-yellow-500', slug: 'pondicherry-weekend-guide', image: '/images/destinations/pondicherry.jpg' },
+  { name: 'Lepakshi', emoji: '🏛️', desc: 'The hanging pillar and 500-year-old murals', color: 'from-rose-500 to-pink-600', slug: 'lepakshi-temple-guide', image: '/images/destinations/lepakshi.jpg' },
+  { name: 'Mysore', emoji: '🏰', desc: 'Royal palaces and Chamundi Hills', color: 'from-amber-500 to-orange-600', slug: 'mysore-palace-one-day-itinerary', image: '/images/destinations/mysore.jpg' },
 ];
 
 const features = [
