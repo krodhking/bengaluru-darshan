@@ -1,3 +1,5 @@
+![Lush green rolling tea plantations in the Nilgiri Hills with misty mountains in the background](/images/blogs/ooty/cover.jpg)
+
 # Ooty-Coonoor Weekend Guide from Bangalore
 
 > "The hills are calling, and they're only 270 kilometres away."
@@ -33,6 +35,9 @@ The drive from Bangalore to Ooty covers roughly **270 km** and takes about **6â€
 ## Day 1: Exploring Ooty, The Queen of Hill Stations
 
 ### Government Botanical Garden
+
+![Manicured lawns and exotic flower beds in Ooty Botanical Garden with tall trees and morning mist](/images/blogs/ooty/botanical-garden.jpg)
+
 Start your morning at the **Government Botanical Garden**, established in 1848. Spread across 55 acres, this garden is home to over 1,000 species of plants, including rare orchids, ferns, and a fossilised tree trunk believed to be 20 million years old.
 
 - **Entry fee:** â‚¹30 for adults
@@ -52,6 +57,9 @@ After lunch, head to **Doddabetta Peak**, the **highest point in the Nilgiri Hil
 - Carry a light jacket; it gets windy and cold at the top even in summer
 
 ### Tea Gardens
+
+![Rows of neatly trimmed bright green tea bushes on a hillside with a tea plucker in the distance](/images/blogs/ooty/tea-gardens.jpg)
+
 No trip to Ooty is complete without wandering through the **rolling tea estates** that carpet the hillsides. The drive from Doddabetta back towards town takes you past some of the most photogenic tea plantations in South India. Stop at any of the roadside viewpoints, breathe in the fragrance of fresh tea leaves, and grab a cup of **hot masala chai** from a local stall.
 
 > "There's something deeply calming about standing in the middle of a tea garden with nothing but green in every direction."
@@ -63,6 +71,9 @@ No trip to Ooty is complete without wandering through the **rolling tea estates*
 Coonoor is just **19 km from Ooty** and offers a more laid-back, less touristy experience. Start early to fit everything in before your drive back.
 
 ### Nilgiri Mountain Railway (Toy Train)
+
+![Blue and cream Nilgiri toy train crossing a curved bridge over a lush green valley with steam rising](/images/blogs/ooty/toy-train.jpg)
+
 The **UNESCO World Heritage** Nilgiri Mountain Railway is the crown jewel of this trip. The toy train between Ooty and Coonoor chugs through tunnels, over bridges, and past breathtaking valleys. The journey takes about **one hour** and is one of the most scenic rail experiences in India.
 
 - **Book tickets in advance** on the IRCTC website; seats fill up fast, especially on weekends
@@ -77,6 +88,9 @@ After arriving in Coonoor, visit **Sim's Park**, a beautifully maintained botani
 - The annual fruit and vegetable show in May is a local highlight
 
 ### Dolphin's Nose
+
+![Dramatic rocky cliff jutting out over a deep valley with Catherine Falls visible on the opposite hillside](/images/blogs/ooty/dolphins-nose.jpg)
+
 Drive to **Dolphin's Nose**, a massive rock formation that juts out over a deep valley, resembling a dolphin's nose in profile. The viewpoint offers stunning views of the **Catherine Falls** cascading down the opposite hillside and the vast plains below.
 
 - A short trek of about **1 km** from the parking area leads to the viewpoint

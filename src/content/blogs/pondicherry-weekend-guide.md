@@ -1,3 +1,5 @@
+![Colorful yellow and blue French colonial buildings on a quiet street in Pondicherry with bougainvillea](/images/blogs/pondicherry/cover.jpg)
+
 ## A Little Bit of France in South India
 
 **Pondicherry** (now officially Puducherry) is unlike anywhere else in India. Yellow colonial buildings line quiet streets, bougainvillea spills over white walls, French bakeries serve fresh croissants, and the Bay of Bengal crashes against a seaside promenade. It's India with a French accent.
@@ -5,6 +7,8 @@
 Just 310 km from Bangalore, Pondicherry is the perfect weekend escape: part beach town, part heritage city, part spiritual retreat.
 
 ## The French Quarter (White Town)
+
+![Mustard yellow colonial wall with purple bougainvillea and a vintage bicycle parked outside](/images/blogs/pondicherry/french-quarter.jpg)
 
 This is why people come to Pondicherry. The **French Quarter** is a grid of streets with colonial-era buildings painted in mustard yellow, powder blue, and white. Every corner is photogenic.
 
@@ -22,6 +26,8 @@ This is why people come to Pondicherry. The **French Quarter** is a grid of stre
 
 ## Promenade Beach
 
+![Sunrise over the Bay of Bengal from Pondicherry promenade with Gandhi statue silhouette](/images/blogs/pondicherry/promenade-sunrise.jpg)
+
 The **1.5 km promenade** along the Bay of Bengal is Pondicherry's living room. No vehicles allowed in the morning, just walkers, joggers, and the sound of waves.
 
 - **Gandhi statue** at the center: iconic photo spot
@@ -30,6 +36,8 @@ The **1.5 km promenade** along the Bay of Bengal is Pondicherry's living room. N
 - **Sunrise here is spectacular:** the sun rises directly from the sea
 
 ## Auroville: The City of Dawn
+
+![Golden spherical Matrimandir meditation dome surrounded by manicured gardens and red earth](/images/blogs/pondicherry/matrimandir.jpg)
 
 About 12 km from Pondicherry, **Auroville** is an experimental international township founded in 1968 by **Mirra Alfassa (The Mother)** with the vision of human unity.
 
@@ -69,6 +77,8 @@ Accessible by a **boat ride from Chunnambar Backwaters** (₹200-300 round trip,
 About 10 km north of town, **Serenity Beach** is Pondicherry's **surfing spot**. Several surf schools offer lessons for beginners (₹1000-1500 for a session). The beach is less crowded and has a laid-back vibe.
 
 ## Food Scene
+
+![French croissant and filter coffee served on a cafe table in a courtyard with potted plants](/images/blogs/pondicherry/cafe-breakfast.jpg)
 
 Pondicherry's food is a fusion of French and Tamil, and it's incredible.
 

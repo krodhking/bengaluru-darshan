@@ -1,3 +1,5 @@
+![Colorful Indian street food stalls lit up at night with vendors serving dosas and chaat to a crowd](/images/blogs/best-street-food/cover.jpg)
+
 # Best Street Food in Bangalore: A Food Lover's Ultimate Guide
 
 Bangalore (or Bengaluru, as the locals call it) is a city that runs on two things: code and chaat. Beneath the gleaming tech parks and startup offices lies a sprawling, chaotic, utterly delicious street food scene that has been feeding hungry Bangaloreans for generations. From crispy dosas dripping with butter to fiery biryani served on banana leaves, this city's streets tell a story best tasted, not told.
@@ -9,6 +11,8 @@ This guide walks you through the **seven essential street food destinations** ev
 ---
 
 ## VV Puram Food Street: The Undisputed King
+
+![Busy VV Puram food street at night with rows of stalls serving dosas and snacks under bright lights](/images/blogs/best-street-food/vv-puram-stalls.jpg)
 
 ### Where & When
 
@@ -68,6 +72,8 @@ VV Puram Food Street is a roughly 200-metre stretch crammed with over 40 food st
 
 ## Shivajinagar Biryani Lane
 
+![Steaming plate of Bangalore-style biryani with seeraga samba rice served on a banana leaf](/images/blogs/best-street-food/biryani-plate.jpg)
+
 ### Where & When
 
 - **Location:** Shivajinagar, around **Meenakshi Koil Street** and the lanes near **Jumma Masjid**
@@ -105,6 +111,8 @@ Albert Bakery has been a **Frazer Town institution for decades**, and the no-fri
 
 ## CTR Malleshwaram: The Butter Dosa Temple
 
+![Golden crispy butter masala dosa on a steel plate with coconut chutney and sambar](/images/blogs/best-street-food/butter-dosa.jpg)
+
 ### Where & When
 
 - **Location:** **Central Tiffin Room (CTR)**, 7th Cross, Malleshwaram
@@ -122,6 +130,8 @@ Albert Bakery has been a **Frazer Town institution for decades**, and the no-fri
 ---
 
 ## Brahmin's Coffee Bar
+
+![South Indian filter coffee being poured between a steel tumbler and davara creating a frothy stream](/images/blogs/best-street-food/filter-coffee.jpg)
 
 ### Where & When
 

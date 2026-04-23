@@ -1,3 +1,5 @@
+![Long ornate corridor of Ramanathaswamy Temple with towering pillars stretching into the distance](/images/blogs/rameshwaram/cover.jpg)
+
 ## Where the Ramayana Comes Alive
 
 **Rameshwaram** is where mythology meets geography. This island town in Tamil Nadu is where Lord Rama is believed to have built a bridge to Lanka to rescue Sita. Today, you can still see the remnants of that legendary bridge, and walk through a temple with the **longest corridor in the world**.
@@ -7,6 +9,8 @@
 The **Ramanathaswamy Temple** is one of the twelve **Jyotirlingas** and one of the four sacred **Char Dham** pilgrimage sites. The temple is an architectural masterpiece: its corridors stretch over **1,200 meters**, making them the longest of any Hindu temple.
 
 ### The 22 Sacred Wells (Theerthams)
+
+![Devotees being doused with water from sacred wells inside the Ramanathaswamy Temple](/images/blogs/rameshwaram/sacred-wells.jpg)
 
 The most unique ritual here is bathing in the temple's **22 sacred wells**. Each well has water with a distinctly different taste and temperature. Temple priests pour buckets of water from each well over devotees in sequence.
 
@@ -25,6 +29,8 @@ The most unique ritual here is bathing in the temple's **22 sacred wells**. Each
 
 ## Pamban Bridge
 
+![Historic Pamban railway bridge stretching across the blue sea connecting Rameshwaram island to mainland](/images/blogs/rameshwaram/pamban-bridge.jpg)
+
 The **Pamban Bridge** is India's first sea bridge, connecting Rameshwaram island to the mainland. Built in 1914, it's an engineering marvel: the central section **lifts up** to allow ships to pass through.
 
 Driving across the bridge with the ocean on both sides is thrilling. The newer road bridge runs parallel, but the old railway bridge is the iconic one.
@@ -36,6 +42,8 @@ Driving across the bridge with the ocean on both sides is thrilling. The newer r
 - During train crossings, watching a train cross the sea is surreal
 
 ## Dhanushkodi: The Ghost Town
+
+![Ruins of abandoned buildings at Dhanushkodi with turquoise sea on both sides of a narrow sand strip](/images/blogs/rameshwaram/dhanushkodi-ruins.jpg)
 
 At the very tip of Rameshwaram island lies **Dhanushkodi**, a town destroyed by a cyclone in 1964 and never rebuilt. It's where the **Bay of Bengal meets the Indian Ocean**, and on clear days, you can see the faint outline of Sri Lanka.
 
@@ -51,6 +59,8 @@ The ruins of the old church, railway station, and houses stand as haunting remin
 From Dhanushkodi, you can see the chain of limestone shoals stretching toward Sri Lanka, what's known as **Adam's Bridge** or **Ram Setu**. NASA satellite images show this 48-km chain clearly. Whether it's natural or built by Rama's army is a debate that makes this place even more fascinating.
 
 ## APJ Abdul Kalam Memorial
+
+![APJ Abdul Kalam memorial museum building in Rameshwaram with Indian flag and garden](/images/blogs/rameshwaram/kalam-memorial.jpg)
 
 India's beloved "Missile Man" and former President **Dr. APJ Abdul Kalam** was born in Rameshwaram. His house has been converted into a **memorial museum** displaying his personal belongings, awards, and the story of his journey from a newspaper boy to the President of India.
 

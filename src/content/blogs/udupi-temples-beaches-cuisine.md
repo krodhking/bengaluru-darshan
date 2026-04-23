@@ -1,8 +1,12 @@
+![Aerial view of Udupi coastline with golden beach, blue sea, and temple gopuram in the distance](/images/blogs/udupi/cover.jpg)
+
 ## Where Temples Meet the Sea
 
 Udupi is one of those rare destinations where spirituality, stunning beaches, and incredible food come together in perfect harmony. Located on Karnataka's coast, this temple town is the **birthplace of the masala dosa** and home to one of India's most important Krishna temples.
 
 ## Sri Krishna Temple
+
+![Ornate entrance gopuram of Sri Krishna Matha temple in Udupi with devotees at the gate](/images/blogs/udupi/krishna-temple.jpg)
 
 The heart of Udupi is the **Sri Krishna Matha**, founded by the philosopher-saint **Madhvacharya** in the 13th century. Unlike most temples where you face the deity directly, here you view Lord Krishna through a small window called the **Navagraha Kindi**, and there's a beautiful legend behind it.
 
@@ -18,6 +22,8 @@ The annual chariot festival in January is spectacular: massive wooden chariots a
 
 ## Malpe Beach
 
+![Wide sandy beach at sunset with fishing boats and gentle waves along the Karnataka coast](/images/blogs/udupi/malpe-beach.jpg)
+
 Just 6 km from Udupi, **Malpe Beach** is a wide, clean stretch of sand perfect for evening walks. The real attraction is the **boat ride to St. Mary's Island** that departs from here.
 
 - Boat timings: 9:00 AM to 5:00 PM
@@ -26,6 +32,8 @@ Just 6 km from Udupi, **Malpe Beach** is a wide, clean stretch of sand perfect f
 - Boats don't operate during monsoon (June-September)
 
 ## St. Mary's Island
+
+![Hexagonal basalt rock columns on St. Mary's Island with turquoise sea in the background](/images/blogs/udupi/st-marys-island.jpg)
 
 This is Udupi's crown jewel. A small island with **hexagonal basalt rock formations**, geological columns formed by volcanic activity 88 million years ago. It's like stepping onto another planet.
 
@@ -54,6 +62,8 @@ Just 5 km from Udupi, **Manipal** is a vibrant university town with a completely
 - **Anatomy Museum:** quirky but fascinating (at Kasturba Medical College)
 
 ## Udupi Cuisine: The Real Deal
+
+![Crispy golden masala dosa served on a steel plate with coconut chutney and sambar](/images/blogs/udupi/masala-dosa.jpg)
 
 Udupi is where **South Indian vegetarian cuisine** was perfected. The food here is legendary:
 

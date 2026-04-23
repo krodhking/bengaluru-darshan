@@ -1,3 +1,5 @@
+![Massive 112-foot Adiyogi Shiva statue against a dramatic sky with mountains behind](/images/blogs/adiyogi/cover.jpg)
+
 ## The Face That Watches Over the Mountains
 
 Rising 112 feet against the backdrop of the Velliangiri Mountains, the **Adiyogi Shiva statue** at the Isha Yoga Center is the **world's largest bust sculpture**, a Guinness World Record holder. But this isn't just a statue. It's the gateway to one of India's most unique spiritual experiences.
@@ -19,6 +21,8 @@ The statue depicts **Adiyogi**, the "first yogi", a representation of Shiva as t
 
 ## Dhyanalinga: The Meditation Space
 
+![Dome-shaped Dhyanalinga meditation hall with serene landscaped gardens and stone pathway](/images/blogs/adiyogi/dhyanalinga.jpg)
+
 This is the spiritual heart of Isha. The **Dhyanalinga** is a dome-shaped meditation space that's unique in the world: it's consecrated for all seven chakras and is open to people of **all faiths and no faith**.
 
 Inside, there's no ritual, no prayer, no chanting. You simply sit in silence. The energy of the space does the rest.
@@ -34,6 +38,8 @@ Adjacent to Dhyanalinga is the **Linga Bhairavi** temple, dedicated to a fierce 
 
 ## The Isha Campus
 
+![Lush green Isha Yoga Center campus with manicured gardens and Velliangiri Mountains in the backdrop](/images/blogs/adiyogi/isha-campus.jpg)
+
 The Isha Yoga Center is spread across a vast campus at the foothills of the Velliangiri Mountains. It's impeccably maintained: gardens, pathways, meditation halls, and a massive kitchen that feeds thousands daily.
 
 ### The Isha Kitchen
@@ -48,6 +54,8 @@ One of the most impressive things about Isha is the **volunteer-run kitchen** th
 - **Yoga sessions:** various programs from beginner to advanced
 
 ## Velliangiri Mountains
+
+![Misty Velliangiri mountain range with green peaks and clouds rolling through the valleys](/images/blogs/adiyogi/velliangiri-mountains.jpg)
 
 The mountains behind Isha are called the **"Kailash of the South"**. During Mahashivratri, thousands trek to the seventh hill, a challenging overnight trek that's considered a pilgrimage.
 

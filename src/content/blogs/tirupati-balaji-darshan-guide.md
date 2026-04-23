@@ -1,3 +1,5 @@
+![Golden gopuram of Sri Venkateswara Temple at Tirumala surrounded by lush green hills](/images/blogs/tirupati/cover.jpg)
+
 ## The Richest Temple in the World
 
 Perched atop the **seven hills of Tirumala**, the **Sri Venkateswara Temple** (Tirupati Balaji) is the most visited religious site on Earth, with over **50,000 pilgrims daily**. It's also the wealthiest, with an annual income exceeding ₹3,000 crores.
@@ -17,6 +19,8 @@ The temple sits at **3,200 feet** above sea level on the seventh hill (Venkatadr
 The main idol is adorned with gold and diamonds. The eyes are always covered with camphor; legend says the deity's gaze is so powerful that looking directly would be overwhelming. The **Namam** (white V-shaped mark) on the forehead is made of real diamonds.
 
 ## Types of Darshan
+
+![Long queue of devotees in the covered walkway leading to the Tirupati temple sanctum](/images/blogs/tirupati/darshan-queue.jpg)
 
 ### Sarva Darshan (Free)
 
@@ -54,6 +58,8 @@ The temple has the world's largest **tonsuring facility**, with over 600 barbers
 
 ## The Famous Laddu
 
+![Golden Tirupati laddu prasadam on a banana leaf with cashews visible on top](/images/blogs/tirupati/tirupati-laddu.jpg)
+
 The **Tirupati Laddu** has a **Geographical Indication (GI) tag**; it's that iconic. Made with gram flour, sugar, cashews, cardamom, and ghee, each laddu weighs about 750 grams.
 
 - You receive **2 laddus free** with darshan
@@ -61,6 +67,8 @@ The **Tirupati Laddu** has a **Geographical Indication (GI) tag**; it's that ico
 - The laddu kitchen produces **150,000 laddus daily**
 
 ## Seven Hills of Tirumala
+
+![Winding mountain road with hairpin bends through the forested seven hills of Tirumala](/images/blogs/tirupati/seven-hills.jpg)
 
 The temple sits on the seventh of seven hills, each with spiritual significance:
 

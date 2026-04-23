@@ -1,3 +1,5 @@
+![Mysore Palace illuminated with thousands of golden lights against a twilight sky](/images/blogs/mysore/cover.jpg)
+
 # Mysore Palace One-Day Itinerary from Bangalore: A Complete Guide
 
 *A royal escape just three hours from the Garden City*
@@ -21,6 +23,8 @@ The journey from Bangalore to Mysore is one of the most pleasant highway drives 
 ---
 
 ## Stop 1: Mysore Palace, The Crown Jewel
+
+![Grand facade of Mysore Palace with its grey granite walls, pink marble domes, and ornate arched entrance](/images/blogs/mysore/palace-facade.jpg)
 
 ### A Brief History
 
@@ -52,6 +56,8 @@ If your day trip falls on a **Sunday or a public holiday**, you're in for a trea
 
 ## Stop 2: Chamundi Hills
 
+![Towering gopuram of Sri Chamundeshwari Temple atop Chamundi Hills with panoramic view of Mysore city below](/images/blogs/mysore/chamundi-hills.jpg)
+
 After the palace, drive **13 kilometres southeast** to **Chamundi Hills**, which rises about 1,065 metres above sea level. The hilltop is home to the **Sri Chamundeshwari Temple**, the presiding deity of Mysore and the goddess after whom the hill is named.
 
 ### Highlights
@@ -71,6 +77,8 @@ After the palace, drive **13 kilometres southeast** to **Chamundi Hills**, which
 
 ## Stop 3: Devaraja Market, Colours, Spices, and Chaos
 
+![Colorful piles of kumkum powder, turmeric, and flower garlands at a traditional Indian market stall](/images/blogs/mysore/devaraja-market.jpg)
+
 No Mysore visit is complete without wandering through the **Devaraja Market**, one of the oldest and most vibrant markets in South India. Established over **130 years ago**, this sprawling bazaar stretches along Dhanvanthri Road in the heart of the city.
 
 ### What to Look For
@@ -88,6 +96,8 @@ No Mysore visit is complete without wandering through the **Devaraja Market**, o
 
 ## Stop 4: Fuel Up, Mysore's Legendary Food
 
+![Thin butter dosa with coconut chutney served on a steel plate at a traditional Mysore restaurant](/images/blogs/mysore/mylari-dosa.jpg)
+
 ### Mylari Dosa
 
 You cannot leave Mysore without eating at **Hotel Mylari** on Nazarbad Main Road. Their signature **butter dosa** (paper-thin, impossibly soft, served with a coconut chutney that has no equal) has been drawing crowds since 1960. The place is tiny, perpetually packed, and closes once the batter runs out (usually by early afternoon). **Get there before noon.**
@@ -101,6 +111,8 @@ For a proper South Indian **thali experience**, head to **RRR** near Dhanvanthri
 ---
 
 ## Stop 5: Brindavan Gardens, An Evening Finale
+
+![Illuminated musical fountain with colorful water jets at Brindavan Gardens at dusk](/images/blogs/mysore/brindavan-gardens.jpg)
 
 End your day at the **Brindavan Gardens**, located about **21 kilometres northwest of Mysore** at the base of the Krishna Raja Sagara (KRS) Dam. Built in 1932, these terraced gardens are modelled on the Shalimar Gardens of Kashmir.
 

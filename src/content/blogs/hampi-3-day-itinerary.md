@@ -1,3 +1,5 @@
+![Panoramic view of Hampi's ancient stone ruins and boulder-strewn landscape at golden hour](/images/blogs/hampi/cover.jpg)
+
 # Hampi 3-Day Itinerary from Bangalore: A Journey Through Ruins and Wonder
 
 > "The ruins of Hampi whisper stories of a glorious empire that once rivalled Rome in grandeur."
@@ -43,6 +45,8 @@ Hampi is approximately **350 km from Bangalore**, and you have several options t
 
 ### Morning: Virupaksha Temple
 
+![Tall ornate gopuram tower of Virupaksha Temple in Hampi with pilgrims walking through the entrance](/images/blogs/hampi/virupaksha-temple.jpg)
+
 Start your Hampi journey at the **Virupaksha Temple**, the oldest functioning temple in India, dedicated to Lord Shiva. Its towering 50-metre gopuram dominates the Hampi skyline. Walk through the pillared halls, visit the underground shrine of Shiva, and watch the temple elephant Lakshmi receive blessings from visitors.
 
 - **Entry:** ₹25 for Indians, ₹500 for foreigners
@@ -67,6 +71,8 @@ Head to the **Krishna Temple**, built in 1513 to commemorate a military victory.
 
 ### Morning: Vittala Temple Complex
 
+![Iconic stone chariot at Vittala Temple in Hampi with intricate carvings lit by morning sunlight](/images/blogs/hampi/stone-chariot.jpg)
+
 This is the **crown jewel of Hampi**. Hire a bicycle or auto-rickshaw to reach the Vittala Temple, about 3 km from Hampi Bazaar. Here you'll find:
 
 - **The Stone Chariot:** Hampi's most iconic monument, an intricately carved chariot dedicated to Garuda, now featured on the ₹50 note. Every surface is covered in detailed reliefs.
@@ -78,6 +84,8 @@ This is the **crown jewel of Hampi**. Hire a bicycle or auto-rickshaw to reach t
 - **Allow 2–3 hours** to fully explore the complex
 
 ### Afternoon: Queen's Bath, Elephant Stables, and Royal Enclosure
+
+![Row of domed elephant stables in Hampi with arched entrances showing Indo-Islamic architecture](/images/blogs/hampi/elephant-stables.jpg)
 
 Head to the **Royal Centre**, a short ride south:
 
@@ -93,6 +101,8 @@ Head to the **Royal Centre**, a short ride south:
 ## Day 3: Hippie Island, Coracle Ride, and Monkey Temple
 
 ### Morning: Crossing to Hippie Island (Anegundi)
+
+![Round coracle boat crossing the Tungabhadra River with boulders and palm trees in the background](/images/blogs/hampi/coracle-ride.jpg)
 
 Take a **coracle ride** across the Tungabhadra River to reach the other side, Virupapur Gaddi, popularly known as **Hippie Island**. These round, basket-like boats have been used here for centuries, and the short ride across the river is an experience in itself.
 

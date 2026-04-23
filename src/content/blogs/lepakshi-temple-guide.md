@@ -1,3 +1,5 @@
+![Aerial view of the ancient Veerabhadra Temple complex at Lepakshi surrounded by rocky terrain](/images/blogs/lepakshi/cover.jpg)
+
 ## A Temple Frozen in Time
 
 Tucked away in the small town of Lepakshi in Andhra Pradesh, about 120 km from Bangalore, lies one of India's most extraordinary temple complexes. The **Veerabhadra Temple** at Lepakshi is not just a place of worship; it's a living museum of Vijayanagara art, architecture, and mystery.
@@ -66,6 +68,8 @@ The bird couldn't rise, but the name stuck: **Le Pakshi** became **Lepakshi**.
 
 ### Sita's Footprint
 
+![Large ancient footprint carved into flat rock surface at Lepakshi temple complex](/images/blogs/lepakshi/sita-footprint.jpg)
+
 Near the Nandi bull, you'll find a large **footprint carved into the rock**. Local legend attributes this to Goddess Sita, believed to be the spot where she stepped while struggling against Ravana's grip as he carried her through the sky.
 
 Whether you believe the legend or not, the footprint is impressively large and perfectly carved. Standing there, looking at the vast landscape around you, it's easy to imagine why ancient people chose this dramatic setting for such a powerful story.
@@ -75,6 +79,8 @@ Whether you believe the legend or not, the footprint is impressively large and p
 The sacrifice of Jatayu is celebrated not just at Lepakshi but across South India. In Kerala, there's even a massive **Jatayu Earth's Center** (the world's largest bird sculpture) dedicated to this legend. But Lepakshi is where the story *happened*, according to tradition, and that gives this place a spiritual weight that no modern monument can replicate.
 
 ## Practical Information for Visitors
+
+![Visitors walking through the pillared corridors of Lepakshi temple on a sunny day](/images/blogs/lepakshi/temple-corridor.jpg)
 
 {{affiliate:Lepakshi}}
 

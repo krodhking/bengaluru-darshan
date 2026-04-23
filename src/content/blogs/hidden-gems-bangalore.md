@@ -1,3 +1,5 @@
+![Serene lake surrounded by rocky outcrops and lush greenery on the outskirts of Bangalore](/images/blogs/hidden-gems/cover.jpg)
+
 # Hidden Gems in Bangalore: 10 Places Tourists Miss
 
 > "The real Bangalore isn't in its malls or tech parks. It's tucked away in rocky hillocks, quiet lakes, and villages where tradition still breathes."
@@ -9,6 +11,8 @@ Bangalore is famous for its IT corridors, craft beer scene, and pleasant weather
 ## 1. Bugle Rock Park
 
 ### A 3,000-Million-Year-Old Secret in the Heart of the City
+
+![Ancient weathered rock formation in Bugle Rock Park with green gardens and walking paths around it](/images/blogs/hidden-gems/bugle-rock.jpg)
 
 Nestled in the Basavanagudi neighbourhood, Bugle Rock Park sits atop one of the **oldest rock formations on Earth**, a peninsular gneiss outcrop dating back over three billion years. The park features a natural spring, a small temple, and panoramic views of South Bangalore.
 
@@ -33,6 +37,8 @@ Built by **Kempe Gowda II** in the 16th century and later developed by the Briti
 ## 3. Hesaraghatta Grasslands
 
 ### Bangalore's Own Savanna
+
+![Wide open golden grasslands stretching to the horizon under a blue sky with scattered birds in flight](/images/blogs/hidden-gems/hesaraghatta-grasslands.jpg)
 
 About 35 km north of the city centre, the **Hesaraghatta Grasslands** are a rare patch of open, rolling grassland, one of the last surviving examples of the Deccan Plateau's natural landscape. Birdwatchers flock here for sightings of harriers, pipits, and the endangered Indian courser.
 
@@ -96,6 +102,8 @@ Tucked away about 40 km west of Bangalore, **Manchanabele Dam** is built across 
 
 ### A Monsoon Secret the Locals Guard
 
+![Water cascading over smooth granite rocks into a natural pool surrounded by boulders and greenery](/images/blogs/hidden-gems/thottikallu-falls.jpg)
+
 Known locally as **TK Falls**, this seasonal waterfall about 30 km south of Bangalore comes alive during and after the monsoon. Water cascades over smooth granite into a natural pool, surrounded by boulders perfect for scrambling.
 
 - **Why it's special:** It feels genuinely wild and undiscovered: no ticket counters, no guardrails, just raw nature.
@@ -107,6 +115,8 @@ Known locally as **TK Falls**, this seasonal waterfall about 30 km south of Bang
 ## 9. Nrityagram Dance Village
 
 ### Where Classical Dance Lives and Breathes
+
+![Classical Indian Odissi dancer in traditional costume performing on an open-air stone stage](/images/blogs/hidden-gems/nrityagram-dance.jpg)
 
 Founded in 1990 by the legendary **Protima Bedi**, Nrityagram is a residential dance institution about 30 km from the city, dedicated to Indian classical dance forms, primarily Odissi. The campus, designed by architect Gerard da Cunha, is a work of art in itself.
 

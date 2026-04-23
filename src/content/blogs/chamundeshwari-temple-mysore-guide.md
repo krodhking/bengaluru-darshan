@@ -1,3 +1,5 @@
+![Chamundeshwari Temple gopuram tower atop Chamundi Hills with Mysore city visible in the valley below](/images/blogs/chamundeshwari/cover.jpg)
+
 ## Chamundeshwari Temple, Mysore: Complete Guide
 
 > *"Perched atop the Chamundi Hills, where divinity meets the clouds, the Chamundeshwari Temple has stood as a beacon of faith for over a thousand years."*
@@ -28,6 +30,8 @@ She is worshipped as the **protector of Mysore**, and the faith surrounding her 
 
 ### The 1,000-Step Climb
 
+![Granite stone steps leading up Chamundi Hills flanked by trees with devotees climbing in morning light](/images/blogs/chamundeshwari/hill-steps.jpg)
+
 For the adventurous and the devout, the **1,008 stone steps** leading from the base of Chamundi Hills to the temple are the traditional route. The climb takes roughly **45 minutes to 1.5 hours** depending on your pace and fitness level.
 
 - Steps are well-laid granite, flanked by trees and occasional rest spots
@@ -51,6 +55,8 @@ The drive takes about **20–25 minutes** and offers lovely views of the surroun
 
 ### The Nandi Statue (Bull of Shiva)
 
+![Massive monolithic black granite Nandi bull statue with ornamental carvings and garlands](/images/blogs/chamundeshwari/nandi-statue.jpg)
+
 About **two-thirds of the way up** the steps, you will come face to face with the magnificent **Nandi Bull statue**. Carved from a **single block of black granite**, this monolithic sculpture stands about **4.9 metres tall and 7.6 metres long**. It dates back to **1659 CE** and was commissioned during the reign of **Dodda Devaraja Wodeyar**.
 
 - The Nandi is beautifully decorated with ornamental bells and chains carved in stone
@@ -67,6 +73,8 @@ At the very summit, near the temple, stands the striking statue of **Mahishasura
 ---
 
 ## The View from the Top
+
+![Panoramic aerial view of Mysore city and palace from Chamundi Hills at sunrise with golden light](/images/blogs/chamundeshwari/hilltop-view.jpg)
 
 The hilltop rewards you with a **breathtaking 360-degree panorama** of Mysore and the surrounding plains. On a clear day, you can spot:
 
@@ -103,6 +111,8 @@ The temple follows a structured daily schedule:
 The temple comes alive during **Navratri**, the nine-night festival celebrating the goddess. But the crown jewel is **Mysore Dasara**, a **10-day grand celebration** that is among the most famous festivals in all of India.
 
 ### Mysore Dasara Highlights
+
+![Illuminated Mysore Palace at night during Dasara festival with thousands of golden light bulbs](/images/blogs/chamundeshwari/dasara-palace.jpg)
 
 - The idol of Chamundeshwari is carried in a **golden howdah atop a decorated elephant** through the streets of Mysore on **Vijayadashami**, the final day
 - The **Mysore Palace is illuminated** with nearly 100,000 light bulbs

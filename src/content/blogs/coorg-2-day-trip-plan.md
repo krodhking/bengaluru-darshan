@@ -1,3 +1,5 @@
+![Misty green hills of Coorg with coffee plantations stretching across rolling valleys at sunrise](/images/blogs/coorg/cover.jpg)
+
 # Coorg 2-Day Trip Plan from Bangalore: The Scotland of India Awaits
 
 > "Coorg doesn't just welcome you. It wraps you in mist, fills your lungs with coffee-scented air, and makes you forget the city ever existed."
@@ -28,6 +30,8 @@ Coorg's main town, **Madikeri**, is approximately **250 km from Bangalore**, and
 
 ### Morning: Abbey Falls
 
+![Waterfall cascading down mossy rocks surrounded by lush tropical greenery and coffee plants](/images/blogs/coorg/abbey-falls.jpg)
+
 Start your Coorg adventure at **Abbey Falls**, located about 10 km from Madikeri town. The waterfall cascades from a height of about 70 feet, surrounded by lush coffee plantations and spice estates. A short walk through a hanging bridge leads you to the viewpoint where the mist from the falls kisses your face.
 
 > The sound of water crashing against rocks, the aroma of coffee in the air. Abbey Falls is Coorg distilled into a single moment.
@@ -44,6 +48,8 @@ Head back to town and visit **Madikeri Fort**, originally built by the Haleri ki
 - **Entry:** Free
 
 ### Afternoon: Raja's Seat
+
+![Panoramic sunset view from Raja's Seat viewpoint with mist rolling over green mountain peaks](/images/blogs/coorg/rajas-seat-sunset.jpg)
 
 A short walk from the fort brings you to **Raja's Seat**, a famous garden and viewpoint where the Kodagu kings once sat to watch the sunset. The panoramic view of the valley, with mist rolling over green peaks, is absolutely breathtaking. There's also a small toy train and a musical fountain in the garden that children love.
 
@@ -70,6 +76,8 @@ No trip to Coorg is complete without indulging in **Kodava cuisine**, the tradit
 
 ### Early Morning: Talakaveri
 
+![Sacred spring tank at Talakaveri temple with misty Brahmagiri hills in the background at dawn](/images/blogs/coorg/talakaveri-sunrise.jpg)
+
 Wake up before dawn and drive about **45 km from Madikeri** to **Talakaveri**, the sacred origin of the River Kaveri. Perched at **1,276 metres** above sea level on Brahmagiri Hill, this is both a pilgrimage site and a nature lover's paradise.
 
 - A small **spring tank** marks the spot where the river is believed to originate.
@@ -78,6 +86,8 @@ Wake up before dawn and drive about **45 km from Madikeri** to **Talakaveri**, t
 - **Tip:** Carry a light jacket; it gets quite cold at the summit in the early hours
 
 ### Mid-Morning: Coffee Plantation Visit
+
+![Rows of coffee plants with ripe red coffee cherries growing under shade trees in a Coorg estate](/images/blogs/coorg/coffee-plantation.jpg)
 
 On your way back from Talakaveri, stop at one of Coorg's many **coffee plantations**. Kodagu is one of India's largest coffee-producing regions, and a plantation tour is an essential Coorg experience.
 
@@ -91,6 +101,8 @@ On your way back from Talakaveri, stop at one of Coorg's many **coffee plantatio
 Several homestays double as working plantations and offer tours to their guests. **Tata Coffee Plantation Trail** and estates around **Pollibetta** are popular choices.
 
 ### Afternoon: Dubare Elephant Camp
+
+![Elephants being bathed in the River Kaveri by caretakers with visitors watching from the riverbank](/images/blogs/coorg/dubare-elephants.jpg)
 
 Your final stop is the **Dubare Elephant Camp**, located about **60 km from Madikeri** near Kushalnagar on the banks of the River Kaveri. Managed by the Karnataka Forest Department, this camp lets you get up close with elephants in a responsible, supervised setting.
 

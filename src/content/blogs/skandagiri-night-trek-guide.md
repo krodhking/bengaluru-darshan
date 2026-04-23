@@ -1,3 +1,5 @@
+![Dramatic sunrise above a sea of clouds viewed from Skandagiri summit with silhouetted trekkers](/images/blogs/skandagiri/cover.jpg)
+
 # Skandagiri Night Trek Guide from Bangalore
 
 > "There are moments in life when darkness gives way to the most breathtaking light. Standing on the summit of Skandagiri at dawn is one of them."
@@ -23,11 +25,15 @@ Skandagiri is located near **Chikballapur**, approximately **70 km from Bangalor
 
 ### The Midnight Start
 
+![Group of trekkers with headlamps hiking a dark rocky trail under a starry night sky](/images/blogs/skandagiri/night-trail.jpg)
+
 The magic of Skandagiri lies in its **2 AM start time**. You arrive at the base village of Kalavara under a canopy of stars, register with the forest officials, and strap on your headlamp. There's an electric energy in the air, dozens of trekkers, most strangers to each other, united by the shared anticipation of what lies ahead.
 
 The first steps are taken in near-total darkness. Your headlamp carves a narrow tunnel of light through the trail, and the world shrinks to the few metres in front of you. The sounds of the forest (rustling leaves, distant bird calls, the crunch of gravel underfoot) become amplified. It's meditative and exhilarating in equal measure.
 
 ### The Trail
+
+![Rocky mountain trail with loose gravel winding uphill through scrubland in early dawn light](/images/blogs/skandagiri/rocky-trail.jpg)
 
 The trek covers approximately **8 km round trip** (4 km ascent, 4 km descent). The trail can be broadly divided into three sections:
 
@@ -36,6 +42,8 @@ The trek covers approximately **8 km round trip** (4 km ascent, 4 km descent). T
 - **Section 3, The Final Push (Last 1 km):** The steepest section, with narrow paths along ridgelines and some exposed rock faces. The ruins of the ancient fort begin to appear, crumbling walls and stone gateways that hint at Skandagiri's historical significance as a fortress of Tipu Sultan.
 
 ### The Summit and Sunrise
+
+![Golden sunrise breaking through clouds with mountain peaks emerging like islands from a cloud sea](/images/blogs/skandagiri/summit-sunrise.jpg)
 
 Reaching the summit in the pre-dawn darkness, you find a flat, open area dotted with the remnants of the old fort. Trekkers settle on rocks, wrap themselves in jackets, and wait.
 
@@ -98,6 +106,8 @@ Skandagiri falls under the jurisdiction of the **Karnataka Forest Department**, 
 ---
 
 ## What to Carry
+
+![Trekking gear laid out flat including hiking boots headlamp backpack water bottle and warm jacket](/images/blogs/skandagiri/trek-gear.jpg)
 
 Packing right makes the difference between a comfortable trek and a miserable one. Here's your essential checklist:
 

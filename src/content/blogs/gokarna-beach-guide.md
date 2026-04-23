@@ -1,3 +1,5 @@
+![Aerial view of Om Beach in Gokarna showing the Om-shaped coastline with turquoise water](/images/blogs/gokarna/cover.jpg)
+
 ## Karnataka's Best-Kept Beach Secret
 
 While everyone flocks to Goa, the real beach lovers quietly head to **Gokarna**, a small temple town on Karnataka's coast where pristine beaches meet ancient spirituality. No nightclubs, no beach parties (well, maybe a few); just golden sand, turquoise water, and the kind of peace that Goa lost decades ago.
@@ -20,6 +22,8 @@ A 20-minute walk from town, **Kudle** (pronounced "Kood-lay") is the most popula
 
 ### Om Beach
 
+![Crescent-shaped Om Beach with golden sand, palm trees, and gentle waves at golden hour](/images/blogs/gokarna/om-beach.jpg)
+
 Named because it's shaped like the **Om symbol** when viewed from above. This is Gokarna's most famous beach: two semi-circular coves joined together.
 
 - **Best for:** Swimming (in the calmer first cove), water sports, photography
@@ -29,6 +33,8 @@ Named because it's shaped like the **Om symbol** when viewed from above. This is
 > Om Beach is where Gokarna's spiritual side meets its adventurous side. You can do yoga at sunrise and jet ski by afternoon.
 
 ### Half Moon Beach
+
+![Small secluded cove beach surrounded by rocky cliffs and tropical forest](/images/blogs/gokarna/half-moon-beach.jpg)
 
 Accessible only by **trek or boat**; no road reaches here. That's what makes it special. A small, secluded cove with just a couple of basic shacks.
 
@@ -46,6 +52,8 @@ The most remote of all. A tiny strip of sand surrounded by rocks and forest. Get
 
 ## The Beach Trek
 
+![Rocky cliff-top trail overlooking the ocean with lush green vegetation on both sides](/images/blogs/gokarna/cliff-trek.jpg)
+
 The **cliff-top trail connecting all five beaches** is one of the best short treks in South India. Starting from Gokarna Beach, you walk south through:
 
 Gokarna Beach → Kudle Beach (20 min) → Om Beach (30 min) → Half Moon Beach (20 min) → Paradise Beach (30 min)
@@ -53,6 +61,8 @@ Gokarna Beach → Kudle Beach (20 min) → Om Beach (30 min) → Half Moon Beach
 **Total:** About 2-3 hours one way. The trail goes through forests, over rocky headlands, and offers stunning ocean views. Wear proper shoes; flip-flops won't cut it on the rocky sections.
 
 ## Mahabaleshwar Temple
+
+![Ancient stone Mahabaleshwar Temple entrance with carved pillars and devotees in a narrow street](/images/blogs/gokarna/mahabaleshwar-temple.jpg)
 
 Gokarna isn't just beaches; it's one of India's **seven sacred pilgrimage sites**. The **Mahabaleshwar Temple** houses an ancient Shiva lingam that, according to legend, was brought here by Ravana himself.
 

@@ -1,3 +1,5 @@
+![Golden sunrise breaking through mist over Nandi Hills with silhouettes of people at the viewpoint](/images/blogs/nandi-hills/cover.jpg)
+
 ## Why Nandi Hills is Bangalore's Favourite Sunrise Spot
 
 Just 60 km from Bangalore, **Nandi Hills** (also called Nandidurga) is the city's most popular sunrise destination. Perched at **1,478 meters** above sea level, this ancient hill fortress offers breathtaking views of the surrounding plains, especially when the morning mist rolls in.
@@ -5,6 +7,8 @@ Just 60 km from Bangalore, **Nandi Hills** (also called Nandidurga) is the city'
 Whether you're a nature lover, a photographer, or just someone who wants to escape the city for a few hours, Nandi Hills delivers every single time.
 
 ## The Sunrise Experience
+
+![Dramatic orange and pink sunrise sky with clouds viewed from a hilltop above the fog line](/images/blogs/nandi-hills/sunrise-view.jpg)
 
 The main reason people wake up at 3 AM and drive to Nandi Hills is the **sunrise**. And it's worth every minute of lost sleep.
 
@@ -22,6 +26,8 @@ As you reach the summit in the pre-dawn darkness, you'll find dozens of others w
 
 ### Tipu Sultan's Summer Palace
 
+![Small stone palace with arched doorways and tiled roof perched on the edge of Nandi Hills](/images/blogs/nandi-hills/tipu-palace.jpg)
+
 A small but historically significant palace where Tipu Sultan spent his summers. The architecture is simple but the location is stunning, built right at the edge of the hill with panoramic views.
 
 ### Tipu's Drop Point
@@ -37,6 +43,8 @@ An ancient temple dedicated to Lord Shiva, believed to be over **1,000 years old
 A small lake near the summit, surrounded by greenery. It's a pleasant spot for a quiet walk after watching the sunrise.
 
 ## Cycling at Nandi Hills
+
+![Group of cyclists riding uphill on a winding road through green hills at dawn](/images/blogs/nandi-hills/cycling-uphill.jpg)
 
 Nandi Hills has become a **cycling hotspot** for Bangalore's fitness community. The uphill ride from the base is challenging (about 8 km with steep gradients) but the descent is exhilarating.
 
@@ -82,6 +90,8 @@ Many cycling groups organize weekend rides to Nandi Hills. If you're not a cycli
 ---
 
 ## Beyond Sunrise
+
+![Ancient stone Bhoga Nandeeshwara Temple with intricate Dravidian architecture at the base of Nandi Hills](/images/blogs/nandi-hills/bhoga-temple.jpg)
 
 Most people visit Nandi Hills only for sunrise and leave by 8 AM. But if you have time, combine it with:
 

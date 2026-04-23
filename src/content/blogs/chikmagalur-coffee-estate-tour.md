@@ -1,3 +1,5 @@
+![Misty green coffee plantations in Chikmagalur with rolling hills in the background at sunrise](/images/blogs/chikmagalur/cover.jpg)
+
 # Chikmagalur Coffee Estate Tour from Bangalore: A Complete Travel Guide
 
 *Mist-covered hills, the aroma of freshly brewed coffee, and trails that disappear into the Western Ghats. Chikmagalur is the weekend escape every Bangalorean deserves.*
@@ -33,6 +35,8 @@ The journey from Bangalore to Chikmagalur is a scenic **5-hour drive** covering 
 
 ## Coffee Plantation Visits: From Bean to Cup
 
+![Close-up of ripe red coffee cherries on a branch in a shaded plantation](/images/blogs/chikmagalur/coffee-cherries.jpg)
+
 This is the heart of any Chikmagalur trip. The region produces both **Arabica and Robusta** varieties, and many estates welcome visitors for guided tours.
 
 ### How Coffee is Made
@@ -58,6 +62,8 @@ Walking through a working plantation, you'll witness the entire journey of coffe
 
 ## Mullayanagiri Peak: The Roof of Karnataka
 
+![Panoramic view from Mullayanagiri summit with clouds below and green valleys stretching to the horizon](/images/blogs/chikmagalur/mullayanagiri-peak.jpg)
+
 At **1,930 metres**, Mullayanagiri is the **highest peak in Karnataka** and an absolute must-visit. The drive up is dramatic: hairpin bends through dense shola forests opening up to vast grasslands.
 
 ### What to Expect
@@ -82,6 +88,8 @@ Just **20 km from Mullayanagiri**, Baba Budangiri is both a spiritual landmark a
 
 ## Hebbe Falls
 
+![Tall two-tiered waterfall cascading through lush green forest into a rocky pool](/images/blogs/chikmagalur/hebbe-falls.jpg)
+
 Tucked deep inside a coffee estate, **Hebbe Falls** is a two-tiered waterfall dropping about **168 metres**. Reaching it requires a **rough jeep ride** (around ₹1,500–₹2,000 for a shared jeep) through muddy plantation trails, followed by a short walk.
 
 - The **Dodda Hebbe (Big Falls)** and **Chikka Hebbe (Small Falls)** are both worth seeing.
@@ -102,6 +110,8 @@ Tucked deep inside a coffee estate, **Hebbe Falls** is a two-tiered waterfall dr
 ---
 
 ## The Homestay Experience
+
+![Cozy rustic homestay cottage surrounded by coffee plants with a veranda and hanging lanterns](/images/blogs/chikmagalur/estate-homestay.jpg)
 
 Skip the hotels. Chikmagalur is best experienced through its **coffee estate homestays**, where you sleep surrounded by plantations and wake up to birdsong.
 
