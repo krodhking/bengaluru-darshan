@@ -24,13 +24,13 @@ The drive from Bangalore to Ooty covers roughly **270 km** and takes about **6�
 
 ### Other Options
 - **KSRTC and TNSTC buses** run daily from Bangalore's Kempegowda Bus Station to Ooty
-- **Train:** Take a train to Mettupalayam, then catch the famous **Nilgiri Mountain Railway** up to Ooty — a journey in itself
+- **Train:** Take a train to Mettupalayam, then catch the famous **Nilgiri Mountain Railway** up to Ooty, a journey in itself
 
 > **Pro tip:** Leave Bangalore by 4–5 AM on Saturday to reach Ooty by late morning and make the most of Day 1.
 
 ---
 
-## Day 1: Exploring Ooty — The Queen of Hill Stations
+## Day 1: Exploring Ooty, The Queen of Hill Stations
 
 ### Government Botanical Garden
 Start your morning at the **Government Botanical Garden**, established in 1848. Spread across 55 acres, this garden is home to over 1,000 species of plants, including rare orchids, ferns, and a fossilised tree trunk believed to be 20 million years old.
@@ -49,7 +49,7 @@ A short drive from the garden brings you to **Ooty Lake**, a serene artificial l
 After lunch, head to **Doddabetta Peak**, the **highest point in the Nilgiri Hills at 2,637 metres**. On a clear day, the panoramic views stretch endlessly across the valleys. There's a telescope house at the summit for a closer look at the surrounding ranges.
 
 - **Distance from Ooty town:** 10 km
-- Carry a light jacket — it gets windy and cold at the top even in summer
+- Carry a light jacket; it gets windy and cold at the top even in summer
 
 ### Tea Gardens
 No trip to Ooty is complete without wandering through the **rolling tea estates** that carpet the hillsides. The drive from Doddabetta back towards town takes you past some of the most photogenic tea plantations in South India. Stop at any of the roadside viewpoints, breathe in the fragrance of fresh tea leaves, and grab a cup of **hot masala chai** from a local stall.
@@ -58,14 +58,14 @@ No trip to Ooty is complete without wandering through the **rolling tea estates*
 
 ---
 
-## Day 2: Coonoor — The Quieter, Prettier Sibling
+## Day 2: Coonoor, The Quieter, Prettier Sibling
 
 Coonoor is just **19 km from Ooty** and offers a more laid-back, less touristy experience. Start early to fit everything in before your drive back.
 
 ### Nilgiri Mountain Railway (Toy Train)
 The **UNESCO World Heritage** Nilgiri Mountain Railway is the crown jewel of this trip. The toy train between Ooty and Coonoor chugs through tunnels, over bridges, and past breathtaking valleys. The journey takes about **one hour** and is one of the most scenic rail experiences in India.
 
-- **Book tickets in advance** on the IRCTC website — seats fill up fast, especially on weekends
+- **Book tickets in advance** on the IRCTC website; seats fill up fast, especially on weekends
 - First class offers open windows for better photography
 - The train departs Ooty at **9:15 AM** (check current schedules before booking)
 
@@ -86,7 +86,7 @@ Drive to **Dolphin's Nose**, a massive rock formation that juts out over a deep 
 Just a few kilometres from Dolphin's Nose, **Lamb's Rock** is another spectacular viewpoint overlooking the tea estates and the Coimbatore plains. It's less crowded and perfect for a quiet moment with nature.
 
 ### Tea Factory Visit
-End your Coonoor exploration with a visit to a **tea factory**. The **Highfield Tea Factory** is a popular choice where you can watch the entire tea-making process — from withering and rolling to drying and sorting. Pick up packets of fresh **Nilgiri tea** as souvenirs.
+End your Coonoor exploration with a visit to a **tea factory**. The **Highfield Tea Factory** is a popular choice where you can watch the entire tea-making process, from withering and rolling to drying and sorting. Pick up packets of fresh **Nilgiri tea** as souvenirs.
 
 - Most factories charge a small entry fee of **₹10–₹20**
 - The factory shops sell tea at prices much lower than city retail
@@ -95,9 +95,9 @@ End your Coonoor exploration with a visit to a **tea factory**. The **Highfield 
 
 ## Best Time to Visit
 
-- **October to March** is ideal — pleasant weather, clear skies, and temperatures between **10°C and 20°C**
+- **October to March** is ideal: pleasant weather, clear skies, and temperatures between **10°C and 20°C**
 - **April to June** is peak tourist season; expect crowds but enjoy the summer bloom
-- **July to September** brings heavy monsoon rains — the hills are lush and dramatic, but outdoor activities can be limited
+- **July to September** brings heavy monsoon rains; the hills are lush and dramatic, but outdoor activities can be limited
 
 > The sweet spot? **October–November**, when the monsoon retreats and the hills are at their greenest without the peak-season crowds.
 
@@ -108,14 +108,14 @@ End your Coonoor exploration with a visit to a **tea factory**. The **Highfield 
 {{affiliate:Ooty}}
 
 ### In Ooty
-- **Budget:** Hotel Lakeview, YWCA Anandagiri — clean rooms starting around ₹1,000–₹1,500/night
-- **Mid-range:** Gem Park, Hotel Darshan — comfortable stays with good views, ₹2,500–₹4,000/night
-- **Luxury:** Savoy Hotel (ITC), Sterling Ooty Elk Hill — heritage properties with all the trimmings
+- **Budget:** Hotel Lakeview, YWCA Anandagiri, clean rooms starting around ₹1,000–₹1,500/night
+- **Mid-range:** Gem Park, Hotel Darshan, comfortable stays with good views, ₹2,500–₹4,000/night
+- **Luxury:** Savoy Hotel (ITC), Sterling Ooty Elk Hill, heritage properties with all the trimmings
 
 ### In Coonoor
 - **Gateway Coonoor (Taj)** offers a premium experience with valley views
 - **La Maison** and **Acres Wild Cheesemaking Farmstay** are charming boutique options
-- For a unique experience, try a **homestay in the tea estates** — several are listed on Airbnb and Booking.com
+- For a unique experience, try a **homestay in the tea estates**; several are listed on Airbnb and Booking.com
 
 > **Tip:** Book at least **2–3 weeks in advance** for weekend trips, especially during October–May.
 
@@ -123,23 +123,23 @@ End your Coonoor exploration with a visit to a **tea factory**. The **Highfield 
 
 ## Food Recommendations
 
-- **Adayar Ananda Bhavan** in Ooty for reliable South Indian breakfast — crispy dosas and filter coffee
+- **Adayar Ananda Bhavan** in Ooty for reliable South Indian breakfast: crispy dosas and filter coffee
 - **Earl's Secret** at the Savoy Hotel for a fine-dining experience with continental and Indian cuisine
 - **Sidewalk Café** in Ooty for wood-fired pizzas and hot chocolate on a cold evening
-- **Pastry Corner** on Commercial Road for fresh bakery items — try the **chocolate éclairs**
+- **Pastry Corner** on Commercial Road for fresh bakery items; try the **chocolate éclairs**
 - In Coonoor, don't miss **Droog Fort Café** for sandwiches with a view
 - Street-side **bajji and bonda stalls** near Ooty Lake are perfect for a warm, crispy snack
-- Pick up **homemade chocolates and varkey (flaky biscuits)** from the many shops on Commercial Road — they make great gifts
+- Pick up **homemade chocolates and varkey (flaky biscuits)** from the many shops on Commercial Road; they make great gifts
 
 ---
 
 ## Quick Packing Checklist
 
-- **Layers** — mornings and evenings get cold, even in summer
+- **Layers:** mornings and evenings get cold, even in summer
 - Comfortable walking shoes
 - Sunscreen and sunglasses (the UV is strong at altitude)
 - Camera with a fully charged battery
-- Cash — many smaller shops and entry points don't accept cards
+- Cash; many smaller shops and entry points don't accept cards
 - A reusable water bottle and a light rain jacket
 
 ---

@@ -8,21 +8,21 @@ Whether you're a nature lover, a photographer, or just someone who wants to esca
 
 The main reason people wake up at 3 AM and drive to Nandi Hills is the **sunrise**. And it's worth every minute of lost sleep.
 
-As you reach the summit in the pre-dawn darkness, you'll find dozens of others who had the same idea. The air is cool — sometimes cold enough to need a jacket. Then, slowly, the eastern sky begins to change color.
+As you reach the summit in the pre-dawn darkness, you'll find dozens of others who had the same idea. The air is cool, sometimes cold enough to need a jacket. Then, slowly, the eastern sky begins to change color.
 
 > The moment the sun breaks through the mist, painting the clouds in shades of orange and gold, you understand why people keep coming back. It's different every single time.
 
 ### Best Spot for Sunrise
 
-- **Tipu's Drop Point** — the most popular viewpoint, gets crowded
-- **The cycling track area** — less crowded, equally stunning views
-- **Near the temple** — peaceful, with the temple bells adding to the atmosphere
+- **Tipu's Drop Point:** the most popular viewpoint, gets crowded
+- **The cycling track area:** less crowded, equally stunning views
+- **Near the temple:** peaceful, with the temple bells adding to the atmosphere
 
 ## What to See at Nandi Hills
 
 ### Tipu Sultan's Summer Palace
 
-A small but historically significant palace where Tipu Sultan spent his summers. The architecture is simple but the location is stunning — built right at the edge of the hill with panoramic views.
+A small but historically significant palace where Tipu Sultan spent his summers. The architecture is simple but the location is stunning, built right at the edge of the hill with panoramic views.
 
 ### Tipu's Drop Point
 
@@ -38,14 +38,14 @@ A small lake near the summit, surrounded by greenery. It's a pleasant spot for a
 
 ## Cycling at Nandi Hills
 
-Nandi Hills has become a **cycling hotspot** for Bangalore's fitness community. The uphill ride from the base is challenging — about 8 km with steep gradients — but the descent is exhilarating.
+Nandi Hills has become a **cycling hotspot** for Bangalore's fitness community. The uphill ride from the base is challenging (about 8 km with steep gradients) but the descent is exhilarating.
 
 - **Distance from base to top:** ~8 km
 - **Elevation gain:** ~400 meters
 - **Difficulty:** Moderate to hard
 - **Best time:** Start at 5 AM to avoid traffic
 
-Many cycling groups organize weekend rides to Nandi Hills. If you're not a cyclist, you'll still see dozens of them on the road — it's become part of the Nandi Hills experience.
+Many cycling groups organize weekend rides to Nandi Hills. If you're not a cyclist, you'll still see dozens of them on the road; it's become part of the Nandi Hills experience.
 
 ## Practical Information
 
@@ -66,18 +66,18 @@ Many cycling groups organize weekend rides to Nandi Hills. If you're not a cycli
 
 ### Tips for Your Visit
 
-- **Go on weekdays** — weekends are extremely crowded, especially the road up
-- **Start early** — leave Bangalore by 4:00-4:30 AM for sunrise
-- **Carry a jacket** — it's noticeably cooler at the top, especially before sunrise
-- **Carry water and snacks** — limited food options at the top
-- **Don't litter** — Nandi Hills has had serious littering problems; carry your trash back
-- **Fog warning** — during monsoon, the road can be foggy and slippery; drive carefully
+- **Go on weekdays:** weekends are extremely crowded, especially the road up
+- **Start early:** leave Bangalore by 4:00-4:30 AM for sunrise
+- **Carry a jacket:** it's noticeably cooler at the top, especially before sunrise
+- **Carry water and snacks:** limited food options at the top
+- **Don't litter:** Nandi Hills has had serious littering problems; carry your trash back
+- **Fog warning:** during monsoon, the road can be foggy and slippery; drive carefully
 
 ### Best Time to Visit
 
-- **October to March** — clear skies, pleasant weather, best for sunrise
-- **July to September** — monsoon, misty and green but cloudy (sunrise not guaranteed)
-- **April to June** — hot during the day but mornings are still pleasant
+- **October to March:** clear skies, pleasant weather, best for sunrise
+- **July to September:** monsoon, misty and green but cloudy (sunrise not guaranteed)
+- **April to June:** hot during the day but mornings are still pleasant
 
 ---
 
@@ -85,8 +85,8 @@ Many cycling groups organize weekend rides to Nandi Hills. If you're not a cycli
 
 Most people visit Nandi Hills only for sunrise and leave by 8 AM. But if you have time, combine it with:
 
-- **Bhoga Nandeeshwara Temple** (at the base) — a stunning 9th-century temple complex
-- **Nandi Village** — a quiet village with local food stalls serving hot idli and coffee
-- **Muddenahalli** — birthplace of Sir M. Visvesvaraya, 15 km away
+- **Bhoga Nandeeshwara Temple** (at the base): a stunning 9th-century temple complex
+- **Nandi Village:** a quiet village with local food stalls serving hot idli and coffee
+- **Muddenahalli:** birthplace of Sir M. Visvesvaraya, 15 km away
 
 Nandi Hills is proof that you don't need to travel far from Bangalore to find something magical. Set that alarm, make the drive, and let the sunrise do the rest.

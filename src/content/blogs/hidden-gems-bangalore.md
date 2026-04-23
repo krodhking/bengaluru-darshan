@@ -1,6 +1,6 @@
-# Hidden Gems in Bangalore — 10 Places Tourists Miss
+# Hidden Gems in Bangalore: 10 Places Tourists Miss
 
-> "The real Bangalore isn't in its malls or tech parks — it's tucked away in rocky hillocks, quiet lakes, and villages where tradition still breathes."
+> "The real Bangalore isn't in its malls or tech parks. It's tucked away in rocky hillocks, quiet lakes, and villages where tradition still breathes."
 
 Bangalore is famous for its IT corridors, craft beer scene, and pleasant weather. But beyond the well-trodden path of Lalbagh, Cubbon Park, and MG Road lies a quieter, more fascinating city. These **10 hidden gems** reward the curious traveller with history, nature, and culture that most visitors never discover.
 
@@ -10,7 +10,7 @@ Bangalore is famous for its IT corridors, craft beer scene, and pleasant weather
 
 ### A 3,000-Million-Year-Old Secret in the Heart of the City
 
-Nestled in the Basavanagudi neighbourhood, Bugle Rock Park sits atop one of the **oldest rock formations on Earth** — a peninsular gneiss outcrop dating back over three billion years. The park features a natural spring, a small temple, and panoramic views of South Bangalore.
+Nestled in the Basavanagudi neighbourhood, Bugle Rock Park sits atop one of the **oldest rock formations on Earth**, a peninsular gneiss outcrop dating back over three billion years. The park features a natural spring, a small temple, and panoramic views of South Bangalore.
 
 - **Why it's special:** You're literally standing on some of the oldest exposed rock on the planet, surrounded by a peaceful garden instead of a crowd.
 - **How to get there:** A short auto-rickshaw ride from Bull Temple Road. Nearest metro: Rashtriya Vidyalaya Road (Purple Line).
@@ -34,9 +34,9 @@ Built by **Kempe Gowda II** in the 16th century and later developed by the Briti
 
 ### Bangalore's Own Savanna
 
-About 35 km north of the city centre, the **Hesaraghatta Grasslands** are a rare patch of open, rolling grassland — one of the last surviving examples of the Deccan Plateau's natural landscape. Birdwatchers flock here for sightings of harriers, pipits, and the endangered Indian courser.
+About 35 km north of the city centre, the **Hesaraghatta Grasslands** are a rare patch of open, rolling grassland, one of the last surviving examples of the Deccan Plateau's natural landscape. Birdwatchers flock here for sightings of harriers, pipits, and the endangered Indian courser.
 
-- **Why it's special:** A stark, beautiful contrast to Bangalore's urban sprawl — wide-open skies, golden grass, and exceptional birding.
+- **Why it's special:** A stark, beautiful contrast to Bangalore's urban sprawl: wide-open skies, golden grass, and exceptional birding.
 - **How to get there:** Drive via Hesaraghatta Road from Yeshwanthpur. No reliable public transport; a cab or personal vehicle is recommended.
 - **Best time to visit:** **November–February**, when migratory birds arrive and the grasslands turn golden.
 
@@ -46,7 +46,7 @@ About 35 km north of the city centre, the **Hesaraghatta Grasslands** are a rare
 
 ### A Walk Through a Living Rainbow
 
-While Bannerghatta National Park gets some tourist traffic, most visitors skip the **Butterfly Park** — India's first dedicated butterfly enclosure. A climate-controlled dome houses hundreds of free-flying butterflies amid tropical plants and small waterfalls.
+While Bannerghatta National Park gets some tourist traffic, most visitors skip the **Butterfly Park**, India's first dedicated butterfly enclosure. A climate-controlled dome houses hundreds of free-flying butterflies amid tropical plants and small waterfalls.
 
 - **Why it's special:** An immersive, almost magical experience walking among dozens of butterfly species in a lush conservatory.
 - **How to get there:** 22 km south of the city centre. BMTC buses run from Majestic; alternatively, take a cab.
@@ -56,7 +56,7 @@ While Bannerghatta National Park gets some tourist traffic, most visitors skip t
 
 ## 5. Innovative Film City
 
-### Bollywood, Dinosaurs, and Wax Figures — All in One Place
+### Bollywood, Dinosaurs, and Wax Figures: All in One Place
 
 Located about 40 km from the city on the Bidadi–Mysore highway, **Innovative Film City** is a quirky theme park built around working film sets. It includes a wax museum, a haunted house, a dinosaur park, and Miniature City.
 
@@ -66,13 +66,13 @@ Located about 40 km from the city on the Bidadi–Mysore highway, **Innovative F
 
 ---
 
-## 6. Ramanagara — The Sholay Filming Location
+## 6. Ramanagara: The Sholay Filming Location
 
 ### Where Gabbar Singh Once Roared
 
 The dramatic rocky landscape of **Ramanagara**, about 50 km southwest of Bangalore, served as the iconic backdrop for the 1975 Bollywood classic *Sholay*. The massive granite boulders and rugged terrain are also a popular spot for rock climbing and rappelling.
 
-> "Kitne aadmi the?" — If those rocks could talk, they'd quote Gabbar.
+> "Kitne aadmi the?" If those rocks could talk, they'd quote Gabbar.
 
 - **Why it's special:** Film history meets adventure sports in a stunning geological setting. It's also a silk-farming hub.
 - **How to get there:** Regular trains and buses from Bangalore City/Majestic. A scenic 1-hour drive via NH 275.
@@ -84,7 +84,7 @@ The dramatic rocky landscape of **Ramanagara**, about 50 km southwest of Bangalo
 
 ### A Quiet Reservoir for the Restless Soul
 
-Tucked away about 40 km west of Bangalore, **Manchanabele Dam** is built across the Arkavathi River. The reservoir is surrounded by rocky hills and sparse greenery — perfect for kayaking, coracle rides, and picnics away from the city's noise.
+Tucked away about 40 km west of Bangalore, **Manchanabele Dam** is built across the Arkavathi River. The reservoir is surrounded by rocky hills and sparse greenery, perfect for kayaking, coracle rides, and picnics away from the city's noise.
 
 - **Why it's special:** Far less commercialised than other weekend getaways, it offers genuine solitude and soft adventure.
 - **How to get there:** Drive via Magadi Road. No direct public transport; a cab or bike ride is ideal.
@@ -98,7 +98,7 @@ Tucked away about 40 km west of Bangalore, **Manchanabele Dam** is built across 
 
 Known locally as **TK Falls**, this seasonal waterfall about 30 km south of Bangalore comes alive during and after the monsoon. Water cascades over smooth granite into a natural pool, surrounded by boulders perfect for scrambling.
 
-- **Why it's special:** It feels genuinely wild and undiscovered — no ticket counters, no guardrails, just raw nature.
+- **Why it's special:** It feels genuinely wild and undiscovered: no ticket counters, no guardrails, just raw nature.
 - **How to get there:** Drive towards Kanakapura Road, then follow signs past Bannerghatta. The last stretch is a short trek.
 - **Best time to visit:** **July–November**, strictly during or after monsoon. It dries up completely in summer.
 
@@ -108,7 +108,7 @@ Known locally as **TK Falls**, this seasonal waterfall about 30 km south of Bang
 
 ### Where Classical Dance Lives and Breathes
 
-Founded in 1990 by the legendary **Protima Bedi**, Nrityagram is a residential dance institution about 30 km from the city, dedicated to Indian classical dance forms — primarily Odissi. The campus, designed by architect Gerard da Cunha, is a work of art in itself.
+Founded in 1990 by the legendary **Protima Bedi**, Nrityagram is a residential dance institution about 30 km from the city, dedicated to Indian classical dance forms, primarily Odissi. The campus, designed by architect Gerard da Cunha, is a work of art in itself.
 
 - **Why it's special:** One of the few places in the world entirely devoted to classical dance as a way of life. Weekend performances and guided tours are open to visitors.
 - **How to get there:** Drive via Hesaraghatta Road towards Hesaraghatta village. A cab is the most practical option.
@@ -116,15 +116,15 @@ Founded in 1990 by the legendary **Protima Bedi**, Nrityagram is a residential d
 
 ---
 
-## 10. Janapada Loka — Folk Arts Museum
+## 10. Janapada Loka: Folk Arts Museum
 
 ### A Living Archive of Karnataka's Soul
 
-Run by the **Karnataka Janapada Parishat**, this folk museum in Ramanagara district (about 53 km from Bangalore) preserves the state's folk traditions — puppetry, musical instruments, masks, agricultural tools, and tribal art. An open-air theatre hosts live performances.
+Run by the **Karnataka Janapada Parishat**, this folk museum in Ramanagara district (about 53 km from Bangalore) preserves the state's folk traditions: puppetry, musical instruments, masks, agricultural tools, and tribal art. An open-air theatre hosts live performances.
 
 - **Why it's special:** It's an authentic, non-commercialised window into Karnataka's rural heritage that most guidebooks ignore entirely.
 - **How to get there:** Located on NH 275 towards Mysore, near Ramanagara. Combine it with a Ramanagara trip for a full day out.
-- **Best time to visit:** **Weekdays** for a quieter experience. Folk performance schedules vary — call ahead.
+- **Best time to visit:** **Weekdays** for a quieter experience. Folk performance schedules vary; call ahead.
 
 ---
 

@@ -5,7 +5,7 @@ From the iconic masala dosa at Vidyarthi Bhavan to the biryanis of Shivajinagar,
 ## Breakfast Legends
 
 ### Vidyarthi Bhavan (Basavanagudi)
-The **crispy masala dosa** here has been a Bangalore institution since 1943. Arrive early — the queue gets long.
+The **crispy masala dosa** here has been a Bangalore institution since 1943. Arrive early, the queue gets long.
 
 ### MTR (Mavalli Tiffin Rooms)
 Another legendary spot. Their **rava idli** was invented here, and the filter coffee is perfection.
@@ -19,7 +19,7 @@ No-frills, standing-only joint famous for **idli-vada-coffee**. A true Bangalore
 The **Andhra-style meals** with fiery gunpowder and ghee-laden rice will make you sweat and smile simultaneously.
 
 ### Meghana Foods (Multiple locations)
-Known for their **biryani** — generous portions, bold flavors, and always packed.
+Known for their **biryani**: generous portions, bold flavors, and always packed.
 
 ## Street Food Trail
 
@@ -34,6 +34,6 @@ Known for their **biryani** — generous portions, bold flavors, and always pack
 
 Bangalore is India's craft beer capital. Don't miss:
 
-- **Toit** (Indiranagar) — the OG craft brewery
+- **Toit** (Indiranagar): the OG craft brewery
 - **Arbor Brewing Company** (Brigade Road)
 - **Windmills Craftworks** (Whitefield)

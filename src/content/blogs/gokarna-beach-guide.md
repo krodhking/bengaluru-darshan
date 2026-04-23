@@ -1,6 +1,6 @@
 ## Karnataka's Best-Kept Beach Secret
 
-While everyone flocks to Goa, the real beach lovers quietly head to **Gokarna** — a small temple town on Karnataka's coast where pristine beaches meet ancient spirituality. No nightclubs, no beach parties (well, maybe a few) — just golden sand, turquoise water, and the kind of peace that Goa lost decades ago.
+While everyone flocks to Goa, the real beach lovers quietly head to **Gokarna**, a small temple town on Karnataka's coast where pristine beaches meet ancient spirituality. No nightclubs, no beach parties (well, maybe a few); just golden sand, turquoise water, and the kind of peace that Goa lost decades ago.
 
 ## The Five Beaches
 
@@ -8,7 +8,7 @@ Gokarna's magic lies in its **five beaches**, each with its own personality, con
 
 ### Gokarna Beach (Town Beach)
 
-The main beach, right next to the temple town. It's wide, long, and used by locals for everything from morning walks to religious rituals. Not the prettiest for swimming, but the cultural vibe is unique — pilgrims and tourists share the same sand.
+The main beach, right next to the temple town. It's wide, long, and used by locals for everything from morning walks to religious rituals. Not the prettiest for swimming, but the cultural vibe is unique: pilgrims and tourists share the same sand.
 
 ### Kudle Beach
 
@@ -20,7 +20,7 @@ A 20-minute walk from town, **Kudle** (pronounced "Kood-lay") is the most popula
 
 ### Om Beach
 
-Named because it's shaped like the **Om symbol** when viewed from above. This is Gokarna's most famous beach — two semi-circular coves joined together.
+Named because it's shaped like the **Om symbol** when viewed from above. This is Gokarna's most famous beach: two semi-circular coves joined together.
 
 - **Best for:** Swimming (in the calmer first cove), water sports, photography
 - **Activities:** Jet skiing, banana boat rides, parasailing
@@ -30,18 +30,18 @@ Named because it's shaped like the **Om symbol** when viewed from above. This is
 
 ### Half Moon Beach
 
-Accessible only by **trek or boat** — no road reaches here. That's what makes it special. A small, secluded cove with just a couple of basic shacks.
+Accessible only by **trek or boat**; no road reaches here. That's what makes it special. A small, secluded cove with just a couple of basic shacks.
 
 - **Best for:** Solitude, camping, stargazing
 - **Trek:** 20 minutes from Om Beach (moderate, some rock scrambling)
-- **Facilities:** Very basic — one or two shacks, no electricity sometimes
+- **Facilities:** Very basic, one or two shacks, no electricity sometimes
 
 ### Paradise Beach
 
 The most remote of all. A tiny strip of sand surrounded by rocks and forest. Getting here requires a 30-minute trek from Half Moon Beach or a boat from Om Beach.
 
 - **Best for:** Complete isolation, swimming, feeling like you discovered a secret
-- **Facilities:** Almost none — carry your own water and snacks
+- **Facilities:** Almost none, carry your own water and snacks
 - **Camping:** Possible but bring everything you need
 
 ## The Beach Trek
@@ -50,11 +50,11 @@ The **cliff-top trail connecting all five beaches** is one of the best short tre
 
 Gokarna Beach → Kudle Beach (20 min) → Om Beach (30 min) → Half Moon Beach (20 min) → Paradise Beach (30 min)
 
-**Total:** About 2-3 hours one way. The trail goes through forests, over rocky headlands, and offers stunning ocean views. Wear proper shoes — flip-flops won't cut it on the rocky sections.
+**Total:** About 2-3 hours one way. The trail goes through forests, over rocky headlands, and offers stunning ocean views. Wear proper shoes; flip-flops won't cut it on the rocky sections.
 
 ## Mahabaleshwar Temple
 
-Gokarna isn't just beaches — it's one of India's **seven sacred pilgrimage sites**. The **Mahabaleshwar Temple** houses an ancient Shiva lingam that, according to legend, was brought here by Ravana himself.
+Gokarna isn't just beaches; it's one of India's **seven sacred pilgrimage sites**. The **Mahabaleshwar Temple** houses an ancient Shiva lingam that, according to legend, was brought here by Ravana himself.
 
 The temple is in the heart of the old town, surrounded by narrow streets, traditional houses, and the smell of incense. Visit early morning for the most atmospheric experience.
 
@@ -73,9 +73,9 @@ About 20 km from Gokarna, **Mirjan Fort** is a beautifully ruined 16th-century f
 
 ### Best Time to Visit
 
-- **October to March** — perfect weather, clear skies, all beaches accessible
-- **April to May** — hot but swimmable
-- **June to September** — monsoon, dramatic but many shacks close, rough seas
+- **October to March:** perfect weather, clear skies, all beaches accessible
+- **April to May:** hot but swimmable
+- **June to September:** monsoon, dramatic but many shacks close, rough seas
 
 ## Gokarna vs Goa
 
@@ -94,13 +94,13 @@ About 20 km from Gokarna, **Mirjan Fort** is a beautifully ruined 16th-century f
 ## Budget Tips
 
 - **Beach huts** are the cheapest and most fun accommodation (₹500-1500)
-- **Eat at beach shacks** — fresh fish thali for ₹200-300
+- **Eat at beach shacks:** fresh fish thali for ₹200-300
 - **Walk between beaches** instead of taking boats (₹150-300 per ride)
-- **Carry cash** — many places don't accept cards
+- **Carry cash:** many places don't accept cards
 - **Rent a scooter** in town for ₹300-400/day to explore Mirjan Fort and nearby areas
 
 {{affiliate:Gokarna}}
 
 ---
 
-Gokarna is what Goa was 30 years ago. It won't stay this way forever — tourism is growing fast. Visit now, while the beaches are still empty, the shacks still basic, and the sunsets still yours.
+Gokarna is what Goa was 30 years ago. It won't stay this way forever; tourism is growing fast. Visit now, while the beaches are still empty, the shacks still basic, and the sunsets still yours.

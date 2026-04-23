@@ -1,5 +1,7 @@
 import { supabase } from './supabase';
 import type { Place, Hotel, Cab, Package, Blog, Booking } from './types';
+import { readFile } from 'fs/promises';
+import { join } from 'path';
 
 export async function getPlaces(): Promise<Place[]> {
   if (!supabase) return [];
@@ -39,14 +41,23 @@ export async function getBlogs(): Promise<Blog[]> {
   return (data ?? []).map(b => ({ ...b, content: null }));
 }
 
+async function loadLocalMarkdown(slug: string): Promise<string | null> {
+  try {
+    const filePath = join(process.cwd(), 'src', 'content', 'blogs', `${slug}.md`);
+    return await readFile(filePath, 'utf-8');
+  } catch {
+    return null;
+  }
+}
+
 export async function getBlogBySlug(slug: string): Promise<Blog | null> {
   if (!supabase) return null;
   const { data: meta } = await supabase.from('blogs').select('id, title, slug, excerpt, cover_image, image_url, category, tags, read_time, author, published, created_at').eq('slug', slug).eq('published', true).single();
   if (!meta) return null;
 
-  // Fetch markdown content from Supabase Storage
-  const { data: file } = await supabase.storage.from('blogs').download(`${slug}.md`);
-  const content = file ? await file.text() : null;
+  // Local-first: check content/blogs/<slug>.md, fall back to Supabase Storage
+  const content = await loadLocalMarkdown(slug)
+    ?? (await supabase.storage.from('blogs').download(`${slug}.md`).then(({ data }) => data?.text() ?? null));
 
   return { ...meta, content };
 }

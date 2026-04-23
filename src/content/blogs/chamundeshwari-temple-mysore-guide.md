@@ -1,22 +1,22 @@
-## Chamundeshwari Temple, Mysore — Complete Guide
+## Chamundeshwari Temple, Mysore: Complete Guide
 
 > *"Perched atop the Chamundi Hills, where divinity meets the clouds, the Chamundeshwari Temple has stood as a beacon of faith for over a thousand years."*
 
-Mysore is a city of palaces, silk, and sandalwood — but towering above it all, both literally and spiritually, is the **Chamundeshwari Temple**. Sitting at an elevation of about **1,065 metres** on the Chamundi Hills, this ancient temple is the soul of Mysore and one of the most revered **Shakti Peethas** in South India. Whether you are a devotee, a history enthusiast, or a traveller chasing panoramic views, this temple deserves a place on your itinerary.
+Mysore is a city of palaces, silk, and sandalwood, but towering above it all, both literally and spiritually, is the **Chamundeshwari Temple**. Sitting at an elevation of about **1,065 metres** on the Chamundi Hills, this ancient temple is the soul of Mysore and one of the most revered **Shakti Peethas** in South India. Whether you are a devotee, a history enthusiast, or a traveller chasing panoramic views, this temple deserves a place on your itinerary.
 
 ---
 
 ## History of the Temple
 
-The origins of the Chamundeshwari Temple stretch back **over 1,000 years**. Historical records trace the temple to the **12th century**, though local legends place its roots even earlier. The temple gained prominence under the patronage of the **Hoysala dynasty** and was later expanded and enriched by the **Wodeyar rulers of Mysore**, who considered Goddess Chamundeshwari their family deity — the **kuladevata** of the royal household.
+The origins of the Chamundeshwari Temple stretch back **over 1,000 years**. Historical records trace the temple to the **12th century**, though local legends place its roots even earlier. The temple gained prominence under the patronage of the **Hoysala dynasty** and was later expanded and enriched by the **Wodeyar rulers of Mysore**, who considered Goddess Chamundeshwari their family deity, the **kuladevata** of the royal household.
 
 The iconic **seven-storey gopura** (temple tower) that dominates the hilltop was commissioned by **Krishnaraja Wodeyar III** in the 17th century. Over the centuries, successive rulers added mandapas, sculptures, and ornamental work, making the temple the architectural and spiritual landmark it is today.
 
-> The very name "Mysore" is believed to derive from **Mahishasurana Ooru** — the abode of the demon Mahishasura — linking the city's identity inseparably to this hilltop shrine.
+> The very name "Mysore" is believed to derive from **Mahishasurana Ooru** (the abode of the demon Mahishasura), linking the city's identity inseparably to this hilltop shrine.
 
 ---
 
-## The Deity — Goddess Chamundeshwari
+## The Deity: Goddess Chamundeshwari
 
 The presiding deity is **Goddess Chamundeshwari**, a fierce form of **Durga** (also identified with **Chamundi**). According to mythology, the goddess slew the buffalo-demon **Mahishasura** who terrorised the land. The idol in the sanctum depicts her in a powerful, adorned form, holding weapons and seated majestically.
 
@@ -24,7 +24,7 @@ She is worshipped as the **protector of Mysore**, and the faith surrounding her 
 
 ---
 
-## Getting to the Top — The 1,000-Step Climb vs. the Road Route
+## Getting to the Top: The 1,000-Step Climb vs. the Road Route
 
 ### The 1,000-Step Climb
 
@@ -33,7 +33,7 @@ For the adventurous and the devout, the **1,008 stone steps** leading from the b
 - Steps are well-laid granite, flanked by trees and occasional rest spots
 - You will encounter vendors selling water, tender coconut, and snacks along the way
 - The climb is especially popular during **early mornings** and **festival days**
-- Comfortable footwear is a must — the steps can be steep and uneven in places
+- Comfortable footwear is a must; the steps can be steep and uneven in places
 
 ### The Road Route
 
@@ -41,7 +41,7 @@ If the climb isn't for you, a **well-maintained ghat road** winds up to the temp
 
 - **KSRTC buses** that run regularly from the city
 - **Auto-rickshaws** and **taxis** available from Mysore city centre
-- **Private vehicles** — parking is available near the temple entrance
+- **Private vehicles:** parking is available near the temple entrance
 
 The drive takes about **20–25 minutes** and offers lovely views of the surrounding countryside.
 
@@ -55,11 +55,11 @@ About **two-thirds of the way up** the steps, you will come face to face with th
 
 - The Nandi is beautifully decorated with ornamental bells and chains carved in stone
 - It is one of the **largest Nandi statues in India**
-- A small shrine and resting area surround the statue — a perfect spot to catch your breath
+- A small shrine and resting area surround the statue, a perfect spot to catch your breath
 
 ### The Mahishasura Statue
 
-At the very summit, near the temple, stands the striking statue of **Mahishasura** — the demon king holding a sword in one hand and a cobra in the other. This statue has become an **iconic symbol of Mysore** and appears on the city's official emblem.
+At the very summit, near the temple, stands the striking statue of **Mahishasura**, the demon king holding a sword in one hand and a cobra in the other. This statue has become an **iconic symbol of Mysore** and appears on the city's official emblem.
 
 - The statue is a popular photo spot for visitors
 - It serves as a powerful reminder of the mythology that gives the city its name
@@ -98,9 +98,9 @@ The temple follows a structured daily schedule:
 
 ---
 
-## Festivals — Navratri and Dasara
+## Festivals: Navratri and Dasara
 
-The temple comes alive during **Navratri**, the nine-night festival celebrating the goddess. But the crown jewel is **Mysore Dasara** — a **10-day grand celebration** that is among the most famous festivals in all of India.
+The temple comes alive during **Navratri**, the nine-night festival celebrating the goddess. But the crown jewel is **Mysore Dasara**, a **10-day grand celebration** that is among the most famous festivals in all of India.
 
 ### Mysore Dasara Highlights
 
@@ -109,7 +109,7 @@ The temple comes alive during **Navratri**, the nine-night festival celebrating 
 - Cultural performances, processions, exhibitions, and a **torchlight parade** mark the festivities
 - Millions of visitors from across the world descend on Mysore during this period
 
-**Best time to visit for Dasara:** Usually falls in **September or October**. Book accommodation well in advance — the city fills up fast.
+**Best time to visit for Dasara:** Usually falls in **September or October**. Book accommodation well in advance; the city fills up fast.
 
 ---
 
@@ -136,9 +136,9 @@ The temple follows a **traditional dress code**:
 ## Tips for Visitors
 
 - **Visit early morning** (before 9 AM) to avoid crowds and heat
-- **Carry water** — the climb is demanding, especially in summer
+- **Carry water**; the climb is demanding, especially in summer
 - **Weekdays** are significantly less crowded than weekends
-- **Beware of monkeys** on the steps — keep food and shiny objects secured
+- **Beware of monkeys** on the steps; keep food and shiny objects secured
 - If climbing, **start by 6 AM** to enjoy the cool morning air
 - **Sunscreen and a hat** are recommended for the afternoon visit
 - Combine your visit with a trip to the **Mysore Palace** and **Brindavan Gardens** for a full Mysore day
@@ -154,6 +154,6 @@ The temple follows a **traditional dress code**:
 
 ---
 
-**Chamundeshwari Temple is not just a place of worship — it is the heartbeat of Mysore.** The climb tests your body, the view stills your mind, and the darshan nourishes your soul. Whether you ascend the thousand steps at dawn or drive up for an evening arati, the hilltop goddess welcomes all.
+**Chamundeshwari Temple is not just a place of worship; it is the heartbeat of Mysore.** The climb tests your body, the view stills your mind, and the darshan nourishes your soul. Whether you ascend the thousand steps at dawn or drive up for an evening arati, the hilltop goddess welcomes all.
 
 *Plan your visit, respect the traditions, and let Chamundi Hills leave its mark on you.*
