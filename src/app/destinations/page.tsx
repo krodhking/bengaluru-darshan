@@ -150,37 +150,51 @@ const destinations = [
 export default function DestinationsPage() {
   return (
     <main className="min-h-screen">
-      <section className="bg-gradient-to-br from-[#e85d04] via-[#dc2f02] to-[#9d0208] text-white py-16 px-4 text-center">
-        <h1 className="text-4xl font-bold">Destinations</h1>
-        <p className="mt-2 text-orange-100 max-w-xl mx-auto">Explore South India one destination at a time — detailed guides, itineraries, and insider tips</p>
+      <section className="relative text-white py-20 px-4 text-center overflow-hidden">
+        <img src="/images/destinations/ooty.jpg" alt="South India destinations" className="absolute inset-0 w-full h-full object-cover" />
+        <div className="absolute inset-0 bg-black/50" />
+        <div className="relative">
+          <h1 className="text-4xl font-bold drop-shadow-lg">Destinations</h1>
+          <p className="mt-2 text-white/90 max-w-xl mx-auto">Explore South India one destination at a time — detailed guides, itineraries, and insider tips</p>
+        </div>
       </section>
 
       <section className="max-w-6xl mx-auto px-4 py-10 space-y-8">
         {destinations.map(dest => (
           <div key={dest.name} className="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
             <div className="md:flex">
-              <div className={`md:w-1/3 bg-gradient-to-br ${dest.color} p-8 flex flex-col justify-center text-white min-h-[200px] relative overflow-hidden`}>
-                <img src={dest.image} alt={dest.name} className="absolute inset-0 w-full h-full object-cover mix-blend-overlay opacity-60" />
-                <div className="relative">
-                  <span className="text-4xl mb-2">{dest.emoji}</span>
-                  <h2 className="text-2xl font-bold">{dest.name}</h2>
+              <div className="md:w-2/5 min-h-[240px] relative overflow-hidden">
+                <img src={dest.image} alt={dest.name} className="absolute inset-0 w-full h-full object-cover" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
+                <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
+                  <span className="text-3xl">{dest.emoji}</span>
+                  <h2 className="text-2xl font-bold mt-1 drop-shadow">{dest.name}</h2>
                   <p className="text-sm text-white/80 mt-1">{dest.tag}</p>
                 </div>
               </div>
-              <div className="md:w-2/3 p-6">
-                <p className="text-gray-600 mb-4">{dest.description}</p>
-                <h3 className="text-sm font-semibold text-gray-400 uppercase tracking-wide mb-3">Travel Guides</h3>
-                <div className="space-y-2">
-                  {dest.blogs.map(blog => (
-                    <Link key={blog.slug} href={`/blog/${blog.slug}`}
-                      className="flex items-center justify-between bg-gray-50 rounded-lg px-4 py-3 hover:bg-orange-50 hover:text-[#e85d04] transition group">
-                      <span className="flex items-center gap-2 text-sm font-medium">
-                        <MapPin className="w-4 h-4 text-gray-400 group-hover:text-[#e85d04]" />
-                        {blog.title}
-                      </span>
-                      <ArrowRight className="w-4 h-4 text-gray-300 group-hover:text-[#e85d04] transition" />
-                    </Link>
-                  ))}
+              <div className="md:w-3/5 p-6 flex flex-col justify-between">
+                <div>
+                  <p className="text-gray-600 leading-relaxed">{dest.description}</p>
+                  <div className="mt-4 space-y-2">
+                    {dest.blogs.map(blog => (
+                      <Link key={blog.slug} href={`/blog/${blog.slug}`}
+                        className="flex items-center justify-between rounded-lg border border-gray-100 px-4 py-3 hover:border-[#e85d04]/30 hover:bg-orange-50 transition group">
+                        <span className="flex items-center gap-3 text-sm font-medium text-gray-700 group-hover:text-[#e85d04]">
+                          <span className="flex h-8 w-8 items-center justify-center rounded-full bg-orange-50 group-hover:bg-[#e85d04]/10">
+                            <MapPin className="w-4 h-4 text-[#e85d04]" />
+                          </span>
+                          {blog.title}
+                        </span>
+                        <ArrowRight className="w-4 h-4 text-gray-300 group-hover:text-[#e85d04] transition" />
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+                <div className="mt-4 pt-4 border-t border-gray-100 flex items-center justify-between">
+                  <span className="text-xs text-gray-400">{dest.blogs.length} {dest.blogs.length === 1 ? 'guide' : 'guides'} available</span>
+                  <Link href={`/blog/${dest.blogs[0].slug}`} className="text-sm font-medium text-[#e85d04] hover:underline inline-flex items-center gap-1">
+                    Start exploring <ArrowRight className="w-3 h-3" />
+                  </Link>
                 </div>
               </div>
             </div>

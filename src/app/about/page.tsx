@@ -15,9 +15,13 @@ const values = [
 export default function AboutPage() {
   return (
     <main className="min-h-screen">
-      <section className="bg-gradient-to-br from-[#e85d04] via-[#dc2f02] to-[#9d0208] text-white py-20 px-4 text-center">
-        <h1 className="text-4xl font-bold">About Bengaluru Darshan</h1>
-        <p className="mt-3 text-orange-100 max-w-xl mx-auto text-lg">Your trusted guide to Bangalore and South India</p>
+      <section className="relative text-white py-24 px-4 text-center overflow-hidden">
+        <img src="/images/destinations/bangalore.jpg" alt="Bangalore cityscape" className="absolute inset-0 w-full h-full object-cover" />
+        <div className="absolute inset-0 bg-black/50" />
+        <div className="relative">
+          <h1 className="text-4xl font-bold drop-shadow-lg">About Bengaluru Darshan</h1>
+          <p className="mt-3 text-white/90 max-w-xl mx-auto text-lg">Your trusted guide to Bangalore and South India</p>
+        </div>
       </section>
 
       <section className="max-w-3xl mx-auto px-4 py-12">
@@ -74,14 +78,18 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="bg-gradient-to-r from-[#e85d04] to-[#dc2f02] px-4 py-12 text-center text-white">
-        <h2 className="text-2xl font-bold">Got a suggestion?</h2>
-        <p className="mt-2 text-white/90 max-w-md mx-auto">
-          Know a hidden gem we should cover? Found an error in our guides? We&apos;d love to hear from you.
-        </p>
-        <p className="mt-4 text-white/80 text-sm">
-          Leave feedback on any blog post using the rating form at the bottom, or reach out to us on Instagram.
-        </p>
+      <section className="relative px-4 py-16 text-center text-white overflow-hidden">
+        <img src="/images/destinations/pondicherry.jpg" alt="Pondicherry streets" className="absolute inset-0 w-full h-full object-cover" />
+        <div className="absolute inset-0 bg-black/50" />
+        <div className="relative">
+          <h2 className="text-2xl font-bold drop-shadow">Got a suggestion?</h2>
+          <p className="mt-2 text-white/90 max-w-md mx-auto">
+            Know a hidden gem we should cover? Found an error in our guides? We&apos;d love to hear from you.
+          </p>
+          <p className="mt-4 text-white/80 text-sm">
+            Leave feedback on any blog post using the rating form at the bottom, or reach out to us on Instagram.
+          </p>
+        </div>
       </section>
     </main>
   );
