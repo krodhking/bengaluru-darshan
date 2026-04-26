@@ -47,7 +47,7 @@ export default async function BlogPage() {
                   className="group bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition">
                   <div className="h-52 bg-gradient-to-br from-gray-100 to-gray-200 relative overflow-hidden">
                     {(post.cover_image || post.image_url) ? (
-                      <img src={post.cover_image || post.image_url!} alt={post.title} className="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+                      <img src={post.cover_image || post.image_url!} alt={post.title} loading="lazy" decoding="async" className="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
                     ) : (
                       <div className="w-full h-full flex items-center justify-center">
                         <span className="text-5xl opacity-20">✍️</span>

@@ -54,6 +54,8 @@ src/
 │   ├── types.ts              # TypeScript interfaces
 │   ├── data.ts               # Data fetching functions
 │   └── email.ts              # Gmail notification sender
+scripts/
+└── compress-images.sh    # Image compression script (sharp + mozjpeg)
 ```
 
 ## Database Tables
@@ -72,7 +74,7 @@ Schema is in `supabase/schema.sql` with sample data included.
 ## Current State & Known Issues
 
 ### Working
-- Home page with destination cards + latest guides from Supabase
+- Home page with photo hero, destination cards, feature section, latest guides (all with real images)
 - Destinations hub (14 destinations linking to 19 blogs)
 - About page
 - Blog listing and detail with rich markdown rendering (local-first from content/blogs/, fallback to Supabase Storage)
@@ -91,7 +93,6 @@ Schema is in `supabase/schema.sql` with sample data included.
 - **No authentication** — admin page is publicly accessible
 - **No payment integration**
 - **Not deployed yet** — runs locally only
-- **Destination page images** — destination SVGs need replacing with real photos (blog images are done)
 
 ## Booking System
 
@@ -107,6 +108,10 @@ All bookings (cabs, hotels, packages) go through `/api/bookings` → saves to Su
 - **Supabase client** returns `null` if env vars are missing (graceful fallback to empty arrays)
 - **Cab pricing model:** Local = 8hr/80km base package + extra km/hr. Outstation = per-km × distance (min km/day applies) + driver batta/night. One-way outstation = 1.5× multiplier. Toll/parking/permits extra.
 - **Blog content loading:** Local-first — reads .md from `src/content/blogs/` first, falls back to Supabase Storage. Edit locally, upload to Supabase when ready.
+- **Page heroes:** All pages (Home, Blog, Destinations, About) use real background photos with dark overlay instead of plain gradients.
+- **Cover image fallback:** If `cover_image` is null in DB, auto-resolves to `/images/blogs/<folder>/cover.jpg` using slug-to-folder matching.
+- **Image compression:** All images compressed with mozjpeg (quality 80) via `npm run compress-images`. Average 91% size reduction.
+- **Lazy loading:** All below-the-fold images use `loading="lazy" decoding="async"`. Hero images load immediately.
 
 ## Environment Variables
 
@@ -159,9 +164,10 @@ Stored in `.env.local`:
 ## Commands
 
 ```bash
-npm run dev      # Start dev server
-npm run build    # Production build
-npm run lint     # ESLint
+npm run dev              # Start dev server
+npm run build            # Production build
+npm run lint             # ESLint
+npm run compress-images  # Compress new images (mozjpeg, quality 80)
 ```
 
 ## Feature Steering Files

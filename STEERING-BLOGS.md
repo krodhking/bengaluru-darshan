@@ -9,7 +9,7 @@ The blog (`/blog`) features rich, detailed travel articles with markdown-style c
 ## Page Sections
 
 ### Blog Listing (`/blog`)
-- Gradient hero header
+- Photo hero header (Mysore background with dark overlay)
 - Card grid with cover images, category badges, author, date, read time
 - Hover effects with "Read →" indicator
 - Empty state for no posts
@@ -61,6 +61,7 @@ The blog (`/blog`) features rich, detailed travel articles with markdown-style c
 The `content` field uses a simple markdown-like syntax:
 
 ```
+# Heading 1 (renders as h2)
 ## Heading 2
 ### Heading 3
 **bold text**
@@ -69,13 +70,20 @@ The `content` field uses a simple markdown-like syntax:
 - List item 1
 - List item 2
 > Blockquote text
+| Col 1 | Col 2 |
+|-------|-------|
+| data  | data  |
+{{affiliate:Destination}}
 ---
 Regular paragraph text.
 ```
 
 **Rendering rules:**
 - Empty lines separate paragraphs
-- `![alt](src)` renders as `<figure>` with image + caption
+- `# Heading` renders as `<h2>` (same as `##`, since page already has h1 in hero)
+- `![alt](src)` renders as `<figure>` with image + caption, lazy-loaded
+- `| col | col |` renders as styled `<table>` with headers and alternating rows
+- `{{affiliate:Dest}}` renders an `AffiliateBox` component
 - Lists collect consecutive `- ` lines into `<ul>`
 - Blockquotes collect consecutive `> ` lines
 - Inline `**bold**` and `*italic*` supported within paragraphs

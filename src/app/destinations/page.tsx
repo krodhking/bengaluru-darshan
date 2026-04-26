@@ -164,7 +164,7 @@ export default function DestinationsPage() {
           <div key={dest.name} className="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
             <div className="md:flex">
               <div className="md:w-2/5 min-h-[240px] relative overflow-hidden">
-                <img src={dest.image} alt={dest.name} className="absolute inset-0 w-full h-full object-cover" />
+                <img src={dest.image} alt={dest.name} loading="lazy" decoding="async" className="absolute inset-0 w-full h-full object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
                   <span className="text-3xl">{dest.emoji}</span>

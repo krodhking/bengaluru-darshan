@@ -52,7 +52,7 @@ function renderInline(text: string) {
 function BlogImage({ src, alt }: { src: string; alt: string }) {
   return (
     <figure className="my-8">
-      <img src={src} alt={alt} className="w-full rounded-xl shadow-md" />
+      <img src={src} alt={alt} loading="lazy" decoding="async" className="w-full rounded-xl shadow-md" />
       {alt && <figcaption className="text-center text-sm text-gray-400 mt-2 italic">{alt}</figcaption>}
     </figure>
   );

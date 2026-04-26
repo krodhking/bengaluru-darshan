@@ -62,7 +62,7 @@ export default async function Home() {
             <Link key={d.name} href={`/blog/${d.slug}`}
               className="group relative overflow-hidden rounded-2xl shadow-md transition hover:-translate-y-1 hover:shadow-xl">
               <div className="relative min-h-[220px] flex flex-col justify-end">
-                <img src={d.image} alt={d.name} className="absolute inset-0 w-full h-full object-cover transition duration-500 group-hover:scale-105" />
+                <img src={d.image} alt={d.name} loading="lazy" decoding="async" className="absolute inset-0 w-full h-full object-cover transition duration-500 group-hover:scale-105" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
                 <div className="relative p-6 text-white">
                   <h3 className="text-xl font-bold drop-shadow">{d.name}</h3>
@@ -91,7 +91,7 @@ export default async function Home() {
             {features.map(f => (
               <div key={f.title} className="group rounded-2xl overflow-hidden bg-white shadow-md transition hover:-translate-y-1 hover:shadow-lg">
                 <div className="relative h-36 overflow-hidden">
-                  <img src={f.image} alt={f.title} className="w-full h-full object-cover transition duration-500 group-hover:scale-105" />
+                  <img src={f.image} alt={f.title} loading="lazy" decoding="async" className="w-full h-full object-cover transition duration-500 group-hover:scale-105" />
                   <div className="absolute inset-0 bg-black/30" />
                   <div className="absolute inset-0 flex items-center justify-center">
                     <div className="flex h-14 w-14 items-center justify-center rounded-full bg-white/90 shadow">
@@ -120,7 +120,7 @@ export default async function Home() {
                 className="group bg-white rounded-xl overflow-hidden shadow-md hover:shadow-lg transition hover:-translate-y-1">
                 <div className="h-40 overflow-hidden">
                   {post.cover_image ? (
-                    <img src={post.cover_image} alt={post.title} className="w-full h-full object-cover transition duration-500 group-hover:scale-105" />
+                    <img src={post.cover_image} alt={post.title} loading="lazy" decoding="async" className="w-full h-full object-cover transition duration-500 group-hover:scale-105" />
                   ) : (
                     <div className="w-full h-full bg-gradient-to-br from-gray-100 to-gray-200 flex items-center justify-center">
                       <span className="text-3xl opacity-20">✍️</span>
@@ -152,6 +152,8 @@ export default async function Home() {
         <img
           src="/images/destinations/coorg.jpg"
           alt="Coorg landscape"
+          loading="lazy"
+          decoding="async"
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/50" />

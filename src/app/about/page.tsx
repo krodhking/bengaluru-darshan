@@ -79,7 +79,7 @@ export default function AboutPage() {
       </section>
 
       <section className="relative px-4 py-16 text-center text-white overflow-hidden">
-        <img src="/images/destinations/pondicherry.jpg" alt="Pondicherry streets" className="absolute inset-0 w-full h-full object-cover" />
+        <img src="/images/destinations/pondicherry.jpg" alt="Pondicherry streets" loading="lazy" decoding="async" className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0 bg-black/50" />
         <div className="relative">
           <h2 className="text-2xl font-bold drop-shadow">Got a suggestion?</h2>
