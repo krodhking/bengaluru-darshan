@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     icon: '/favicon.svg',
   },
    verification: {
-      google: 'googlea1be8c084a95d97d.html',  // just the content value, not the full tag
+      google: 'BPApwAv6YuOmsz3hIdDfDJ5X8F41RaeI6cZi4ux5FcE',  // just the content value, not the full tag
     },
 };
 
