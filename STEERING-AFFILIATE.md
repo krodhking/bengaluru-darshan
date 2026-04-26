@@ -1,6 +1,6 @@
 # Affiliate Marketing — Steering File
 
-> Last updated: 2026-04-19
+> Last updated: 2026-04-26
 
 ## Overview
 
@@ -46,7 +46,7 @@ Add this line anywhere in a `.md` blog file:
 
 The `BlogContent` renderer detects this pattern and renders an `AffiliateBox` with the destination.
 
-## Blogs with Affiliate Boxes (6)
+## Blogs with Affiliate Boxes (11)
 
 | Blog | Destination | Placement |
 |------|-------------|-----------|
@@ -55,6 +55,12 @@ The `BlogContent` renderer detects this pattern and renders an `AffiliateBox` wi
 | Hampi 3-Day Itinerary | Hampi | Before where to stay |
 | Ooty-Coonoor Weekend Guide | Ooty | Before where to stay |
 | Chikmagalur Coffee Estate Tour | Chikmagalur | Before budget tips |
+| Gokarna Beach Guide | Gokarna | Before budget tips |
+| Tirupati Balaji Darshan Guide | Tirupati | Before closing thoughts |
+| Rameshwaram Sacred Island Guide | Rameshwaram | Before closing thoughts |
+| Pondicherry Weekend Guide | Pondicherry | Before closing thoughts |
+| Udupi: Temples, Beaches & Cuisine | Udupi | Before closing thoughts |
+| Adiyogi & Isha Yoga Center | Coimbatore | Before closing thoughts |
 
 ## Affiliate Partners
 
@@ -106,6 +112,5 @@ NEXT_PUBLIC_MMT_TRACKING_ID=      # MakeMyTrip tracking ID
 - [ ] Sign up for CueLinks (MakeMyTrip access)
 - [ ] Add affiliate IDs to `.env.local`
 - [ ] Add Agoda as third partner
-- [ ] Add affiliate boxes to remaining blogs (Mysore, Skandagiri, Nandi Hills)
 - [ ] Track click-through rates (add analytics)
 - [ ] A/B test affiliate box placement for better conversion

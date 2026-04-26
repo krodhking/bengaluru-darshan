@@ -1,6 +1,6 @@
 # Blog Feature — Steering File
 
-> Last updated: 2026-04-19
+> Last updated: 2026-04-26
 
 ## Overview
 
@@ -30,13 +30,14 @@ The blog (`/blog`) features rich, detailed travel articles with markdown-style c
 | `src/components/BlogContent.tsx` | Markdown-style content renderer |
 | `src/lib/types.ts` | `Blog` interface |
 | `src/lib/data.ts` | `getBlogs()` fetches metadata, `getBlogBySlug()` fetches metadata + .md from Storage |
-| `src/content/blogs/` | Local backup of .md files (not used at runtime) |
+| `src/content/blogs/` | Primary .md blog files (local-first source, fallback to Supabase Storage) |
 | `public/images/blogs/` | Blog images organized by slug |
 
 **Data architecture:**
-- **Metadata** → Supabase `blogs` table (title, slug, category, tags, etc. — no content column)
-- **Content** → Supabase Storage `blogs` bucket as `<slug>.md` files
-- **Images** → `public/images/blogs/` (deployed with app)
+- **Metadata** → Supabase `blogs` table (title, slug, category, tags, etc.)
+- **Content** → Local-first from `src/content/blogs/<slug>.md`, fallback to Supabase Storage `blogs` bucket
+- **Images** → `public/images/blogs/<slug>/` (cover.jpg + section images per blog)
+- **Image guide** → `public/images/blogs/README.md` lists all images with search descriptions
 
 ## Database: `blogs` Table
 
@@ -82,19 +83,34 @@ Regular paragraph text.
 
 ## Image Organization
 
+Each blog has its own folder under `public/images/blogs/<slug>/` containing:
+- `cover.jpg` — hero background image behind the blog title
+- 3-5 section images (descriptive kebab-case names)
+
 ```
 public/images/blogs/
-├── lepakshi/
-│   ├── cover.jpg      (cover image)
-│   ├── temple.jpg     (inline)
-│   ├── nandi.jpg      (inline)
-│   ├── pillar.jpg     (inline)
-│   └── murals.jpg     (inline)
-├── must-visit.jpg
-└── food-guide.jpg
+├── README.md              (master guide: all needed images with search descriptions)
+├── lepakshi/              (cover.jpg, temple.jpg, nandi.jpg, pillar.jpg, murals.jpg, jatayu.jpg)
+├── food-guide/            (cover.jpg, breakfast-spread.jpg, andhra-meals.jpg, vv-puram-street.jpg, craft-beer.jpg)
+├── nandi-hills/           (cover.jpg, sunrise-view.jpg, tipu-palace.jpg, cycling-uphill.jpg, bhoga-temple.jpg)
+├── mysore/                (cover.jpg, palace-facade.jpg, chamundi-hills.jpg, devaraja-market.jpg, mylari-dosa.jpg, brindavan-gardens.jpg)
+├── coorg/                 (cover.jpg, abbey-falls.jpg, rajas-seat-sunset.jpg, talakaveri-sunrise.jpg, coffee-plantation.jpg, dubare-elephants.jpg)
+├── best-street-food/      (cover.jpg, vv-puram-stalls.jpg, biryani-plate.jpg, butter-dosa.jpg, filter-coffee.jpg)
+├── hampi/                 (cover.jpg, virupaksha-temple.jpg, stone-chariot.jpg, elephant-stables.jpg, coracle-ride.jpg)
+├── chamundeshwari/        (cover.jpg, hill-steps.jpg, nandi-statue.jpg, hilltop-view.jpg, dasara-palace.jpg)
+├── skandagiri/            (cover.jpg, night-trail.jpg, rocky-trail.jpg, summit-sunrise.jpg, trek-gear.jpg)
+├── ooty/                  (cover.jpg, botanical-garden.jpg, tea-gardens.jpg, toy-train.jpg, dolphins-nose.jpg)
+├── hidden-gems/           (cover.jpg, bugle-rock.jpg, hesaraghatta-grasslands.jpg, thottikallu-falls.jpg, nrityagram-dance.jpg)
+├── chikmagalur/           (cover.jpg, coffee-cherries.jpg, mullayanagiri-peak.jpg, hebbe-falls.jpg, estate-homestay.jpg)
+├── udupi/                 (cover.jpg, krishna-temple.jpg, malpe-beach.jpg, st-marys-island.jpg, masala-dosa.jpg)
+├── adiyogi/               (cover.jpg, dhyanalinga.jpg, isha-campus.jpg, velliangiri-mountains.jpg)
+├── gokarna/               (cover.jpg, om-beach.jpg, half-moon-beach.jpg, cliff-trek.jpg, mahabaleshwar-temple.jpg)
+├── tirupati/              (cover.jpg, darshan-queue.jpg, tirupati-laddu.jpg, seven-hills.jpg)
+├── rameshwaram/           (cover.jpg, sacred-wells.jpg, pamban-bridge.jpg, dhanushkodi-ruins.jpg, kalam-memorial.jpg)
+└── pondicherry/           (cover.jpg, french-quarter.jpg, promenade-sunrise.jpg, matrimandir.jpg, cafe-breakfast.jpg)
 ```
 
-Convention: Each blog with multiple images gets its own subfolder named after the slug.
+**Total: 91 images across 19 folders.** All images are real photos (not placeholders).
 
 ## Current Blogs (19)
 
@@ -123,10 +139,11 @@ Convention: Each blog with multiple images gets its own subfolder named after th
 ## Adding a New Blog
 
 1. Write content as a `<slug>.md` file using the markdown syntax above
-2. Upload the `.md` file to Supabase Storage → `blogs` bucket
-3. Insert metadata row into `blogs` table (title, slug, excerpt, category, tags, read_time, author, published)
-4. Put images in `public/images/blogs/<slug>/` and push to git
-5. Reference images in content as `![caption](/images/blogs/<slug>/image.jpg)`
+2. Save the .md file to `src/content/blogs/<slug>.md` (used locally, upload to Supabase Storage when ready)
+3. Upload the `.md` file to Supabase Storage → `blogs` bucket
+4. Insert metadata row into `blogs` table (title, slug, excerpt, category, tags, read_time, author, published)
+5. Create folder `public/images/blogs/<slug>/` with cover.jpg + 3-5 section images
+6. Reference images in content as `![caption](/images/blogs/<slug>/image.jpg)`
 
 ## Blog Feedback
 
@@ -166,4 +183,3 @@ CREATE TABLE blog_feedback (
 - [ ] Table of contents sidebar for long posts
 - [ ] Search within blogs
 - [ ] Pagination for listing page
-- [ ] More blogs: Hampi, Coorg, Mysore Palace, Nandi Hills, etc.

@@ -1,6 +1,6 @@
 # Steering File — Bengaluru Darshan
 
-> Last updated: 2026-04-18
+> Last updated: 2026-04-26
 
 ## Project Overview
 
@@ -48,7 +48,7 @@ src/
 │   ├── BlogFeedback.tsx      # Star rating + comment form
 │   ├── AffiliateBox.tsx      # Hotel affiliate links (auto-hidden until ID set)
 │   └── PackageBookButton.tsx # Package booking modal
-├── content/blogs/            # Local backup of .md files + SQL inserts
+├── content/blogs/            # Primary .md blog files (local-first, fallback to Supabase Storage)
 ├── lib/
 │   ├── supabase.ts           # Supabase client
 │   ├── types.ts              # TypeScript interfaces
@@ -75,9 +75,9 @@ Schema is in `supabase/schema.sql` with sample data included.
 - Home page with destination cards + latest guides from Supabase
 - Destinations hub (14 destinations linking to 19 blogs)
 - About page
-- Blog listing and detail with rich markdown rendering (from Supabase Storage)
+- Blog listing and detail with rich markdown rendering (local-first from content/blogs/, fallback to Supabase Storage)
 - Blog feedback (star rating + comment)
-- 19 blog posts across temples, nature, food, heritage, travel
+- 19 blog posts across temples, nature, food, heritage, travel (with 91 images across 19 folders)
 - SEO meta tags on all pages (including dynamic meta for blog posts)
 - Custom favicon
 - Affiliate boxes embedded in blogs (auto-hidden until ID configured)
@@ -91,7 +91,7 @@ Schema is in `supabase/schema.sql` with sample data included.
 - **No authentication** — admin page is publicly accessible
 - **No payment integration**
 - **Not deployed yet** — runs locally only
-- **Placeholder images** — destination SVGs need replacing with real photos
+- **Destination page images** — destination SVGs need replacing with real photos (blog images are done)
 
 ## Booking System
 
@@ -106,6 +106,7 @@ All bookings (cabs, hotels, packages) go through `/api/bookings` → saves to Su
 - **Server components** for listing pages, **client components** for interactive parts (filtering, forms)
 - **Supabase client** returns `null` if env vars are missing (graceful fallback to empty arrays)
 - **Cab pricing model:** Local = 8hr/80km base package + extra km/hr. Outstation = per-km × distance (min km/day applies) + driver batta/night. One-way outstation = 1.5× multiplier. Toll/parking/permits extra.
+- **Blog content loading:** Local-first — reads .md from `src/content/blogs/` first, falls back to Supabase Storage. Edit locally, upload to Supabase when ready.
 
 ## Environment Variables
 
@@ -153,8 +154,7 @@ Stored in `.env.local`:
 2. Add email notifications (Resend) — notify owner + send customer confirmation on booking
 3. Connect admin dashboard to Supabase (real CRUD)
 4. Add authentication for admin
-5. Image upload support (Supabase Storage)
-6. Deployment
+5. Deployment
 
 ## Commands
 
