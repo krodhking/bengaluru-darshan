@@ -113,6 +113,13 @@ All bookings (cabs, hotels, packages) go through `/api/bookings` → saves to Su
 - **Image compression:** All images compressed with mozjpeg (quality 80) via `npm run compress-images`. Average 91% size reduction.
 - **Lazy loading:** All below-the-fold images use `loading="lazy" decoding="async"`. Hero images load immediately.
 
+## SEO
+
+- **Sitemap** (`src/app/sitemap.ts`): Auto-generated, dynamic. Fetches all published blogs from Supabase on every request. No manual updates needed when adding new blogs. Only edit if adding new page types (e.g., making `/packages` public).
+- **Robots.txt** (`src/app/robots.ts`): Allows all crawlers, blocks `/admin` and `/api/`, points to sitemap.
+- **Meta tags**: Dynamic per-page titles and descriptions. Blog detail pages pull title/excerpt from Supabase.
+- **After deploying**: Submit `https://your-domain.com/sitemap.xml` to Google Search Console.
+
 ## Environment Variables
 
 Stored in `.env.local`:
