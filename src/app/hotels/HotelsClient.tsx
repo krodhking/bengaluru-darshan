@@ -419,7 +419,7 @@ export default function HotelsClient({ hotels }: { hotels: Hotel[] }) {
                   <select value={bookForm.room} onChange={e => setBookForm({ ...bookForm, room: e.target.value })} className="w-full border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#e85d04]">
                     <option value="">Select Room Type</option>
                     {bookingHotel.room_types.map((r, i) => (
-                      <option key={i} value={r.name}>{r.name} — ₹{r.price.toLocaleString('en-IN')} ({r.capacity} guests)</option>
+                      <option key={i} value={r.name}>{r.name} - ₹{r.price.toLocaleString('en-IN')} ({r.capacity} guests)</option>
                     ))}
                   </select>
                 )}

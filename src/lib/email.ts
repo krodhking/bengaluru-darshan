@@ -61,7 +61,7 @@ export async function sendBookingNotification(data: BookingEmailData) {
           ${data.totalAmount ? `<tr><td style="padding:8px;color:#666">Estimated Amount</td><td style="padding:8px;font-weight:600;color:#e85d04">₹${data.totalAmount.toLocaleString('en-IN')}</td></tr>` : ''}
         </table>
         <p style="margin-top:20px;color:#666">If you have any questions, reply to this email or call us directly.</p>
-        <p style="color:#666">— Team Bengaluru Darshan</p>
+        <p style="color:#666">– Team Bengaluru Darshan</p>
       </div>
     </div>`;
 
@@ -69,7 +69,7 @@ export async function sendBookingNotification(data: BookingEmailData) {
     await transporter.sendMail({
       from: `"Bengaluru Darshan" <${process.env.GMAIL_USER}>`,
       to: data.customerEmail,
-      subject: `Booking Confirmation — Bengaluru Darshan`,
+      subject: `Booking Confirmation | Bengaluru Darshan`,
       html: customerHtml,
     });
   }

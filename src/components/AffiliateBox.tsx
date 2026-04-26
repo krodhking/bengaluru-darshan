@@ -54,7 +54,7 @@ export default function AffiliateBox({ destination, checkin, checkout }: Affilia
           MakeMyTrip <ExternalLink className="w-3.5 h-3.5" />
         </a>
       </div>
-      <p className="text-xs text-gray-400 mt-3">We may earn a small commission if you book through these links — at no extra cost to you.</p>
+      <p className="text-xs text-gray-400 mt-3">We may earn a small commission if you book through these links, at no extra cost to you.</p>
     </div>
   );
 }

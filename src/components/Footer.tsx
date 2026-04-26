@@ -29,7 +29,7 @@ export default function Footer() {
             <MapPin className="h-5 w-5 text-primary" />
             Bengaluru Darshan
           </div>
-          <p className="text-sm">Your guide to Bangalore and South India — temples, treks, food, and hidden gems.</p>
+          <p className="text-sm">Your guide to Bangalore and South India: temples, treks, food, and hidden gems.</p>
         </div>
 
         {/* Explore */}

@@ -52,7 +52,7 @@ function renderInline(text: string) {
 function BlogImage({ src, alt }: { src: string; alt: string }) {
   return (
     <figure className="my-8">
-      <img src={src} alt={alt} className="w-full rounded-xl shadow-md object-cover max-h-[500px]" />
+      <img src={src} alt={alt} className="w-full rounded-xl shadow-md" />
       {alt && <figcaption className="text-center text-sm text-gray-400 mt-2 italic">{alt}</figcaption>}
     </figure>
   );
@@ -98,6 +98,49 @@ export default function BlogContent({ content }: { content: string }) {
       elements.push(<h2 key={i} className="text-2xl font-bold text-gray-800 mt-10 mb-4">{line.slice(3)}</h2>);
       i++; continue;
     }
+    if (line.startsWith('# ')) {
+      elements.push(<h2 key={i} className="text-2xl font-bold text-gray-800 mt-10 mb-4">{line.slice(2)}</h2>);
+      i++; continue;
+    }
+
+    // Table: lines starting with |
+    if (line.trim().startsWith('|')) {
+      const tableLines: string[] = [];
+      while (i < lines.length && lines[i].trim().startsWith('|')) {
+        tableLines.push(lines[i]);
+        i++;
+      }
+      // Filter out separator rows (|---|---|)
+      const dataRows = tableLines.filter(r => !r.match(/^\|[\s\-:|]+\|$/));
+      if (dataRows.length > 0) {
+        const parseRow = (row: string) => row.split('|').slice(1, -1).map(c => c.trim());
+        const headers = parseRow(dataRows[0]);
+        const body = dataRows.slice(1);
+        elements.push(
+          <div key={i} className="my-6 overflow-x-auto rounded-lg border border-gray-200">
+            <table className="w-full text-sm">
+              <thead>
+                <tr className="bg-gray-50">
+                  {headers.map((h, j) => (
+                    <th key={j} className="px-4 py-3 text-left font-semibold text-gray-700 border-b">{renderInline(h)}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {body.map((row, j) => (
+                  <tr key={j} className={j % 2 === 1 ? 'bg-gray-50/50' : ''}>
+                    {parseRow(row).map((cell, k) => (
+                      <td key={k} className="px-4 py-3 text-gray-600 border-b border-gray-100">{renderInline(cell)}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        );
+      }
+      continue;
+    }
 
     // Blockquote
     if (line.startsWith('> ')) {
@@ -136,7 +179,7 @@ export default function BlogContent({ content }: { content: string }) {
 
     // Regular paragraph — collect consecutive non-empty, non-special lines
     const paraLines: string[] = [];
-    while (i < lines.length && lines[i].trim() && !lines[i].startsWith('## ') && !lines[i].startsWith('### ') && !lines[i].startsWith('> ') && !lines[i].startsWith('- ') && !lines[i].startsWith('![') && lines[i].trim() !== '---') {
+    while (i < lines.length && lines[i].trim() && !lines[i].startsWith('# ') && !lines[i].startsWith('## ') && !lines[i].startsWith('### ') && !lines[i].startsWith('> ') && !lines[i].startsWith('- ') && !lines[i].startsWith('![') && !lines[i].trim().startsWith('|') && !lines[i].trim().startsWith('{{affiliate:') && lines[i].trim() !== '---') {
       paraLines.push(lines[i]);
       i++;
     }

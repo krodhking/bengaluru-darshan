@@ -203,7 +203,7 @@ export default function CabsClient({ cabs }: { cabs: Cab[] }) {
               return (
                 <div className="bg-orange-50 rounded-xl p-5">
                   <div className="flex items-center justify-between mb-4">
-                    <h3 className="font-semibold text-gray-800">{cab.name} — {days} day{days > 1 ? 's' : ''}</h3>
+                    <h3 className="font-semibold text-gray-800">{cab.name} - {days} day{days > 1 ? 's' : ''}</h3>
                     <span className={`text-xs px-2 py-1 rounded-full ${typeColors[cab.vehicle_type]}`}>
                       {typeLabels[cab.vehicle_type]}
                     </span>
@@ -332,7 +332,7 @@ export default function CabsClient({ cabs }: { cabs: Cab[] }) {
                     </div>
                   </div>
                   <div>
-                    <label className="block text-xs font-medium text-gray-500 mb-1">Google Maps Link <span className="text-gray-300">(optional — helps us locate you exactly)</span></label>
+                    <label className="block text-xs font-medium text-gray-500 mb-1">Google Maps Link <span className="text-gray-300">(optional, helps us locate you exactly)</span></label>
                     <div className="relative">
                       <Link2 className="absolute left-3 top-2.5 w-4 h-4 text-gray-400" />
                       <input type="url" placeholder="Paste Google Maps link here" value={form.pickupMapLink} onChange={e => setForm({ ...form, pickupMapLink: e.target.value })}

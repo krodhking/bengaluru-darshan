@@ -3,8 +3,8 @@ import { MapPin, ArrowRight } from 'lucide-react';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Destinations — Explore South India',
-  description: 'Browse travel guides by destination — Bangalore, Mysore, Coorg, Hampi, Ooty, Gokarna, Tirupati, Pondicherry and more.',
+  title: 'Destinations | Explore South India',
+  description: 'Browse travel guides by destination: Bangalore, Mysore, Coorg, Hampi, Ooty, Gokarna, Tirupati, Pondicherry and more.',
 };
 
 const destinations = [
@@ -12,7 +12,7 @@ const destinations = [
     name: 'Bangalore',
     tag: 'The Garden City',
     emoji: '🏙️',
-    description: 'Tech capital meets heritage — gardens, palaces, street food, and craft beer.',
+    description: 'Tech capital meets heritage: gardens, palaces, street food, and craft beer.',
     color: 'from-green-500 to-emerald-600',
     image: '/images/destinations/bangalore.jpg',
     blogs: [
@@ -47,7 +47,7 @@ const destinations = [
     name: 'Hampi',
     tag: 'Ancient Ruins',
     emoji: '🛕',
-    description: 'UNESCO World Heritage ruins of the Vijayanagara Empire — stone chariots, temples, and boulders.',
+    description: 'UNESCO World Heritage ruins of the Vijayanagara Empire: stone chariots, temples, and boulders.',
     color: 'from-orange-500 to-red-600', image: '/images/destinations/hampi.jpg',
     blogs: [
       { slug: 'hampi-3-day-itinerary', title: '3-Day Itinerary' },
@@ -67,7 +67,7 @@ const destinations = [
     name: 'Chikmagalur',
     tag: 'Coffee Country',
     emoji: '☕',
-    description: "Birthplace of Indian coffee — estate homestays, Mullayanagiri peak, and misty treks.",
+    description: "Birthplace of Indian coffee: estate homestays, Mullayanagiri peak, and misty treks.",
     color: 'from-yellow-600 to-amber-700', image: '/images/destinations/chikmagalur.jpg',
     blogs: [
       { slug: 'chikmagalur-coffee-estate-tour', title: 'Coffee Estate Tour' },
@@ -119,7 +119,7 @@ const destinations = [
     name: 'Tirupati',
     tag: 'The Richest Temple',
     emoji: '🙏',
-    description: 'The most visited religious site on Earth — 50,000 pilgrims daily, sacred seven hills, and the legendary laddu.',
+    description: 'The most visited religious site on Earth, with 50,000 pilgrims daily, sacred seven hills, and the legendary laddu.',
     color: 'from-yellow-500 to-amber-600', image: '/images/destinations/tirupati.jpg',
     blogs: [
       { slug: 'tirupati-balaji-darshan-guide', title: 'Complete Darshan Guide' },
@@ -129,7 +129,7 @@ const destinations = [
     name: 'Rameshwaram',
     tag: 'The Sacred Island',
     emoji: '🕉️',
-    description: 'Where Rama built a bridge to Lanka — longest temple corridor, 22 sacred wells, ghost town at India\'s tip.',
+    description: 'Where Rama built a bridge to Lanka: longest temple corridor, 22 sacred wells, ghost town at India\'s tip.',
     color: 'from-red-500 to-rose-600', image: '/images/destinations/rameshwaram.jpg',
     blogs: [
       { slug: 'rameshwaram-sacred-island-guide', title: 'Sacred Island Guide' },
@@ -155,7 +155,7 @@ export default function DestinationsPage() {
         <div className="absolute inset-0 bg-black/50" />
         <div className="relative">
           <h1 className="text-4xl font-bold drop-shadow-lg">Destinations</h1>
-          <p className="mt-2 text-white/90 max-w-xl mx-auto">Explore South India one destination at a time — detailed guides, itineraries, and insider tips</p>
+          <p className="mt-2 text-white/90 max-w-xl mx-auto">Explore South India one destination at a time, with detailed guides, itineraries, and insider tips</p>
         </div>
       </section>
 

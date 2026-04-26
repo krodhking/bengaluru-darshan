@@ -118,12 +118,12 @@ export default function BookingPage() {
 
                 {form.type === 'package' && (
                   <Select label="Select Package" value={form.packageId} onChange={v => set({ packageId: v })}
-                    options={samplePackages.map(p => ({ value: p.id, label: `${p.name} — ₹${p.price}` }))} />
+                    options={samplePackages.map(p => ({ value: p.id, label: `${p.name} - ₹${p.price}` }))} />
                 )}
                 {form.type === 'hotel' && (
                   <>
                     <Select label="Select Hotel" value={form.hotelId} onChange={v => set({ hotelId: v })}
-                      options={sampleHotels.map(h => ({ value: h.id, label: `${h.name} — ₹${h.price}/night` }))} />
+                      options={sampleHotels.map(h => ({ value: h.id, label: `${h.name} - ₹${h.price}/night` }))} />
                     <div className="grid grid-cols-2 gap-4">
                       <Input label="Check-in" type="date" value={form.checkIn} onChange={v => set({ checkIn: v })} />
                       <Input label="Check-out" type="date" value={form.checkOut} onChange={v => set({ checkOut: v })} />
@@ -137,7 +137,7 @@ export default function BookingPage() {
                       <Input label="Drop Location" value={form.drop} onChange={v => set({ drop: v })} />
                     </div>
                     <Select label="Vehicle Type" value={form.vehicleType} onChange={v => set({ vehicleType: v })}
-                      options={vehicleTypes.map(v => ({ value: v, label: `${v.replace('_', ' ')} — ₹${vehiclePrices[v]}/day` }))} />
+                      options={vehicleTypes.map(v => ({ value: v, label: `${v.replace('_', ' ')} - ₹${vehiclePrices[v]}/day` }))} />
                   </>
                 )}
               </div>

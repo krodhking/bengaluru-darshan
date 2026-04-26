@@ -3,13 +3,13 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'About Us',
-  description: 'Bengaluru Darshan — your trusted guide to Bangalore and South India. Local knowledge, honest recommendations, and practical travel guides.',
+  description: 'Bengaluru Darshan: your trusted guide to Bangalore and South India. Local knowledge, honest recommendations, and practical travel guides.',
 };
 
 const values = [
-  { icon: Compass, title: 'Local Knowledge', desc: 'Every guide is written from personal experience — not copied from other sites.' },
+  { icon: Compass, title: 'Local Knowledge', desc: 'Every guide is written from personal experience, not copied from other sites.' },
   { icon: Heart, title: 'Honest Recommendations', desc: "We only recommend places we've visited and loved. No paid placements." },
-  { icon: BookOpen, title: 'Practical & Detailed', desc: 'Timings, entry fees, how to get there, what to eat — everything you need to plan.' },
+  { icon: BookOpen, title: 'Practical & Detailed', desc: 'Timings, entry fees, how to get there, what to eat: everything you need to plan.' },
 ];
 
 export default function AboutPage() {
@@ -31,16 +31,16 @@ export default function AboutPage() {
         </div>
         <div className="space-y-4 text-gray-600 leading-relaxed">
           <p>
-            <strong>Bengaluru Darshan</strong> started with a simple idea — create the travel guides we wished existed when we first explored South India.
+            <strong>Bengaluru Darshan</strong> started with a simple idea: create the travel guides we wished existed when we first explored South India.
           </p>
           <p>
-            Too many travel sites give you generic lists without real details. We wanted something different — guides that tell you exactly which bus to take, what time to arrive for sunrise, where to find the best dosa, and which temple has a pillar that doesn&apos;t touch the ground.
+            Too many travel sites give you generic lists without real details. We wanted something different: guides that tell you exactly which bus to take, what time to arrive for sunrise, where to find the best dosa, and which temple has a pillar that doesn&apos;t touch the ground.
           </p>
           <p>
-            Based in Bangalore, we explore destinations across Karnataka, Tamil Nadu, Kerala, and Andhra Pradesh. Every guide on this site comes from personal visits — we walk the trails, eat at the restaurants, and take the photos ourselves.
+            Based in Bangalore, we explore destinations across Karnataka, Tamil Nadu, Kerala, and Andhra Pradesh. Every guide on this site comes from personal visits. We walk the trails, eat at the restaurants, and take the photos ourselves.
           </p>
           <p>
-            Whether you&apos;re a Bangalorean looking for a weekend escape, a tourist planning your first South India trip, or someone who just loves reading about beautiful places — we&apos;re here to help you discover something new.
+            Whether you&apos;re a Bangalorean looking for a weekend escape, a tourist planning your first South India trip, or someone who just loves reading about beautiful places, we&apos;re here to help you discover something new.
           </p>
         </div>
       </section>

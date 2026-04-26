@@ -5,7 +5,7 @@ import { getBlogs } from '@/lib/data';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Travel Blog — Guides, Tips & Itineraries',
+  title: 'Travel Blog | Guides, Tips & Itineraries',
   description: 'Detailed travel guides, food trails, temple tours, trek itineraries, and hidden gems across South India.',
 };
 
