@@ -84,3 +84,6 @@ Detailed documentation for each feature:
 - [STEERING-CABS.md](./STEERING-CABS.md) — Cab pricing and booking
 - [STEERING-BOOKINGS.md](./STEERING-BOOKINGS.md) — Booking API and email
 - [STEERING-AFFILIATE.md](./STEERING-AFFILIATE.md) — Affiliate marketing
+
+git config --global user.email "your-email@example.com"
+git commit --author="krodhking <mehtvija145@gmail.com>" -m "Updating git user and email"                                                                                                                              
