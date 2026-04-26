@@ -86,4 +86,4 @@ Detailed documentation for each feature:
 - [STEERING-AFFILIATE.md](./STEERING-AFFILIATE.md) — Affiliate marketing
 
 git config --global user.email "your-email@example.com"
-git commit --author="krodhking <mehtvija145@gmail.com>" -m "Updating git user and email"                                                                                                                              
+git commit --author="krodhking <mehtavijay145@gmail.com>" -m "Updating git user and email"                                                                                                                              
