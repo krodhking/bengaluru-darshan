@@ -62,7 +62,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-gray-700 py-4 text-center text-xs text-gray-500">
-        © {new Date().getFullYear()} Bengaluru Darshan. All rights reserved.
+        © {new Date().getFullYear()} Bengaluru Darshan. All rights reserved. · <Link href="/privacy" className="hover:text-primary transition-colors">Privacy Policy</Link>
       </div>
     </footer>
   );

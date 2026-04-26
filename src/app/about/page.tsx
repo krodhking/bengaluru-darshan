@@ -78,6 +78,15 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <section className="max-w-3xl mx-auto px-4 py-12 border-t border-gray-100">
+        <h2 className="text-lg font-bold text-gray-800 mb-3">Disclaimer</h2>
+        <div className="text-sm text-gray-500 space-y-2">
+          <p>Information on this website is accurate to the best of our knowledge at the time of writing. Timings, entry fees, prices, and conditions may change without notice. Please verify details before traveling.</p>
+          <p>Some links on this site are affiliate links. If you book through them, we may earn a small commission at no extra cost to you. This helps us keep the site running and free for everyone.</p>
+          <p>Read our <a href="/privacy" className="text-[#e85d04] hover:underline">Privacy Policy</a> for information about how we handle your data.</p>
+        </div>
+      </section>
+
       <section className="relative px-4 py-16 text-center text-white overflow-hidden">
         <img src="/images/destinations/pondicherry.jpg" alt="Pondicherry streets" loading="lazy" decoding="async" className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0 bg-black/50" />

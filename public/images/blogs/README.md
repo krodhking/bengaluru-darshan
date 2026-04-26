@@ -24,6 +24,17 @@ Download from [Unsplash](https://unsplash.com), [Pexels](https://pexels.com), or
 
 ---
 
+## must-visit-places/
+| File | What to search |
+|------|---------------|
+| cover.jpg | Aerial view of Bangalore city with green parks and modern skyline |
+| lalbagh.jpg | Lalbagh Botanical Garden glass house with colorful flower beds |
+| palace.jpg | Tudor-style Bangalore Palace with ornate towers and green lawns |
+| nandi-hills.jpg | Misty sunrise from Nandi Hills with golden light through clouds |
+| commercial-street.jpg | Busy Commercial Street Bangalore with colorful shops and crowds |
+
+---
+
 ## food-guide/
 | File | What to search |
 |------|---------------|
@@ -211,7 +222,7 @@ Download from [Unsplash](https://unsplash.com), [Pexels](https://pexels.com), or
 
 ---
 
-## Total: 93 images across 19 folders
+## Total: 98 images across 20 folders
 
 ### Quick workflow:
 1. Open this README
@@ -219,4 +230,4 @@ Download from [Unsplash](https://unsplash.com), [Pexels](https://pexels.com), or
 3. Search the "What to search" text on Unsplash/Pexels
 4. Download, rename to match the filename
 5. Drop into the correct folder
-6. Compress with TinyPNG if over 500KB
+6. Run `npm run compress-images` (auto-resizes and compresses with mozjpeg)

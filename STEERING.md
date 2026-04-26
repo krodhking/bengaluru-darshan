@@ -38,6 +38,10 @@ src/
 │   ├── packages/             # Tour packages (hidden)
 │   ├── booking/              # Multi-step booking (hidden)
 │   ├── admin/                # Admin dashboard (hidden)
+│   ├── privacy/              # Privacy Policy page
+│   ├── not-found.tsx         # Custom 404 page
+│   ├── sitemap.ts            # Dynamic sitemap (auto-includes all blogs)
+│   ├── robots.ts             # Robots.txt (allows crawlers, blocks admin/api)
 │   └── api/
 │       ├── bookings/         # POST — save booking + send email
 │       └── feedback/         # POST — save blog feedback
@@ -87,6 +91,11 @@ Schema is in `supabase/schema.sql` with sample data included.
 - Booking API with Gmail notifications (email not yet configured)
 - Admin dashboard (client-side only)
 - Navbar (Home, Destinations, Blog, About) + Footer with popular guides
+- Category filter on blog listing page (Travel, Temples, Food, Nature, Heritage, Tips)
+- Dynamic sitemap.xml and robots.txt for SEO
+- Custom 404 page with navigation links
+- Open Graph images for blog sharing (WhatsApp, Twitter, Facebook)
+- Privacy Policy page and disclaimer on About page
 
 ### Not Working / Not Implemented
 - **Admin is client-side only** — uses local state, not connected to Supabase
@@ -118,13 +127,22 @@ All bookings (cabs, hotels, packages) go through `/api/bookings` → saves to Su
 - **Sitemap** (`src/app/sitemap.ts`): Auto-generated, dynamic. Fetches all published blogs from Supabase on every request. No manual updates needed when adding new blogs. Only edit if adding new page types (e.g., making `/packages` public).
 - **Robots.txt** (`src/app/robots.ts`): Allows all crawlers, blocks `/admin` and `/api/`, points to sitemap.
 - **Meta tags**: Dynamic per-page titles and descriptions. Blog detail pages pull title/excerpt from Supabase.
+- **Open Graph**: Blog posts include absolute-URL cover images for WhatsApp/Twitter/Facebook sharing with `summary_large_image` Twitter card.
 - **After deploying**: Submit `https://your-domain.com/sitemap.xml` to Google Search Console.
+
+## Legal
+
+- **Disclaimer** on About page: travel info accuracy, affiliate disclosure, link to privacy policy.
+- **Privacy Policy** (`/privacy`): What data is collected (feedback, bookings), how it's used, no selling/spam, user rights (access, deletion). Required under India's DPDPA 2023.
+- **Affiliate disclosure**: Already in `AffiliateBox` component ("We may earn a small commission").
+- **Footer**: Links to Privacy Policy.
 
 ## Environment Variables
 
 Stored in `.env.local`:
 - `NEXT_PUBLIC_SUPABASE_URL`
 - `NEXT_PUBLIC_SUPABASE_ANON_KEY` (or `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`)
+- `NEXT_PUBLIC_SITE_URL` — Your deployed URL (e.g., `https://bengalurudarshan.com`). Used by sitemap, robots.txt, and OG images. Falls back to `https://bengalurudarshan.com` if not set.
 - `GMAIL_USER` — Gmail address for booking notifications
 - `GMAIL_APP_PASSWORD` — Gmail app password (Settings → Security → App Passwords)
 

@@ -10,6 +10,7 @@ The blog (`/blog`) features rich, detailed travel articles with markdown-style c
 
 ### Blog Listing (`/blog`)
 - Photo hero header (Mysore background with dark overlay)
+- Category filter bar: All, Travel, Temples, Food, Nature, Heritage, Tips (client-side filtering)
 - Card grid with cover images, category badges, author, date, read time
 - Hover effects with "Read →" indicator
 - Empty state for no posts
@@ -25,7 +26,8 @@ The blog (`/blog`) features rich, detailed travel articles with markdown-style c
 
 | File | Purpose |
 |------|---------|
-| `src/app/blog/page.tsx` | Blog listing (server component) |
+| `src/app/blog/page.tsx` | Blog listing (server component, fetches data) |
+| `src/app/blog/BlogListClient.tsx` | Blog listing UI with category filter (client component) |
 | `src/app/blog/[slug]/page.tsx` | Blog detail (server component) |
 | `src/components/BlogContent.tsx` | Markdown-style content renderer |
 | `src/lib/types.ts` | `Blog` interface |
@@ -185,7 +187,6 @@ CREATE TABLE blog_feedback (
 
 ## TODO
 
-- [ ] Category filter on listing page
 - [ ] Related posts at bottom of detail page
 - [ ] Social sharing buttons
 - [ ] Table of contents sidebar for long posts

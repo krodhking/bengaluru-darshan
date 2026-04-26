@@ -10,6 +10,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const post = await getBlogBySlug(slug);
   if (!post) return { title: 'Post Not Found' };
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://bengalurudarshan.com';
+  const ogImage = post.cover_image?.startsWith('http') ? post.cover_image : `${baseUrl}${post.cover_image}`;
   return {
     title: post.title,
     description: post.excerpt || `Read ${post.title} on Bengaluru Darshan`,
@@ -18,7 +20,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       description: post.excerpt || '',
       type: 'article',
       authors: [post.author],
-      ...(post.cover_image && { images: [post.cover_image] }),
+      ...(post.cover_image && { images: [{ url: ogImage, width: 1200, height: 630, alt: post.title }] }),
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: post.title,
+      description: post.excerpt || '',
+      ...(post.cover_image && { images: [ogImage] }),
     },
   };
 }
