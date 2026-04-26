@@ -31,6 +31,9 @@ export const metadata: Metadata = {
   icons: {
     icon: '/favicon.svg',
   },
+   verification: {
+      google: 'googlea1be8c084a95d97d.html',  // just the content value, not the full tag
+    },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
